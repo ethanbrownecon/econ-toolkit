@@ -1,6 +1,6 @@
 # Fields of economics
 
-Economics is not one subject but many. Each field asks its own questions, uses its favorite methods and leans on particular datasets. Use these pages to explore what interests you, and to find a project to start this week.
+Economics is not one subject but many: here are sixteen. Each field asks its own questions, uses its favorite methods and leans on particular datasets. Use these pages to explore what interests you, and to find a project to start this week.
 
 !!! info "What each field page has"
     **Big questions** the field asks · the **methods** it uses most · where to find **data** · **projects on this site** that fit · a **starter project** with code in Stata, R and Python and verified results · **more project ideas** · **classic papers** to read next
@@ -55,16 +55,23 @@ Economics is not one subject but many. Each field asks its own questions, uses i
 
     Elections, crime and institutions. *Starter: the incumbency advantage.*
 
+-   :material-brain:{ .lg .middle } **[Behavioral and experimental](behavioral.md)**
+
+    Nudges, biases and randomized trials. *Starter: do small incentives matter?*
+
+-   :material-history:{ .lg .middle } **[Economic history](history.md)**
+
+    Long-run growth and past crises. *Starter: who caught up, and who fell behind?*
+
+-   :material-soccer:{ .lg .middle } **[Sports economics](sports.md)**
+
+    Sports as a laboratory. *Starter: is home advantage real?*
+
+-   :material-gas-station:{ .lg .middle } **[Energy and agricultural](energy.md)**
+
+    Oil, electricity and food. *Starter: from crude oil to the gas pump.*
+
 </div>
-
-## Other fields
-
-| Field | What it studies | Start here |
-|---|---|---|
-| **Behavioral and experimental** | How real people depart from textbook rationality: procrastination, present bias, framing | [The Effect](https://theeffectbook.net/) on experiments; Thaler and Sunstein's *Nudge* |
-| **Economic history** | Long-run growth, institutions and past crises | The [Maddison Project](https://www.rug.nl/ggdc/historicaldevelopment/maddison/) long-run income data |
-| **Sports economics** | Labor markets, incentives and behavior, using sports data | The [home advantage project](../projects/home-advantage.md) |
-| **Energy and agricultural** | Energy markets, food prices and farm productivity | [EIA](https://www.eia.gov/opendata/) and [USDA ERS](https://www.ers.usda.gov/data-products/) data |
 
 ## How to pick a project
 

@@ -117,6 +117,10 @@ nav:
       - International trade: fields/trade.md
       - Education: fields/education.md
       - Political economy and law: fields/political-economy.md
+      - Behavioral and experimental: fields/behavioral.md
+      - Economic history: fields/history.md
+      - Sports: fields/sports.md
+      - Energy and agricultural: fields/energy.md
   - Coming from:
       - Overview: coming-from/index.md
       - Stata: coming-from/stata.md
