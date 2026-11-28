@@ -92,6 +92,12 @@ nav:
       - Datasets: data/datasets.md
       - APIs: data/apis.md
       - Web scraping: data/scraping.md
+  - Experiments:
+      - Overview: experiments/index.md
+      - Design, power and randomization: experiments/design.md
+      - oTree: experiments/otree.md
+      - z-Tree: experiments/ztree.md
+      - Surveys and other tools: experiments/tools.md
   - Econometrics:
       - Overview: econometrics/index.md
       - Linear regression: econometrics/ols.md

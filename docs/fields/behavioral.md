@@ -26,6 +26,10 @@ Randomized experiments, analyzed with [regression](../econometrics/ols.md) · [l
 | [Harvard Dataverse](https://dataverse.harvard.edu/) | Replication data, including for most published experiments |
 | [Mixtape data](https://github.com/scunning1975/mixtape) | Teaching datasets, including the experiment below |
 
+## Run your own experiment
+
+The [Experiments](../experiments/index.md) section covers power calculations, randomization, pre-registration, and programming experiments in [oTree](../experiments/otree.md) and [z-Tree](../experiments/ztree.md).
+
 ## Projects on this site
 
 - [Replication: job training](../projects/replication-lalonde.md): a randomized experiment as the benchmark every other method must match

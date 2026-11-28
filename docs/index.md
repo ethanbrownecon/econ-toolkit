@@ -177,6 +177,12 @@ Labor, development, health, finance, trade and eleven more: each [field page](fi
 
     [:octicons-arrow-right-24: Read](templates/index.md)
 
+-   :material-flask-outline:{ .lg .middle } **Experiments**
+
+    Power, randomization, oTree, z-Tree, surveys and recruitment.
+
+    [:octicons-arrow-right-24: Read](experiments/index.md)
+
 -   :material-lifebuoy:{ .lg .middle } **Troubleshooting**
 
     A routine for fixing any error, and the most common errors by tool.
