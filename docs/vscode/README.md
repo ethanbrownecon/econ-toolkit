@@ -1,5 +1,8 @@
 # VS Code
 
+!!! tip "Not sure which editor to use?"
+    VS Code is one option. See [choose an editor](../editors/index.md) to compare it with Stata's Do-file Editor, RStudio, Positron and Jupyter.
+
 VS Code is a free code editor. One window can edit and run Python, R, LaTeX and Markdown, show your files, open a terminal and use Git. Learn one editor and use it for everything.
 
 ## Install

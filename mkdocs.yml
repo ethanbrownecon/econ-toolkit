@@ -70,7 +70,11 @@ nav:
   - Home: index.md
   - Start here: start-here.md
   - Get set up:
+      - Choose an editor: editors/index.md
       - VS Code: vscode/README.md
+      - RStudio and Positron: editors/rstudio.md
+      - Stata's Do-file Editor: editors/stata.md
+      - Jupyter notebooks: editors/jupyter.md
       - Git & GitHub: git-github/README.md
       - Command line: command-line/README.md
       - Markdown: markdown/README.md

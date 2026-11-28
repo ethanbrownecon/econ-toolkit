@@ -27,9 +27,9 @@ Plain-English guides to Stata, R, Python, LaTeX and Git, written for students st
 
     ---
 
-    Install VS Code and the extensions for the languages you use.
+    Pick Stata's Do-file Editor, RStudio, VS Code or Jupyter, and set it up.
 
-    [:octicons-arrow-right-24: VS Code](vscode/README.md)
+    [:octicons-arrow-right-24: Choose an editor](editors/index.md)
 
 -   :material-numeric-2-circle-outline:{ .lg .middle } **Learn Git basics**
 

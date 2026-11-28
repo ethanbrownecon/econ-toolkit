@@ -9,7 +9,7 @@ New to all of this? This page gives you an order to work through the site, so yo
 
 ### Week 1: Set up your computer
 
-- [ ] Install [VS Code](vscode/README.md) and open a project folder
+- [ ] [Choose an editor](editors/index.md): Stata's Do-file Editor, RStudio, VS Code or Jupyter, and open a project folder
 - [ ] Learn the [command line basics](command-line/README.md): moving between folders and running a script
 - [ ] Install one language: Stata (through your university), [R](r/README.md#set-up) or [Python](python/README.md#set-up)
 - [ ] Learn enough [Markdown](markdown/README.md) to write a README

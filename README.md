@@ -37,7 +37,7 @@ It is written for **undergraduates and new research assistants**. Every page is 
 
 | Section | What you get |
 |---|---|
-| **[Get set up](https://ethanbrownecon.github.io/econ-toolkit/vscode/)** | VS Code, Git & GitHub, command line and Markdown |
+| **[Get set up](https://ethanbrownecon.github.io/econ-toolkit/editors/)** | Choosing an editor (VS Code, RStudio, Positron, Stata's Do-file Editor, Jupyter), Git & GitHub, command line and Markdown |
 | **[Templates](https://ethanbrownecon.github.io/econ-toolkit/templates/)** | Ready-to-run Stata do-file, R script and Python script templates, plus a standard project folder layout |
 | **[Start here](https://ethanbrownecon.github.io/econ-toolkit/start-here/)** | A six-week learning path, plus paths for a first econometrics class, an RA job, a thesis or a data career |
 | **[Projects](https://ethanbrownecon.github.io/econ-toolkit/projects/)** | Guided projects: a wage regression, macro data from FRED, replications of Hansen (2015), Cheng and Hoekstra (2013) and LaLonde (1986), analyzing your own Spotify history, and testing home advantage with COVID's empty stadiums |
@@ -53,7 +53,7 @@ It is written for **undergraduates and new research assistants**. Every page is 
 
 - [x] Git & GitHub
 - [x] LaTeX
-- [x] VS Code
+- [x] Editors: VS Code, RStudio, Positron, Stata, Jupyter
 - [x] Script templates (Stata, R, Python)
 - [x] Coming from Stata, Excel and R
 - [x] Other resources
