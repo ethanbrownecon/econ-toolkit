@@ -1,0 +1,126 @@
+% ==============================================================================
+% Paper template for an empirical economics paper
+% Folder layout: this file in paper/, tables and figures in output/
+% Build: latexmk -pdf paper.tex   (or click Recompile in Overleaf)
+% ==============================================================================
+
+\documentclass[12pt]{article}
+
+% --- Page layout and fonts ----------------------------------------------------
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% --- Maths, tables and figures ------------------------------------------------
+\usepackage{amsmath}
+\usepackage{booktabs}          % \toprule, \midrule: used by esttab, etable, modelsummary
+\usepackage{threeparttable}    % used by pyfixest's etable
+\usepackage{makecell}          % used by pyfixest's etable
+\usepackage{tabularx}          % used by pyfixest's etable
+\usepackage{graphicx}
+\usepackage{float}
+
+% --- Citations and links ------------------------------------------------------
+\usepackage[authoryear,round]{natbib}   % (Card, 1995) style citations
+\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+
+% --- Where tables and figures live ---------------------------------------------
+\graphicspath{{../output/figures/}}
+
+% ==============================================================================
+\title{Your Title States the Question\thanks{I thank my advisor for helpful comments.
+All errors are my own. Replication files are available at github.com/yourname/project.}}
+\author{Your Name\\ \small University Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\noindent One paragraph, about 100 words. State the question, the data, the method,
+the main result with its size, and why it matters.
+
+\medskip
+\noindent \textbf{Keywords:} keyword one, keyword two \\
+\noindent \textbf{JEL codes:} J31, I26
+\end{abstract}
+
+\newpage
+
+% ==============================================================================
+\section{Introduction}
+% 1. The question, and why anyone should care.
+% 2. What you do: data and method, in one or two sentences.
+% 3. What you find, with numbers.
+% 4. How you add to what is already known \citep{card1995}.
+% 5. Roadmap: "Section 2 describes the data..."
+
+Does more education raise wages? Using data on 971 workers, I find that one more
+year of schooling is associated with about 9 percent higher hourly wages.
+This is close to the estimates surveyed by \citet{card1999}.
+
+% ==============================================================================
+\section{Background}
+% Institutions, policy details and the key previous studies.
+
+% ==============================================================================
+\section{Data}
+% Source, sample, how variables are defined, what you dropped and why.
+% Summary statistics table.
+
+% ==============================================================================
+\section{Empirical strategy}
+% The equation you estimate and why it identifies the effect you care about.
+
+I estimate
+\begin{equation}
+  \ln(\text{wage}_i) = \beta_0 + \beta_1\, \text{educ}_i + X_i'\gamma + \varepsilon_i,
+  \label{eq:main}
+\end{equation}
+where $X_i$ contains experience, experience squared, sex and union status.
+The coefficient of interest is $\beta_1$ in equation~\eqref{eq:main}.
+
+% ==============================================================================
+\section{Results}
+
+Table~\ref{tab:main} reports the main estimates and Figure~\ref{fig:scatter}
+shows the raw relationship.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Education and wages}
+  \label{tab:main}
+  \input{../output/tables/wage_regs.tex}
+  \par\medskip
+  \begin{minipage}{0.9\linewidth}
+    \footnotesize \emph{Notes:} Robust standard errors in parentheses.
+    The outcome is the log hourly wage. Source: describe your data.
+  \end{minipage}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\linewidth]{wage_educ.pdf}
+  \caption{Log wages and years of education}
+  \label{fig:scatter}
+\end{figure}
+
+% ==============================================================================
+\section{Robustness}
+% Do the results survive other specifications, samples and estimators?
+
+% ==============================================================================
+\section{Conclusion}
+% Restate the question and answer, the limits of the analysis, and what next.
+
+% ==============================================================================
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Additional tables}
+
+\end{document}

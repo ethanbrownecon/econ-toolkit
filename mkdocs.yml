@@ -83,6 +83,7 @@ nav:
       - Stata do-file: templates/stata.md
       - R script: templates/r.md
       - Python script: templates/python.md
+      - LaTeX paper: templates/paper.md
   - Projects:
       - Overview: projects/index.md
       - "Project 1: Wages and education": projects/wages.md
@@ -138,6 +139,7 @@ nav:
       - R: coming-from/r.md
   - Guides:
       - LaTeX: latex/README.md
+      - Write your first paper: writing/paper.md
       - R: r/README.md
       - Stata: stata/README.md
       - Python: python/README.md

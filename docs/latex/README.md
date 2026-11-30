@@ -1,5 +1,8 @@
 # LaTeX
 
+!!! tip "Writing a paper?"
+    See [Write your first paper](../writing/paper.md) for the structure of an economics paper, and the [paper template](../templates/paper.md) for a ready-to-fill LaTeX file.
+
 LaTeX typesets documents from plain-text source instead of a WYSIWYG editor. It is the standard for economics papers, problem sets, and slides because equations, tables, citations, and cross-references stay consistent and reproducible.
 
 ## Setup

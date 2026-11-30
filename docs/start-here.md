@@ -51,7 +51,7 @@ New to all of this? This page gives you an order to work through the site, so yo
 ### Week 6: Do real research
 
 - [ ] Work through the [Hansen replication](projects/replication-hansen.md) (regression discontinuity) the [Castle Doctrine replication](projects/replication-castle.md) (difference-in-differences) or the [LaLonde replication](projects/replication-lalonde.md) (matching)
-- [ ] Write up your results in a short [LaTeX](latex/README.md) document with one table and one figure exported from code
+- [ ] Write up your results following [Write your first paper](writing/paper.md), using the [paper template](templates/paper.md), with one table and one figure exported from code
 
 **Goal:** you have replicated a published paper and written it up like a researcher.
 
@@ -78,7 +78,7 @@ New to all of this? This page gives you an order to work through the site, so yo
 1. Browse the [fields of economics](fields/index.md) for a question and starter data, then choose a [method](econometrics/index.md#which-method-should-i-use)
 2. Find data on the [datasets](data/datasets.md) page, or with [APIs](data/apis.md) and [web scraping](data/scraping.md)
 3. Set up your project with a [template](templates/index.md) and [Git](git-github/README.md)
-4. Make charts with [data visualization](data-viz/README.md) and write in [LaTeX](latex/README.md)
+4. Make charts with [data visualization](data-viz/README.md) and follow [Write your first paper](writing/paper.md)
 5. Use the [replication checklist](reproducible-research/README.md#replication-package-checklist) before you submit
 
 ### "I know Stata and want to learn R or Python"

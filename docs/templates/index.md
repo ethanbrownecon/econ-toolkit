@@ -30,6 +30,14 @@ These templates give Stata, R and Python the same structure. Download one, chang
 
     [:octicons-arrow-right-24: Python template](python.md)
 
+-   :material-file-document-outline:{ .lg .middle } **LaTeX paper**
+
+    ---
+
+    An empirical paper outline that reads tables and figures straight from your code.
+
+    [:octicons-arrow-right-24: Paper template](paper.md)
+
 </div>
 
 ## The same six parts, in every language
