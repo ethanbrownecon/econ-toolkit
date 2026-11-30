@@ -27,7 +27,7 @@ Labor economics studies how people work and earn: wages, employment, education a
 
 - [Project 1: Wages and education](../projects/wages.md): clean survey data and estimate a wage regression
 - [Replication: job training](../projects/replication-lalonde.md): does training raise earnings?
-- [Instrumental variables](../econometrics/iv.md): Card's estimate of the return to schooling
+- [Replication: What is a year of college worth?](../projects/replication-card.md): Card's instrumental-variables estimate of the return to schooling
 
 ## Starter project: the gender wage gap
 

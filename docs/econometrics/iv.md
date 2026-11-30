@@ -120,6 +120,10 @@ The IV estimate is **larger** than OLS, which surprises many students. One expla
 - **Using a bad instrument because it is significant.** A strong first stage says nothing about exclusion.
 - **Forgetting it is a local effect.** IV estimates the effect for "compliers", the people the instrument moves. That may differ from the average effect.
 
+## Practice
+
+The [Card replication](../projects/replication-card.md) walks through this example step by step, with Card's full set of controls, balance checks and a second instrument.
+
 ## Learn more
 
 - [The Effect, chapter 19: Instrumental variables](https://theeffectbook.net/ch-InstrumentalVariables.html)

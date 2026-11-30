@@ -50,7 +50,7 @@ New to all of this? This page gives you an order to work through the site, so yo
 
 ### Week 6: Do real research
 
-- [ ] Work through the [Hansen replication](projects/replication-hansen.md) (regression discontinuity) the [Castle Doctrine replication](projects/replication-castle.md) (difference-in-differences) or the [LaLonde replication](projects/replication-lalonde.md) (matching)
+- [ ] Work through the [Hansen replication](projects/replication-hansen.md) (regression discontinuity) the [Castle Doctrine replication](projects/replication-castle.md) (difference-in-differences) the [LaLonde replication](projects/replication-lalonde.md) (matching) or the [Card replication](projects/replication-card.md) (instrumental variables)
 - [ ] Write up your results following [Write your first paper](writing/paper.md), using the [paper template](templates/paper.md), with one table and one figure exported from code
 
 **Goal:** you have replicated a published paper and written it up like a researcher.

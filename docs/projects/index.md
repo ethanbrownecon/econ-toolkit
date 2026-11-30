@@ -54,6 +54,16 @@ Learn by doing. Each project takes one dataset from start to finish, with every 
 
     [:octicons-arrow-right-24: Start](replication-lalonde.md)
 
+-   :material-school:{ .lg .middle } **Replication: What is a year of college worth?**
+
+    ---
+
+    Card (1995): use growing up near a college as an instrument for schooling, from balance checks to overidentification tests.
+
+    **Level:** Intermediate · **Time:** 90 minutes · **Stata, R, Python**
+
+    [:octicons-arrow-right-24: Start](replication-card.md)
+
 -   :material-spotify:{ .lg .middle } **Fun project: Your Spotify listening**
 
     ---

@@ -92,6 +92,7 @@ nav:
       - "Replication: Drunk driving (RD)": projects/replication-hansen.md
       - "Replication: Stand your ground laws (DiD)": projects/replication-castle.md
       - "Replication: Job training (matching)": projects/replication-lalonde.md
+      - "Replication: Return to schooling (IV)": projects/replication-card.md
       - "Fun project: Spotify": projects/spotify.md
       - "Fun project: Home advantage": projects/home-advantage.md
   - Data:

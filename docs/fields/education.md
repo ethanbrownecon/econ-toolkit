@@ -25,7 +25,7 @@ The economics of education studies how schooling is produced and what it is wort
 
 ## Projects on this site
 
-- [Instrumental variables](../econometrics/iv.md): the return to schooling, using distance to college
+- [Replication: What is a year of college worth?](../projects/replication-card.md): the return to schooling, using distance to college
 - [Project 1: Wages and education](../projects/wages.md)
 
 ## Starter project: does school spending raise test scores?
