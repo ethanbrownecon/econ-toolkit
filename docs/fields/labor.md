@@ -26,6 +26,7 @@ Labor economics studies how people work and earn: wages, employment, education a
 ## Projects on this site
 
 - [Project 1: Wages and education](../projects/wages.md): clean survey data and estimate a wage regression
+- [Replication: Do minimum wages cost jobs?](../projects/replication-card-krueger.md): Card and Krueger's New Jersey fast-food study
 - [Replication: job training](../projects/replication-lalonde.md): does training raise earnings?
 - [Replication: What is a year of college worth?](../projects/replication-card.md): Card's instrumental-variables estimate of the return to schooling
 
@@ -79,7 +80,7 @@ Education and experience explain only a quarter of the gap. The rest could refle
 
 1. **The gap today.** Download recent CPS data from IPUMS. Has the gap shrunk since 1976? Add occupation controls.
 2. **Returns by degree.** Compare wages for high school, some college and college graduates. Does the return differ by sex?
-3. **Minimum wages.** Use BLS county data to compare teen employment in neighboring counties across a state border with different minimum wages.
+3. **Minimum wages today.** After the [Card and Krueger replication](../projects/replication-card-krueger.md), use BLS county data to compare teen employment in neighboring counties across a state border with different minimum wages.
 4. **Union premium.** Use the [panel data page](../econometrics/panel.md) as a template and test whether the union premium has changed over time.
 
 ## Classic papers

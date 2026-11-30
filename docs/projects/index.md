@@ -24,6 +24,16 @@ Learn by doing. Each project takes one dataset from start to finish, with every 
 
     [:octicons-arrow-right-24: Start](fred.md)
 
+-   :material-hamburger:{ .lg .middle } **Replication: Do minimum wages cost jobs?**
+
+    ---
+
+    Card and Krueger (1994): compare fast-food restaurants in New Jersey and Pennsylvania with a two-by-two difference-in-differences. A good first replication.
+
+    **Level:** Beginner · **Time:** 60 minutes · **Stata, R, Python**
+
+    [:octicons-arrow-right-24: Start](replication-card-krueger.md)
+
 -   :material-gavel:{ .lg .middle } **Replication: Drunk driving and deterrence**
 
     ---

@@ -202,6 +202,11 @@ The fix: estimators that only compare treated units with **not-yet-treated or ne
 
 **Check:** the overall effect is **−0.040**, and the average post-treatment event-study effect is about **−0.077**. Here TWFE (−0.037) is not far off, but in other settings the gap can be large. With staggered timing, report Callaway and Sant'Anna (or a similar modern estimator) at least as a robustness check.
 
+## Practice
+
+- [Replication: Do minimum wages cost jobs?](../projects/replication-card-krueger.md): Card and Krueger's classic two-by-two, from the table of means to store fixed effects
+- [Replication: Stand your ground laws](../projects/replication-castle.md): staggered timing with many states, from two-way fixed effects to Callaway and Sant'Anna
+
 ## Common mistakes
 
 - **Skipping the pre-trends check.** Always show an event study. Flat pre-treatment effects make parallel trends believable. They do not prove it.

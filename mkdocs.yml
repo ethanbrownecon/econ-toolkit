@@ -89,6 +89,7 @@ nav:
       - Overview: projects/index.md
       - "Project 1: Wages and education": projects/wages.md
       - "Project 2: The economy in charts": projects/fred.md
+      - "Replication: Minimum wages (DiD)": projects/replication-card-krueger.md
       - "Replication: Drunk driving (RD)": projects/replication-hansen.md
       - "Replication: Stand your ground laws (DiD)": projects/replication-castle.md
       - "Replication: Job training (matching)": projects/replication-lalonde.md
