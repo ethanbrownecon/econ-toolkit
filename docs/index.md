@@ -183,6 +183,12 @@ Labor, development, health, finance, trade and eleven more: each [field page](fi
 
     [:octicons-arrow-right-24: Read](experiments/index.md)
 
+-   :material-printer-outline:{ .lg .middle } **Cheat sheet**
+
+    The most-used commands in Stata, R and Python, on one printable page.
+
+    [:octicons-arrow-right-24: Print it](cheatsheet.md)
+
 -   :material-lifebuoy:{ .lg .middle } **Troubleshooting**
 
     A routine for fixing any error, and the most common errors by tool.

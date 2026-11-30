@@ -151,6 +151,7 @@ nav:
   - Resources:
       - Other resources: resources/index.md
       - Troubleshooting: troubleshooting.md
+      - Cheat sheet: cheatsheet.md
 
 markdown_extensions:
   - admonition

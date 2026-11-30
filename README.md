@@ -47,7 +47,7 @@ It is written for **undergraduates and new research assistants**. Every page is 
 | **[Experiments](https://ethanbrownecon.github.io/econ-toolkit/experiments/)** | Power and randomization in Stata, R and Python, a tested oTree public goods game, z-Tree, surveys and participant recruitment |
 | **[Coming from…](https://ethanbrownecon.github.io/econ-toolkit/coming-from/)** | Line-by-line translation tables: Stata → R/Python, Excel → Stata/R/Python and R → Python |
 | **[Guides](https://ethanbrownecon.github.io/econ-toolkit/latex/)** | LaTeX, R, Stata, Python, SQL, data visualization, machine learning and reproducible research |
-| **[Resources](https://ethanbrownecon.github.io/econ-toolkit/resources/)** | The best free books, courses and documentation, plus a troubleshooting guide |
+| **[Resources](https://ethanbrownecon.github.io/econ-toolkit/resources/)** | The best free books, courses and documentation, plus a troubleshooting guide and a printable cheat sheet |
 
 ## Roadmap
 
