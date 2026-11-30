@@ -1,0 +1,113 @@
+% ==============================================================================
+% Slides template for presenting an empirical economics paper
+% Folder layout: this file in paper/, tables and figures in output/
+% Build: latexmk -pdf slides.tex   (or click Recompile in Overleaf)
+% ==============================================================================
+
+\documentclass[aspectratio=169, 11pt]{beamer}
+
+% --- A clean look --------------------------------------------------------------
+\usetheme{default}
+\setbeamertemplate{navigation symbols}{}                % hide the clutter in the corner
+\setbeamertemplate{footline}[frame number]              % slide numbers
+\setbeamertemplate{itemize items}[circle]
+\definecolor{brand}{RGB}{15, 118, 110}
+\setbeamercolor{frametitle}{fg=brand}
+\setbeamercolor{title}{fg=brand}
+\setbeamercolor{itemize item}{fg=brand}
+\setbeamerfont{frametitle}{series=\bfseries}
+
+% --- Tables, figures and maths -------------------------------------------------
+\usepackage{booktabs}          % used by esttab, etable and modelsummary
+\usepackage{threeparttable}    % used by pyfixest's etable
+\usepackage{makecell}          % used by pyfixest's etable
+\usepackage{tabularx}          % used by pyfixest's etable
+\usepackage{amsmath}
+\usepackage{adjustbox}         % shrinks big tables to fit a slide
+\graphicspath{{../output/figures/}}
+
+% ==============================================================================
+\title{Your Title States the Question}
+\author{Your Name}
+\institute{University Name}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% --- 1. Question --------------------------------------------------------------
+\begin{frame}{The question}
+  \begin{itemize}
+    \item Does more education raise wages?
+    \item Why it matters: one sentence a non-economist would care about
+    \item What I do: data and method in one line
+    \item \textbf{Main result:} one more year of school $\rightarrow$ about 9\% higher wages
+  \end{itemize}
+\end{frame}
+
+% --- 2. Data ------------------------------------------------------------------
+\begin{frame}{Data}
+  \begin{itemize}
+    \item Source, years, number of observations
+    \item The outcome and the main explanatory variable
+    \item Anything unusual about the sample
+  \end{itemize}
+\end{frame}
+
+% --- 3. Strategy --------------------------------------------------------------
+\begin{frame}{Empirical strategy}
+  \[
+    \ln(\text{wage}_i) = \beta_0 + \beta_1\, \text{educ}_i + X_i'\gamma + \varepsilon_i
+  \]
+  \begin{itemize}
+    \item $\beta_1$: the return to a year of education
+    \item Why this comparison is believable, and what could go wrong
+  \end{itemize}
+\end{frame}
+
+% --- 4. A figure --------------------------------------------------------------
+\begin{frame}{The raw relationship}
+  \centering
+  \includegraphics[height=0.75\textheight]{wage_educ.pdf}
+\end{frame}
+
+% --- 5. The main table --------------------------------------------------------
+\begin{frame}{Main results}
+  % Shrinks the table to fit the slide, whatever its size
+  \begin{adjustbox}{max totalsize={\linewidth}{0.82\textheight}, center}
+    \begin{minipage}{0.85\linewidth}
+      \input{../output/tables/wage_regs.tex}
+    \end{minipage}
+  \end{adjustbox}
+\end{frame}
+
+% --- 6. Reveal points one at a time -------------------------------------------
+\begin{frame}{Robustness}
+  \begin{itemize}
+    \item<1-> Other specifications give similar estimates
+    \item<2-> Results hold in other samples
+    \item<3-> What could still bias the result
+  \end{itemize}
+\end{frame}
+
+% --- 7. Conclusion ------------------------------------------------------------
+\begin{frame}{Conclusion}
+  \begin{itemize}
+    \item The answer to the question, in one sentence
+    \item The main limitation
+    \item What comes next
+  \end{itemize}
+  \vfill
+  \centering \Large Thank you
+\end{frame}
+
+% --- Backup slides: after the end, for questions --------------------------------
+\appendix
+\begin{frame}{Backup: additional results}
+  Extra tables you may need when answering questions.
+\end{frame}
+
+\end{document}

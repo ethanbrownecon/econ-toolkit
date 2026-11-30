@@ -5,7 +5,7 @@
 
 A ready-to-fill outline of an empirical economics paper. It loads every package needed for regression tables from Stata's `esttab`, R's `etable` and Python's `pyfixest`, reads tables and figures straight from your project's `output/` folder, and formats citations in author-year style. It compiles as is, with your own tables in place of the example.
 
-See [Write your first paper](../writing/paper.md) for what goes in each section.
+See [Write your first paper](../writing/paper.md) for what goes in each section, and the [Beamer slides template](slides.md) to present it.
 
 ## Where it goes
 

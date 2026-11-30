@@ -38,6 +38,14 @@ These templates give Stata, R and Python the same structure. Download one, chang
 
     [:octicons-arrow-right-24: Paper template](paper.md)
 
+-   :material-presentation:{ .lg .middle } **Beamer slides**
+
+    ---
+
+    Widescreen slides for presenting the paper, using the same tables and figures.
+
+    [:octicons-arrow-right-24: Slides template](slides.md)
+
 </div>
 
 ## The same six parts, in every language

@@ -162,7 +162,7 @@ LaTeX handles citations with a **BibTeX** file of references. Google Scholar, jo
 
 ## Present your paper
 
-Turn the paper into slides with LaTeX's Beamer class: see [Beamer slides](../latex/README.md#beamer-slides). A good talk covers the question, why it matters, the data and design, one main result, and one robustness check, in about one slide per minute.
+Turn the paper into slides with the [Beamer slides template](../templates/slides.md), which reads the same tables and figures as your paper. See also [Beamer slides](../latex/README.md#beamer-slides) in the LaTeX guide. A good talk covers the question, why it matters, the data and design, one main result, and one robustness check, in about one slide per minute.
 
 ## Learn more
 

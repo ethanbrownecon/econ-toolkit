@@ -84,6 +84,7 @@ nav:
       - R script: templates/r.md
       - Python script: templates/python.md
       - LaTeX paper: templates/paper.md
+      - Beamer slides: templates/slides.md
   - Projects:
       - Overview: projects/index.md
       - "Project 1: Wages and education": projects/wages.md
