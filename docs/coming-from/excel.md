@@ -33,7 +33,7 @@ Install the packages once. Then load them at the top of every script.
     # pip install pandas numpy openpyxl seaborn statsmodels
 
     # Put at the top of every script
-    import numpy as np                       # maths
+    import numpy as np                       # math
     import pandas as pd                      # data work
     import seaborn as sns                    # charts
     import statsmodels.formula.api as smf    # regression

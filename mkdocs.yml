@@ -158,6 +158,8 @@ nav:
       - Reproducible research: reproducible-research/README.md
   - Resources:
       - Other resources: resources/index.md
+      - Recommended books: resources/books.md
+      - Economists and their ideas: resources/economists.md
       - Troubleshooting: troubleshooting.md
       - Cheat sheet: cheatsheet.md
 

@@ -19,7 +19,7 @@ You already know how to do something in R. This page shows you the same thing in
 # pip install pandas numpy pyfixest seaborn
 
 # Put at the top of every script
-import numpy as np                 # maths
+import numpy as np                 # math
 import pandas as pd                # data work
 import pyfixest as pf              # regressions
 import seaborn as sns              # charts

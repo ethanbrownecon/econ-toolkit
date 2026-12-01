@@ -46,6 +46,9 @@ Economics runs on papers. These guides help you find research, read it well, und
 
 </div>
 
+!!! tip "Who's who"
+    Meet the economists behind the ideas on the [economists and their ideas](../resources/economists.md) page, and find books to read on the [recommended books](../resources/books.md) page.
+
 ## A path through these guides
 
 1. Pick a topic from the [fields pages](../fields/index.md).

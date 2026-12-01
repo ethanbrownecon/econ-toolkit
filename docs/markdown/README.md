@@ -104,14 +104,14 @@ Common language names: `stata`, `r`, `python`, `sql`, `bash`, `latex`, `json`, `
 
 ## Maths
 
-Many Markdown tools, including GitHub, Jupyter and Quarto, render LaTeX maths between dollar signs.
+Many Markdown tools, including GitHub, Jupyter and Quarto, render LaTeX math between dollar signs.
 
 | You type | Where it appears |
 |---|---|
 | `$y_i = \beta_0 + \beta_1 x_i + \varepsilon_i$` | Inside the sentence |
 | `$$\hat\beta = (X'X)^{-1}X'y$$` | On its own line, centered |
 
-See the [LaTeX guide](../latex/README.md#equations) for the maths commands.
+See the [LaTeX guide](../latex/README.md#equations) for the math commands.
 
 ## Quotes, footnotes and comments
 

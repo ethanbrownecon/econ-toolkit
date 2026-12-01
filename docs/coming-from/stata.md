@@ -34,7 +34,7 @@ Install the packages once. Then load them at the top of every script.
     # pip install pandas numpy pyfixest statsmodels openpyxl
 
     # Put at the top of every script
-    import numpy as np                       # maths
+    import numpy as np                       # math
     import pandas as pd                      # data work
     import pyfixest as pf                    # regressions
     import statsmodels.formula.api as smf    # logit, probit

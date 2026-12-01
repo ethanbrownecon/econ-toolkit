@@ -48,7 +48,7 @@ It is written for **undergraduates and new research assistants**. Every page is 
 | **[Research](https://ethanbrownecon.github.io/econ-toolkit/research/)** | How to read an economics paper, finding papers and managing references with Zotero, a guide to economics journals, the full JEL code list, and writing your first paper |
 | **[Coming from…](https://ethanbrownecon.github.io/econ-toolkit/coming-from/)** | Line-by-line translation tables: Stata → R/Python, Excel → Stata/R/Python and R → Python |
 | **[Guides](https://ethanbrownecon.github.io/econ-toolkit/latex/)** | LaTeX, R, Stata, Python, SQL, data visualization, machine learning and reproducible research |
-| **[Resources](https://ethanbrownecon.github.io/econ-toolkit/resources/)** | The best free books, courses and documentation, plus a troubleshooting guide and a printable cheat sheet |
+| **[Resources](https://ethanbrownecon.github.io/econ-toolkit/resources/)** | The best free books, courses and documentation, recommended books, well-known economists and their ideas, a troubleshooting guide and a printable cheat sheet |
 
 ## Roadmap
 

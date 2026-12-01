@@ -10,6 +10,9 @@ The best free guides, books and official documentation for each tool, picked for
 !!! tip "How to use this page"
     Each section starts with one **Start here** pick. If you only have time for one resource, use that one. Come back to the others when you need more depth.
 
+!!! info "Also on this site"
+    [Recommended books](books.md), from popular economics to textbooks, and [economists and their ideas](economists.md), with links to every Nobel laureate's biography.
+
 ## If you only bookmark six
 
 <div class="grid cards" markdown>
@@ -94,7 +97,7 @@ The best free guides, books and official documentation for each tool, picked for
 
 | Resource | What it is | Level |
 |---|---|---|
-| **[The Effect](https://theeffectbook.net/)** <span class="pick">Start here</span> | Research design and causal inference, explained without heavy maths | Beginner |
+| **[The Effect](https://theeffectbook.net/)** <span class="pick">Start here</span> | Research design and causal inference, explained without heavy math | Beginner |
 | [Causal Inference: The Mixtape](https://mixtape.scunning.com/) | Difference-in-differences, regression discontinuity, IV and more, with code | Intermediate |
 | [Introduction to Econometrics with R](https://www.econometrics-with-r.org/) | Follows Stock and Watson's textbook, chapter by chapter | Beginner |
 
