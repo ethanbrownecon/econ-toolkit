@@ -63,6 +63,9 @@ Heteroskedasticity (error variance that differs across observations) does not bi
 
 ## Read the output
 
+!!! tip "Explain your own output"
+    Paste any regression output into the [regression output explainer](../reference/explain.md) for a line-by-line explanation.
+
 **Check:** the coefficient on `educ` is **0.081**, with an R² of 0.43.
 
 | Number | What it tells you |
