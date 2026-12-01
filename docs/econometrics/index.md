@@ -28,7 +28,11 @@ Each method below is a different strategy for getting around selection bias:
 
 ## Which method should I use?
 
-Start from your data and your setting, not from the method.
+Start from your data and your setting, not from the method. Answer a few questions and get a suggestion:
+
+<div id="mc-app" class="mc"><p>Loading…</p></div>
+
+Or scan the whole map:
 
 | Your situation | Try |
 |---|---|
