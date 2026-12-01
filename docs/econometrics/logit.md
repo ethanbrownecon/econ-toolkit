@@ -101,6 +101,10 @@ Other numbers you will see:
 - **Logit or probit:** pick one. They almost always give similar marginal effects. Logit is more common in applied economics and medicine because of odds ratios.
 - **LPM:** fine for average effects, especially with fixed effects or IV, where logit and probit get complicated. Always use robust standard errors with an LPM.
 
+## Practice
+
+The [Spotify project](../projects/spotify.md#74-logit-and-probit) compares the linear probability model, logit and probit on your own listening history: what makes you skip a song?
+
 ## Common mistakes
 
 - **Reporting raw logit coefficients as probabilities.** −1.443 does not mean a 144% drop. Use marginal effects.

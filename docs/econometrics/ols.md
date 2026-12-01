@@ -83,6 +83,11 @@ Heteroskedasticity (error variance that differs across observations) does not bi
 | \(y = \beta \ln x\) | A 1% increase in x changes y by \(\beta/100\) units |
 | \(\ln y = \beta \ln x\) | A 1% increase in x changes y by \(\beta\)% (an elasticity) |
 
+## Practice
+
+- [Project 1: Wages and education](../projects/wages.md): clean survey data and estimate a wage regression
+- [Spotify project, Step 7](../projects/spotify.md#step-7-regressions-the-economics-of-your-playlist): dummies, interactions, logs and fixed effects on your own listening history
+
 ## Common mistakes
 
 - **Reading a coefficient as causal without a design.** Here, people with more education may also have more ability, which raises wages on its own. The 8.1% is a correlation, holding the controls fixed. See [IV](iv.md) for one fix.

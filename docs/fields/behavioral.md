@@ -34,6 +34,7 @@ The [Experiments](../experiments/index.md) section covers power calculations, ra
 
 ## Projects on this site
 
+- [Fun project: Your Spotify listening](../projects/spotify.md): revealed preference and diminishing marginal utility in your own skips
 - [Replication: job training](../projects/replication-lalonde.md): a randomized experiment as the benchmark every other method must match
 
 ## Starter project: do small incentives matter?

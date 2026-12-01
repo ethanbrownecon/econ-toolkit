@@ -78,9 +78,9 @@ Learn by doing. Each project takes one dataset from start to finish, with every 
 
     ---
 
-    Download your own listening history and find your real top artists, your listening hours and your most-skipped songs.
+    Download your own listening history, find your real top artists, then run regressions, from dummies and interactions to logit, to test whether songs wear out.
 
-    **Level:** Beginner · **Time:** 1 hour · **R, Python**
+    **Level:** Beginner · **Time:** 2 hours · **R, Python**
 
     [:octicons-arrow-right-24: Start](spotify.md)
 
