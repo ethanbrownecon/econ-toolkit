@@ -58,6 +58,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/mathjax.js
+  - javascripts/flashcards.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 extra:
@@ -159,6 +160,7 @@ nav:
   - Resources:
       - Other resources: resources/index.md
       - Economics dictionary: resources/dictionary.md
+      - Flashcards: resources/flashcards.md
       - Recommended books: resources/books.md
       - Economists and their ideas: resources/economists.md
       - Troubleshooting: troubleshooting.md

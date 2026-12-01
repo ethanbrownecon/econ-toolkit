@@ -2,6 +2,9 @@
 
 Short, plain-English definitions of the terms you will hear in economics classes, news and papers. Each term has a topic label, so you can see which part of economics it comes from.
 
+!!! example "Study with flashcards"
+    Quiz yourself on every term here, and on the econometrics glossary, with the [flashcards](flashcards.md). Your progress is saved in your browser.
+
 !!! tip "Find a term fast"
     Jump to a letter below, or press ++ctrl+f++ (++cmd+f++ on a Mac). Terms in **bold** inside a definition have their own entry. For statistics and research-method terms, such as *standard error* or *instrument*, see the [econometrics glossary](../econometrics/glossary.md).
 
