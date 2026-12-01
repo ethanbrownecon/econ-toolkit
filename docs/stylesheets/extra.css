@@ -1046,3 +1046,85 @@
 .md-typeset details > summary::after {
   background-color: var(--md-default-fg-color--light) !important;
 }
+
+/* Run code in the browser (javascripts/runner.js) ------------------------ */
+
+.md-typeset .highlight.has-run {
+  position: relative;
+}
+
+.md-typeset .run-btn {
+  position: absolute;
+  right: 2.4rem;
+  top: 0.45rem;
+  z-index: 2;
+  font-family: var(--sans);
+  font-size: 0.6rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color--light);
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.md-typeset .run-btn:hover {
+  color: var(--brand);
+  border-color: var(--brand);
+  opacity: 1;
+}
+
+.md-typeset .run-btn:disabled {
+  opacity: 0.4;
+  cursor: progress;
+}
+
+.md-typeset .run-out {
+  margin: -0.4rem 0 1rem;
+  padding: 0.6rem 0.9rem;
+  border-left: 3px solid var(--brand);
+  background: var(--md-code-bg-color);
+  border-radius: 0 0 var(--radius) var(--radius);
+  font-size: 0.68rem;
+  overflow-x: auto;
+}
+
+.md-typeset .run-out:empty {
+  display: none;
+}
+
+.md-typeset .run-status {
+  font-family: var(--sans);
+  font-size: 0.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--md-default-fg-color--light);
+  margin: 0 0 0.4rem;
+}
+
+.md-typeset .run-out pre {
+  margin: 0 0 0.5rem;
+  background: none;
+  white-space: pre;
+  font-size: 0.65rem;
+}
+
+.md-typeset .run-out pre.run-err {
+  color: #b91c1c;
+  white-space: pre-wrap;
+}
+
+.md-typeset .run-out canvas,
+.md-typeset .run-out img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  background: #fff;
+}
+
+@media print {
+  .md-typeset .run-btn { display: none; }
+}

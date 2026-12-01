@@ -5,6 +5,14 @@ New to all of this? This page gives you an order to work through the site, so yo
 !!! tip "How long does it take?"
     The core path takes about **six weeks at three to four hours a week**. Each step lists what to read and what to do. Tick the boxes as you go. They reset when you reload the page, so keep your own notes too.
 
+## Features that help you learn
+
+- **Run code in your browser.** Most R code blocks, and Python blocks that do not use pyfixest, have a **▶ Run** button. R and Python start inside your browser, with nothing to install. The first run takes 10 to 60 seconds while packages download. Running a block also runs the earlier code on the page, so data and variables carry over. Stata cannot run in a browser.
+- **Interactive demos.** The chapters on [linear regression](econometrics/ols.md), [instrumental variables](econometrics/iv.md), [regression discontinuity](econometrics/rd.md) and [difference-in-differences](econometrics/did.md) have simulations you control with sliders.
+- **Tools.** [Which method should I use?](econometrics/index.md#which-method-should-i-use), the [data source finder](data/datasets.md#find-a-source), the [command translator](reference/translator.md) and the [regression output explainer](reference/explain.md).
+- **Track your progress.** Press **Mark as read** at the end of a page. A check mark appears in the sidebar, and the home page shows how far you have come. It is saved in your browser only.
+- **Read offline.** [Download the whole book as a PDF](https://ethanbrownecon.github.io/econ-toolkit/econ-toolkit.pdf).
+
 ## The core path
 
 ### Week 1: Set up your computer

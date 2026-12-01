@@ -63,6 +63,7 @@ extra_javascript:
   - javascripts/chooser.js
   - javascripts/explain.js
   - javascripts/demos.js
+  - javascripts/runner.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 extra:
@@ -236,6 +237,7 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.highlight:
       anchor_linenums: true
+      pygments_lang_class: true
   - pymdownx.inlinehilite
   - pymdownx.keys
   - pymdownx.superfences
