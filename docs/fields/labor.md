@@ -85,6 +85,20 @@ Education and experience explain only a quarter of the gap. The rest could refle
 3. **Minimum wages today.** After the [Card and Krueger replication](../projects/replication-card-krueger.md), use BLS county data to compare teen employment in neighboring counties across a state border with different minimum wages.
 4. **Union premium.** Use the [panel data page](../econometrics/panel.md) as a template and test whether the union premium has changed over time.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Gary Becker](https://www.nobelprize.org/prizes/economic-sciences/1992/becker/facts/) (Nobel 1992) | Human capital: schooling and training as investments; the economics of discrimination |
+| [Jacob Mincer](https://en.wikipedia.org/wiki/Jacob_Mincer) | The Mincer equation: log wages on schooling and experience, the regression in [Project 1](../projects/wages.md) |
+| [Christopher Pissarides](https://www.nobelprize.org/prizes/economic-sciences/2010/pissarides/facts/) (Nobel 2010), [Dale Mortensen](https://www.nobelprize.org/prizes/economic-sciences/2010/mortensen/facts/) (Nobel 2010) and [Peter Diamond](https://www.nobelprize.org/prizes/economic-sciences/2010/diamond/facts/) (Nobel 2010) | Search frictions: why unemployment and vacancies exist at the same time |
+| [David Card](https://www.nobelprize.org/prizes/economic-sciences/2021/card/facts/) (Nobel 2021) and [Alan Krueger](https://en.wikipedia.org/wiki/Alan_Krueger) | Natural experiments on minimum wages, immigration and schooling. See the [replication](../projects/replication-card-krueger.md). |
+| [Claudia Goldin](https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/facts/) (Nobel 2023) | The history of women's work and the gender pay gap |
+| [David Autor](https://en.wikipedia.org/wiki/David_Autor) | How technology and trade with China changed jobs and wages |
+| [George Borjas](https://en.wikipedia.org/wiki/George_Borjas) | The effects of immigration on native workers' wages |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Card and Krueger (1994), "Minimum Wages and Employment", *American Economic Review*

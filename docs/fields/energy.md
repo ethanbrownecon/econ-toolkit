@@ -139,6 +139,19 @@ The levels regression says 3.3 cents, more than the 2.4 cents of mechanical pass
 3. **Heat and crops.** Combine USDA NASS county corn yields with NOAA temperature data. How much do days above 30°C reduce yields?
 4. **Food prices.** Use FRED to compare the food CPI with fertilizer and diesel prices during the 2021–2022 surge.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Harold Hotelling](https://en.wikipedia.org/wiki/Harold_Hotelling) | How exhaustible resources such as oil should be priced and used over time |
+| [Theodore Schultz](https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/facts/) (Nobel 1979) | Agriculture and farmers' human capital in development |
+| [Zvi Griliches](https://en.wikipedia.org/wiki/Zvi_Griliches) | How farmers adopted hybrid corn: a classic study of technology diffusion |
+| [James Hamilton](https://en.wikipedia.org/wiki/James_D._Hamilton) | Oil price shocks and recessions |
+| [Severin Borenstein](https://en.wikipedia.org/wiki/Severin_Borenstein) | How electricity markets work, and how they can be manipulated |
+| [William Nordhaus](https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/facts/) (Nobel 2018) | Climate change and energy policy |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Borenstein, Cameron and Gilbert (1997), "Do Gasoline Prices Respond Asymmetrically to Crude Oil Price Changes?", *Quarterly Journal of Economics*

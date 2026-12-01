@@ -38,6 +38,21 @@ The macro starter is a full guided project on this site: **[Project 2: The econo
 3. **State business cycles.** Use FRED's state unemployment series (such as `CAUR`) to see which states were hit hardest in 2008 and 2020, and relate it to industry mix.
 4. **Inflation expectations.** Compare actual inflation with the University of Michigan's inflation expectations series (`MICH`).
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes) | Aggregate demand, and fiscal policy in recessions |
+| [Milton Friedman](https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/facts/) (Nobel 1976) | Monetarism, the permanent income hypothesis and the natural rate |
+| [Robert Solow](https://www.nobelprize.org/prizes/economic-sciences/1987/solow/facts/) (Nobel 1987) | The Solow growth model |
+| [Robert Lucas](https://www.nobelprize.org/prizes/economic-sciences/1995/lucas/facts/) (Nobel 1995) | Rational expectations and the Lucas critique |
+| [Finn Kydland](https://www.nobelprize.org/prizes/economic-sciences/2004/kydland/facts/) (Nobel 2004) and [Edward Prescott](https://www.nobelprize.org/prizes/economic-sciences/2004/prescott/facts/) (Nobel 2004) | Credible policy rules and real business cycles |
+| [Thomas Sargent](https://www.nobelprize.org/prizes/economic-sciences/2011/sargent/facts/) (Nobel 2011) and [Christopher Sims](https://www.nobelprize.org/prizes/economic-sciences/2011/sims/facts/) (Nobel 2011) | Measuring cause and effect in the macroeconomy |
+| [Ben Bernanke](https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/facts/) (Nobel 2022) | Banks and financial crises; chaired the Federal Reserve in 2008 |
+| [Robert Hall](https://www.nobelprize.org/prizes/economic-sciences/2026/hall/facts/) (Nobel 2026) and [Michael Woodford](https://www.nobelprize.org/prizes/economic-sciences/2026/woodford/facts/) (Nobel 2026) | Macro models built on household and firm decisions, used to guide stabilization policy |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Okun (1962), "Potential GNP: Its Measurement and Significance", *Proceedings of the Business and Economic Statistics Section, American Statistical Association*

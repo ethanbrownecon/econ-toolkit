@@ -89,6 +89,19 @@ Why? A large country contains more variety within its borders, so more of its tr
 3. **The China shock.** Using Census trade data, track US imports from China since 2000 by industry.
 4. **Tariffs.** Compare US import prices for goods hit by the 2018 tariffs with goods that were not.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Adam Smith](https://en.wikipedia.org/wiki/Adam_Smith) and [David Ricardo](https://en.wikipedia.org/wiki/David_Ricardo) | Gains from specialization, and comparative advantage |
+| [Bertil Ohlin](https://www.nobelprize.org/prizes/economic-sciences/1977/ohlin/facts/) (Nobel 1977) | The Heckscher-Ohlin model: trade based on countries' resources |
+| [Robert Mundell](https://www.nobelprize.org/prizes/economic-sciences/1999/mundell/facts/) (Nobel 1999) | Exchange rates, capital flows and optimum currency areas |
+| [Paul Krugman](https://www.nobelprize.org/prizes/economic-sciences/2008/krugman/facts/) (Nobel 2008) | New trade theory: trade between similar countries |
+| [Marc Melitz](https://en.wikipedia.org/wiki/Marc_Melitz) | Heterogeneous firms: why only the most productive firms export |
+| [David Autor](https://en.wikipedia.org/wiki/David_Autor) | The "China shock" and its effect on US manufacturing workers |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Alesina and Wacziarg (1998), "Openness, Country Size and Government", *Journal of Public Economics*

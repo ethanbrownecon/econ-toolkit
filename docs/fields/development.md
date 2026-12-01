@@ -94,6 +94,19 @@ The relationship is not causal on its own. Healthier people can work more, and r
 3. **Education and income.** Replace life expectancy with years of schooling (`SE.SCH.LIFE`) or literacy.
 4. **Growth and investment.** Use the Penn World Table to relate investment rates to growth over 30 years.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Arthur Lewis](https://www.nobelprize.org/prizes/economic-sciences/1979/lewis/facts/) (Nobel 1979) and [Theodore Schultz](https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/facts/) (Nobel 1979) | Moving labor out of farming, and investment in farmers' human capital |
+| [Amartya Sen](https://www.nobelprize.org/prizes/economic-sciences/1998/sen/facts/) (Nobel 1998) | Famines, poverty measurement and development as freedom |
+| [Angus Deaton](https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/facts/) (Nobel 2015) | Measuring poverty and well-being with household surveys |
+| [Abhijit Banerjee](https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/facts/) (Nobel 2019), [Esther Duflo](https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/facts/) (Nobel 2019) and [Michael Kremer](https://www.nobelprize.org/prizes/economic-sciences/2019/kremer/facts/) (Nobel 2019) | Randomized field experiments to find what reduces poverty |
+| [Daron Acemoglu](https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/) (Nobel 2024), [Simon Johnson](https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/facts/) (Nobel 2024) and [James Robinson](https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/facts/) (Nobel 2024) | Institutions as the root cause of prosperity |
+| [Nathan Nunn](https://en.wikipedia.org/wiki/Nathan_Nunn) | Long-run effects of history, such as the slave trades, on development today |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Preston (1975), "The Changing Relation between Mortality and Level of Economic Development", *Population Studies*

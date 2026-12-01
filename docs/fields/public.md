@@ -84,6 +84,19 @@ The US tax code lets parents deduct a personal exemption for each child. A bigge
 3. **The earned income tax credit.** Use CPS data to compare work among single mothers and single women without children before and after the 1993 EITC expansion: a classic difference-in-differences.
 4. **Sales tax salience.** Do shoppers react to taxes shown on the price tag more than taxes added at the register? Read Chetty, Looney and Kroft (2009) and design a test.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Arthur Pigou](https://en.wikipedia.org/wiki/Arthur_Cecil_Pigou) | Externalities and corrective taxes |
+| [Paul Samuelson](https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/facts/) (Nobel 1970) | The theory of public goods and how much of them to provide |
+| [James Buchanan](https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/facts/) (Nobel 1986) | Public choice: politicians and voters respond to incentives too |
+| [James Mirrlees](https://www.nobelprize.org/prizes/economic-sciences/1996/mirrlees/facts/) (Nobel 1996) | Optimal income taxation when the government cannot see people's ability |
+| [Emmanuel Saez](https://en.wikipedia.org/wiki/Emmanuel_Saez) | Top incomes, inequality and optimal tax rates |
+| [Raj Chetty](https://en.wikipedia.org/wiki/Raj_Chetty) | Economic mobility, and how people respond to taxes and social programs |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Whittington, Alm and Peters (1990), "Fertility and the Personal Exemption: Implicit Pronatalist Policy in the United States", *American Economic Review*

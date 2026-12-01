@@ -88,6 +88,20 @@ Spending is in logs, so a 10% increase in spending goes with a pass rate about 0
 3. **Enrollment cutoffs.** Some countries cap class size at 40, so a school with 41 students splits into two small classes. Read Angrist and Lavy (1999) for this [regression discontinuity](../econometrics/rd.md).
 4. **Funding and poverty.** Use NCES district data to compare spending per student in high- and low-poverty districts in your state.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Gary Becker](https://www.nobelprize.org/prizes/economic-sciences/1992/becker/facts/) (Nobel 1992) | Education as an investment in human capital |
+| [Jacob Mincer](https://en.wikipedia.org/wiki/Jacob_Mincer) | Measuring the return to a year of schooling |
+| [James Heckman](https://www.nobelprize.org/prizes/economic-sciences/2000/heckman/facts/) (Nobel 2000) | The high returns to early-childhood programs |
+| [David Card](https://www.nobelprize.org/prizes/economic-sciences/2021/card/facts/) (Nobel 2021) | Estimating the return to schooling. See the [replication](../projects/replication-card.md). |
+| [Alan Krueger](https://en.wikipedia.org/wiki/Alan_Krueger) | Class size, using the Tennessee STAR experiment |
+| [Eric Hanushek](https://en.wikipedia.org/wiki/Eric_Hanushek) | Teacher quality, school spending and student achievement |
+| [Raj Chetty](https://en.wikipedia.org/wiki/Raj_Chetty) | Long-run effects of good teachers, and college and mobility |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Krueger (1999), "Experimental Estimates of Education Production Functions", *Quarterly Journal of Economics*

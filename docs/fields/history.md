@@ -132,6 +132,20 @@ South Korea and India were equally poor in 1950. By 2022 South Korea was more th
 3. **The Great Depression.** Use the Macrohistory Database to compare how far output fell, and how fast it recovered, in countries that left the gold standard early or late.
 4. **Two thousand years.** Chart Britain, Italy and China since year 1. When did their paths split?
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Simon Kuznets](https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/facts/) (Nobel 1971) | National income accounts, and growth and inequality over time |
+| [Anna Schwartz](https://en.wikipedia.org/wiki/Anna_Schwartz) | *A Monetary History of the United States*, with Milton Friedman |
+| [Robert Fogel](https://www.nobelprize.org/prizes/economic-sciences/1993/fogel/facts/) (Nobel 1993) and [Douglass North](https://www.nobelprize.org/prizes/economic-sciences/1993/north/facts/) (Nobel 1993) | Cliometrics: economic history with data and theory |
+| [Claudia Goldin](https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/facts/) (Nobel 2023) | Two centuries of women in the labor market |
+| [Robert Allen](https://en.wikipedia.org/wiki/Robert_C._Allen) | Why the Industrial Revolution began in Britain: high wages and cheap energy |
+| [Joel Mokyr](https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts/) (Nobel 2025) | The culture of knowledge behind sustained growth |
+| [Nathan Nunn](https://en.wikipedia.org/wiki/Nathan_Nunn) | Long-run effects of historical events |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Pritchett (1997), "Divergence, Big Time", *Journal of Economic Perspectives*

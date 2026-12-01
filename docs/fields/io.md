@@ -81,6 +81,18 @@ Across routes, a 10-point rise in the largest airline's share (0.1 on this scale
 3. **Gas prices.** Compare gas stations' prices against how many competitors are nearby.
 4. **Price dispersion.** Why do passengers on the same flight pay such different fares? Read Borenstein and Rose (1994).
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Antoine Augustin Cournot](https://en.wikipedia.org/wiki/Antoine_Augustin_Cournot) | The first model of oligopoly (1838), still taught today |
+| [George Stigler](https://www.nobelprize.org/prizes/economic-sciences/1982/stigler/facts/) (Nobel 1982) | The economics of information and of regulation, including regulatory capture |
+| [Ronald Coase](https://www.nobelprize.org/prizes/economic-sciences/1991/coase/facts/) (Nobel 1991) and [Oliver Williamson](https://www.nobelprize.org/prizes/economic-sciences/2009/williamson/facts/) (Nobel 2009) | Why firms exist, and where their boundaries lie |
+| [Jean Tirole](https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/facts/) (Nobel 2014) | Market power and how to regulate concentrated industries |
+| [Ariel Pakes](https://en.wikipedia.org/wiki/Ariel_Pakes) | Methods to estimate demand and competition from market data |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Bresnahan and Reiss (1991), "Entry and Competition in Concentrated Markets", *Journal of Political Economy*

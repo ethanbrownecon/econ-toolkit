@@ -45,6 +45,20 @@ This is the worked example on the **[regression discontinuity page](../econometr
 3. **Close elections and policy.** Do cities that narrowly elect a mayor from one party spend differently? Combine election results with Census of Governments finances.
 4. **Polarization.** Use Voteview ideology scores to chart how far apart the two parties in Congress have moved since 1950.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Kenneth Arrow](https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/facts/) (Nobel 1972) | Arrow's impossibility theorem: no voting rule is perfect |
+| [Anthony Downs](https://en.wikipedia.org/wiki/Anthony_Downs) | The median voter and an economic theory of democracy |
+| [Mancur Olson](https://en.wikipedia.org/wiki/Mancur_Olson) | The logic of collective action: why small groups organize more easily |
+| [James Buchanan](https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/facts/) (Nobel 1986) | Public choice theory |
+| [Douglass North](https://www.nobelprize.org/prizes/economic-sciences/1993/north/facts/) (Nobel 1993) | Institutions as the rules of the game |
+| [Daron Acemoglu](https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/) (Nobel 2024) and [James Robinson](https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/facts/) (Nobel 2024) | Inclusive and extractive institutions |
+| [Richard Posner](https://en.wikipedia.org/wiki/Richard_Posner) | Law and economics: legal rules judged by their incentives |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Becker (1968), "Crime and Punishment: An Economic Approach", *Journal of Political Economy*

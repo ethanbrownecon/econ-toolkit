@@ -83,6 +83,18 @@ Mothers who smoke differ in other ways too, such as income, education and diet. 
 3. **Medicare at 65.** Use the NHIS to test whether insurance coverage and doctor visits jump at age 65, in the style of Card, Dobkin and Maestas (2008).
 4. **Pollution and infant health.** Combine EPA air quality data with CDC births by county.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Kenneth Arrow](https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/facts/) (Nobel 1972) | Founded health economics with a 1963 paper on uncertainty in medical care |
+| [Michael Grossman](https://en.wikipedia.org/wiki/Michael_Grossman_(economist)) | The Grossman model: health as a stock people invest in |
+| [Joseph Newhouse](https://en.wikipedia.org/wiki/Joseph_Newhouse) | Led the RAND Health Insurance Experiment on how cost sharing changes health care use |
+| [Amy Finkelstein](https://en.wikipedia.org/wiki/Amy_Finkelstein) | Health insurance markets and the Oregon Health Insurance Experiment |
+| [Anne Case](https://en.wikipedia.org/wiki/Anne_Case) and [Angus Deaton](https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/facts/) (Nobel 2015) | Rising "deaths of despair" among less-educated Americans |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Almond, Chay and Lee (2005), "The Costs of Low Birth Weight", *Quarterly Journal of Economics*

@@ -151,6 +151,19 @@ An inverted curve signals that markets expect the Fed to cut rates, which usuall
 3. **The equity premium.** Use the Kenneth French data library to compute average stock returns above Treasury bills by decade.
 4. **Mortgage spreads.** Plot the 30-year mortgage rate minus the 10-year Treasury. When does it widen, and why?
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Harry Markowitz](https://www.nobelprize.org/prizes/economic-sciences/1990/markowitz/facts/) (Nobel 1990) | Portfolio choice and diversification |
+| [William Sharpe](https://www.nobelprize.org/prizes/economic-sciences/1990/sharpe/facts/) (Nobel 1990) | The capital asset pricing model (CAPM) and beta |
+| [Franco Modigliani](https://www.nobelprize.org/prizes/economic-sciences/1985/modigliani/facts/) (Nobel 1985) | The Modigliani-Miller theorem on how firms finance themselves; life-cycle saving |
+| [Robert Merton](https://www.nobelprize.org/prizes/economic-sciences/1997/merton/facts/) (Nobel 1997) | Pricing options and other derivatives |
+| [Eugene Fama](https://www.nobelprize.org/prizes/economic-sciences/2013/fama/facts/) (Nobel 2013) and [Robert Shiller](https://www.nobelprize.org/prizes/economic-sciences/2013/shiller/facts/) (Nobel 2013) | Efficient markets versus bubbles and excess volatility |
+| [Douglas Diamond](https://www.nobelprize.org/prizes/economic-sciences/2022/diamond/facts/) (Nobel 2022) and [Philip Dybvig](https://www.nobelprize.org/prizes/economic-sciences/2022/dybvig/facts/) (Nobel 2022) | Why banks are vulnerable to runs |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Shiller (1981), "Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?", *American Economic Review*

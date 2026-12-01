@@ -80,6 +80,18 @@ Notice that bedrooms add little once size is controlled for. An extra bedroom in
 3. **Mortgage rates and prices.** Use FRED to chart the 30-year mortgage rate against the national house price index since 2000.
 4. **School districts.** Compare house prices just on either side of a school-district boundary, a [regression discontinuity](../econometrics/rd.md) design.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Charles Tiebout](https://en.wikipedia.org/wiki/Charles_Tiebout) | "Voting with your feet": people choose towns by their taxes and services |
+| [William Alonso](https://en.wikipedia.org/wiki/William_Alonso) | The bid-rent model: why land and housing cost more near city centers |
+| [Paul Krugman](https://www.nobelprize.org/prizes/economic-sciences/2008/krugman/facts/) (Nobel 2008) | Economic geography: why activity clusters in some places |
+| [Edward Glaeser](https://en.wikipedia.org/wiki/Edward_Glaeser) | Why cities succeed, and how housing regulation raises prices |
+| [Raj Chetty](https://en.wikipedia.org/wiki/Raj_Chetty) | How the neighborhood a child grows up in shapes adult income |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Roback (1982), "Wages, Rents, and the Quality of Life", *Journal of Political Economy*

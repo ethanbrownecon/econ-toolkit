@@ -109,6 +109,19 @@ The biggest jump comes from the first few cents. Standard theory says such small
 3. **Defaults and saving.** Read Madrian and Shea (2001) on automatic enrollment in retirement plans, then look for public data on default effects.
 4. **Run your own experiment.** Randomize two wordings of a survey question among classmates and test whether answers differ.
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Herbert Simon](https://www.nobelprize.org/prizes/economic-sciences/1978/simon/facts/) (Nobel 1978) | Bounded rationality: people satisfice instead of optimizing |
+| [Daniel Kahneman](https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/) (Nobel 2002) and [Amos Tversky](https://en.wikipedia.org/wiki/Amos_Tversky) | Prospect theory, loss aversion and judgment heuristics |
+| [Vernon Smith](https://www.nobelprize.org/prizes/economic-sciences/2002/smith/facts/) (Nobel 2002) | Laboratory experiments on how markets work |
+| [Thomas Schelling](https://www.nobelprize.org/prizes/economic-sciences/2005/schelling/facts/) (Nobel 2005) | Commitment, focal points and self-control |
+| [Richard Thaler](https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/facts/) (Nobel 2017) | Mental accounting and nudges |
+| [David Laibson](https://en.wikipedia.org/wiki/David_Laibson) | Present bias and why people under-save |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Kahneman and Tversky (1979), "Prospect Theory: An Analysis of Decision under Risk", *Econometrica*

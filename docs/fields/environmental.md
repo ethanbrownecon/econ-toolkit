@@ -78,6 +78,19 @@ Polluted areas may also differ in ways the data miss, such as industry, noise or
 3. **Power plant closures.** Use a [difference-in-differences](../econometrics/did.md) design around coal plant closures and nearby pollution or health.
 4. **Carbon prices.** Compare emissions in countries before and after they adopted a carbon tax, using [synthetic control](../econometrics/synthetic.md).
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Arthur Pigou](https://en.wikipedia.org/wiki/Arthur_Cecil_Pigou) | Taxing pollution to correct an externality |
+| [Harold Hotelling](https://en.wikipedia.org/wiki/Harold_Hotelling) | The Hotelling rule for using up exhaustible resources such as oil |
+| [Ronald Coase](https://www.nobelprize.org/prizes/economic-sciences/1991/coase/facts/) (Nobel 1991) | With clear property rights, bargaining can solve externalities |
+| [Elinor Ostrom](https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/) (Nobel 2009) | How communities manage shared resources such as fisheries and forests |
+| [William Nordhaus](https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/facts/) (Nobel 2018) | Integrated models of climate and the economy; the social cost of carbon |
+| [Michael Greenstone](https://en.wikipedia.org/wiki/Michael_Greenstone) | The health effects of air pollution and the value of clean air |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Harrison and Rubinfeld (1978), "Hedonic Housing Prices and the Demand for Clean Air", *Journal of Environmental Economics and Management*

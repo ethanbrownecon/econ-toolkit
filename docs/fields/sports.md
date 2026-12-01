@@ -38,6 +38,17 @@ The sports starter is a full guided project on this site: **[Fun project: Is hom
 3. **The hot hand.** After a made shot, is a basketball player more likely to make the next one? Read Miller and Sanjurjo (2018) before you trust a simple comparison.
 4. **Betting markets.** Do bookmakers' odds predict match results well? Are there teams the market consistently over- or underrates?
 
+## Well-known economists
+
+| Economist | Known for |
+|---|---|
+| [Simon Rottenberg](https://en.wikipedia.org/wiki/Simon_Rottenberg) | A 1956 paper on baseball's labor market that founded sports economics |
+| [Andrew Zimbalist](https://en.wikipedia.org/wiki/Andrew_Zimbalist) | Stadium subsidies and the business of sports |
+| [Stefan Szymanski](https://en.wikipedia.org/wiki/Stefan_Szymanski) | The economics of soccer; coauthor of *Soccernomics* |
+| [Steven Levitt](https://en.wikipedia.org/wiki/Steven_Levitt) | Using sports data to study incentives, from sumo match-fixing to penalty kicks |
+
+More on the [economists and their ideas](../resources/economists.md) page.
+
 ## Classic papers
 
 - Romer (2006), "Do Firms Maximize? Evidence from Professional Football", *Journal of Political Economy*
