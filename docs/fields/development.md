@@ -14,6 +14,8 @@ Development economics asks why some countries are rich and others poor, and what
 
 [Randomized experiments](../econometrics/glossary.md#pr) · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) · cross-country [regression](../econometrics/ols.md)
 
+**JEL codes:** [O: Development, Innovation, Technological Change, and Growth](../research/jel-codes.md#o) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

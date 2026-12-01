@@ -14,6 +14,8 @@ Macroeconomics studies the economy as a whole: growth, recessions, unemployment,
 
 Time-series [regression](../econometrics/ols.md) · [panel data](../econometrics/panel.md) across countries or states · natural experiments and narrative identification · [charts](../data-viz/README.md) of long time series
 
+**JEL codes:** [E: Macroeconomics and Monetary Economics](../research/jel-codes.md#e) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

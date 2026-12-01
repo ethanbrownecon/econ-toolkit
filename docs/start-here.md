@@ -76,10 +76,11 @@ New to all of this? This page gives you an order to work through the site, so yo
 ### "I am writing a senior thesis"
 
 1. Browse the [fields of economics](fields/index.md) for a question and starter data, then choose a [method](econometrics/index.md#which-method-should-i-use)
-2. Find data on the [datasets](data/datasets.md) page, or with [APIs](data/apis.md) and [web scraping](data/scraping.md)
-3. Set up your project with a [template](templates/index.md) and [Git](git-github/README.md)
-4. Make charts with [data visualization](data-viz/README.md) and follow [Write your first paper](writing/paper.md)
-5. Use the [replication checklist](reproducible-research/README.md#replication-package-checklist) before you submit
+2. [Find](research/finding-papers.md) and [read](research/reading-papers.md) the key papers on your question
+3. Find data on the [datasets](data/datasets.md) page, or with [APIs](data/apis.md) and [web scraping](data/scraping.md)
+4. Set up your project with a [template](templates/index.md) and [Git](git-github/README.md)
+5. Make charts with [data visualization](data-viz/README.md) and follow [Write your first paper](writing/paper.md)
+6. Use the [replication checklist](reproducible-research/README.md#replication-package-checklist) before you submit
 
 ### "I know Stata and want to learn R or Python"
 

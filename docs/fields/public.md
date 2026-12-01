@@ -14,6 +14,8 @@ Public economics studies what governments do and how it changes behavior: taxes,
 
 [Difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) · [synthetic control](../econometrics/synthetic.md) · [linear regression](../econometrics/ols.md) with time series
 
+**JEL codes:** [H: Public Economics](../research/jel-codes.md#h) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

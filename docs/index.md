@@ -119,6 +119,12 @@ Labor, development, health, finance, trade and eleven more: each [field page](fi
 
 [Browse the fields](fields/index.md){ .md-button }
 
+## Read and write research
+
+Learn [how to read an economics paper](research/reading-papers.md), [find papers](research/finding-papers.md), tell the [journals](research/journals.md) apart and decode the [JEL codes](research/jel-codes.md) under every abstract. Then [write your first paper](writing/paper.md).
+
+[Research skills](research/index.md){ .md-button }
+
 ## Already know one tool?
 
 <div class="grid cards" markdown>

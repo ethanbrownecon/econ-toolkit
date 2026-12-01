@@ -14,6 +14,8 @@ The economics of education studies how schooling is produced and what it is wort
 
 [Randomized experiments](../econometrics/glossary.md#pr) · [regression discontinuity](../econometrics/rd.md) at test-score and enrollment cutoffs · [instrumental variables](../econometrics/iv.md) · [panel fixed effects](../econometrics/panel.md) for teachers and schools
 
+**JEL codes:** [I2: Education and Research Institutions](../research/jel-codes.md#i) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

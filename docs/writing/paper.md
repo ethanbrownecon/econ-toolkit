@@ -35,13 +35,13 @@ The [fields pages](../fields/index.md) each list starter projects and ideas.
 !!! tip "How to read a paper quickly"
     Read the **abstract**, the **introduction**, the **main table** and the **conclusion**, in that order. You will understand most of the paper. Read the rest only for papers closest to yours.
 
-Keep notes as you go: the question, data, method and main result of each paper, in a sentence each. They become your literature section.
+Keep notes as you go: the question, data, method and main result of each paper, in a sentence each. They become your literature section. For more, see [how to read an economics paper](../research/reading-papers.md) (with a note template) and [find papers and manage your reading](../research/finding-papers.md).
 
 ## 3. The structure of an empirical paper
 
 | Section | What goes in it | Rough length |
 |---|---|---|
-| **Abstract** | Question, data, method, main result with its size, why it matters | 100 words |
+| **Abstract** | Question, data, method, main result with its size, why it matters. Add two to four [JEL codes](../research/jel-codes.md) below it. | 100 words |
 | **Introduction** | The whole paper in miniature (see below) | 2–3 pages |
 | **Background** | Institutions, the policy, key previous studies | 1–2 pages |
 | **Data** | Source, sample, variable definitions, what you dropped and why, summary statistics | 1–2 pages |

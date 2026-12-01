@@ -14,6 +14,8 @@ Energy economics studies markets for oil, gas, electricity and renewables. Agric
 
 Time-series [regression](../econometrics/ols.md) with changes and lags · [panel data](../econometrics/panel.md) across counties or plants · [difference-in-differences](../econometrics/did.md) around policy changes · weather as a natural experiment
 
+**JEL codes:** [Q4](../research/jel-codes.md#q) energy, [Q1](../research/jel-codes.md#q) agriculture · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

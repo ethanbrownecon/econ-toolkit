@@ -14,6 +14,8 @@ Sports economics uses sports as a laboratory. Athletes' performance, pay and dec
 
 Natural experiments with [difference-in-differences](../econometrics/did.md) · [regression](../econometrics/ols.md) with team and player [fixed effects](../econometrics/panel.md) · [regression discontinuity](../econometrics/rd.md) around rules and thresholds
 
+**JEL codes:** [Z2: Sports Economics](../research/jel-codes.md#z) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

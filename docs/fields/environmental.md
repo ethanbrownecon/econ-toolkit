@@ -14,6 +14,8 @@ Environmental economics studies pollution, climate change and natural resources.
 
 Hedonic [regression](../econometrics/ols.md) · [difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) · [instrumental variables](../econometrics/iv.md)
 
+**JEL codes:** [Q5: Environmental Economics](../research/jel-codes.md#q) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

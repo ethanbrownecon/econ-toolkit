@@ -135,6 +135,13 @@ nav:
       - Economic history: fields/history.md
       - Sports: fields/sports.md
       - Energy and agricultural: fields/energy.md
+  - Research:
+      - Overview: research/index.md
+      - How to read a paper: research/reading-papers.md
+      - Find papers: research/finding-papers.md
+      - Economics journals: research/journals.md
+      - JEL codes: research/jel-codes.md
+      - Write your first paper: writing/paper.md
   - Coming from:
       - Overview: coming-from/index.md
       - Stata: coming-from/stata.md
@@ -142,7 +149,6 @@ nav:
       - R: coming-from/r.md
   - Guides:
       - LaTeX: latex/README.md
-      - Write your first paper: writing/paper.md
       - R: r/README.md
       - Stata: stata/README.md
       - Python: python/README.md

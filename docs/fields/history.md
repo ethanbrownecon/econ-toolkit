@@ -14,6 +14,8 @@ Economic history studies how economies changed over the long run: the Industrial
 
 Long time series and [charts](../data-viz/README.md) · cross-country [regression](../econometrics/ols.md) · natural experiments from history, using [difference-in-differences](../econometrics/did.md) and [instrumental variables](../econometrics/iv.md)
 
+**JEL codes:** [N: Economic History](../research/jel-codes.md#n) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

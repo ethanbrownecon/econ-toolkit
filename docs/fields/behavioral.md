@@ -17,6 +17,8 @@ Randomized experiments, analyzed with [regression](../econometrics/ols.md) · [l
 !!! tip "Why randomization is so powerful"
     When a treatment is assigned by lottery, the treated and control groups are alike on average in everything, measured or not. A simple difference in means is then the causal effect. No other method needs so few assumptions. See [selection bias](../econometrics/index.md#the-core-problem-correlation-is-not-causation).
 
+**JEL codes:** [D9](../research/jel-codes.md#d) behavioral economics, [C9](../research/jel-codes.md#c) design of experiments · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

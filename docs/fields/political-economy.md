@@ -14,6 +14,8 @@ Political economy studies how political institutions shape economic outcomes: el
 
 [Regression discontinuity](../econometrics/rd.md) at election cutoffs and legal thresholds · [difference-in-differences](../econometrics/did.md) around law changes · [instrumental variables](../econometrics/iv.md) · [synthetic control](../econometrics/synthetic.md)
 
+**JEL codes:** [P](../research/jel-codes.md#p) political economy, [D7](../research/jel-codes.md#d) collective decision-making, [K](../research/jel-codes.md#k) law and economics · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

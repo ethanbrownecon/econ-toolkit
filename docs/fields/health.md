@@ -14,6 +14,8 @@ Health economics studies health, health care and health insurance: what makes pe
 
 [Randomized experiments](../econometrics/glossary.md#pr) · [regression discontinuity](../econometrics/rd.md) · [difference-in-differences](../econometrics/did.md) · [matching](../econometrics/matching.md) · [logit and probit](../econometrics/logit.md)
 
+**JEL codes:** [I1: Health](../research/jel-codes.md#i) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

@@ -14,6 +14,8 @@ Urban economics studies cities: why people and firms cluster together, what driv
 
 Hedonic [regression](../econometrics/ols.md) · [difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) at school-district boundaries · [panel fixed effects](../econometrics/panel.md)
 
+**JEL codes:** [R: Urban, Rural, Regional, Real Estate, and Transportation Economics](../research/jel-codes.md#r) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

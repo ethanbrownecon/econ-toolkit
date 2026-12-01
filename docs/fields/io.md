@@ -14,6 +14,8 @@ Industrial organization (IO) studies how firms compete: market power, pricing, m
 
 [Panel fixed effects](../econometrics/panel.md) · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) around mergers and entry · demand estimation
 
+**JEL codes:** [L: Industrial Organization](../research/jel-codes.md#l) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

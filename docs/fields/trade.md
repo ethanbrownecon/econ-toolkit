@@ -14,6 +14,8 @@ International trade studies why countries trade, what they trade, and how trade 
 
 Cross-country [regression](../econometrics/ols.md) · the gravity model · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) around tariff changes · [panel fixed effects](../econometrics/panel.md)
 
+**JEL codes:** [F: International Economics](../research/jel-codes.md#f) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

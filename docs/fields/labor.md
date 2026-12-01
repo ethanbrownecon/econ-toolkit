@@ -14,6 +14,8 @@ Labor economics studies how people work and earn: wages, employment, education a
 
 [Linear regression](../econometrics/ols.md) · [panel fixed effects](../econometrics/panel.md) · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) · [matching](../econometrics/matching.md)
 
+**JEL codes:** [J: Labor and Demographic Economics](../research/jel-codes.md#j) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |

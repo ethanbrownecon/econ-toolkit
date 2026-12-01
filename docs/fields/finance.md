@@ -14,6 +14,8 @@ Financial economics studies markets for money and risk: stocks, bonds, interest 
 
 Time-series [regression](../econometrics/ols.md) · [logit and probit](../econometrics/logit.md) for predicting events · event studies around announcements · [panel data](../econometrics/panel.md) on firms
 
+**JEL codes:** [G: Financial Economics](../research/jel-codes.md#g) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+
 ## Data
 
 | Source | What it has |
