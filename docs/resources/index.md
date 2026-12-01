@@ -11,7 +11,7 @@ The best free guides, books and official documentation for each tool, picked for
     Each section starts with one **Start here** pick. If you only have time for one resource, use that one. Come back to the others when you need more depth.
 
 !!! info "Also on this site"
-    [Recommended books](books.md), from popular economics to textbooks, and [economists and their ideas](economists.md), with links to every Nobel laureate's biography.
+    The [economics dictionary](dictionary.md) of common terms, [recommended books](books.md), from popular economics to textbooks, and [economists and their ideas](economists.md), with links to every Nobel laureate's biography.
 
 ## If you only bookmark six
 

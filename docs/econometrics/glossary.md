@@ -2,6 +2,8 @@
 
 Plain-English definitions of the terms you will meet in econometrics papers and on this site. Use the search box (top right) to jump to a term. Links go to the page that explains it in depth.
 
+For general economics terms, such as *opportunity cost* or *inflation*, see the [economics dictionary](../resources/dictionary.md).
+
 ## A–C
 
 | Term | Meaning |
