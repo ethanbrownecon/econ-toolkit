@@ -685,3 +685,79 @@
     display: none;
   }
 }
+
+/* Command translator (reference/translator.md) --------------------------- */
+
+.tr-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.2rem 0 0.4rem;
+  font-family: var(--sans);
+}
+
+.tr-controls input,
+.tr-controls select {
+  font: inherit;
+  font-size: 0.75rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+
+.tr-controls input {
+  flex: 1 1 18rem;
+}
+
+.md-typeset .tr-count {
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  color: var(--md-default-fg-color--light);
+  margin: 0 0 0.6rem;
+}
+
+.md-typeset table.tr-table {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  border-top: 1.5px solid var(--md-default-fg-color--light);
+  border-bottom: 1.5px solid var(--md-default-fg-color--light);
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.md-typeset table.tr-table th {
+  text-align: left;
+  font-weight: 600;
+  padding: 0.5em 0.8em 0.5em 0;
+  border-bottom: 1px solid var(--md-default-fg-color--lighter);
+}
+
+.md-typeset table.tr-table td {
+  padding: 0.5em 0.8em 0.5em 0;
+  border-top: 1px solid var(--line-soft);
+  vertical-align: top;
+}
+
+.md-typeset table.tr-table code {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset .tr-sec {
+  font-size: 0.6rem;
+  margin-top: 0.2em;
+}
+
+.md-typeset .tr-sec a {
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .tr-tag {
+  font-size: 0.58rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--brand);
+}

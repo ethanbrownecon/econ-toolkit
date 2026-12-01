@@ -1,0 +1,1379 @@
+[
+ {
+  "task": "Open a Stata file",
+  "section": "Load and save data",
+  "page": "from-stata",
+  "stata": "<code>use data.dta, clear</code>",
+  "r": "<code>df &lt;- read_dta(\"data.dta\")</code>",
+  "python": "<code>df = pd.read_stata(\"data.dta\")</code>"
+ },
+ {
+  "task": "Save a Stata file",
+  "section": "Load and save data",
+  "page": "from-stata",
+  "stata": "<code>save data.dta, replace</code>",
+  "r": "<code>write_dta(df, \"data.dta\")</code>",
+  "python": "<code>df.to_stata(\"data.dta\", write_index=False)</code>"
+ },
+ {
+  "task": "Open a CSV",
+  "section": "Load and save data",
+  "page": "from-stata",
+  "stata": "<code>import delimited data.csv, clear</code>",
+  "r": "<code>df &lt;- read_csv(\"data.csv\")</code>",
+  "python": "<code>df = pd.read_csv(\"data.csv\")</code>"
+ },
+ {
+  "task": "Save a CSV",
+  "section": "Load and save data",
+  "page": "from-stata",
+  "stata": "<code>export delimited data.csv, replace</code>",
+  "r": "<code>write_csv(df, \"data.csv\")</code>",
+  "python": "<code>df.to_csv(\"data.csv\", index=False)</code>"
+ },
+ {
+  "task": "Open an Excel file",
+  "section": "Load and save data",
+  "page": "from-stata",
+  "stata": "<code>import excel data.xlsx, firstrow clear</code>",
+  "r": "<code>df &lt;- readxl::read_excel(\"data.xlsx\")</code>",
+  "python": "<code>df = pd.read_excel(\"data.xlsx\")</code>"
+ },
+ {
+  "task": "List variables and types",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>describe</code>",
+  "r": "<code>glimpse(df)</code>",
+  "python": "<code>df.info()</code>"
+ },
+ {
+  "task": "Show the first 5 rows",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>list in 1/5</code>",
+  "r": "<code>head(df, 5)</code>",
+  "python": "<code>df.head(5)</code>"
+ },
+ {
+  "task": "Open a spreadsheet view",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>browse</code>",
+  "r": "<code>View(df)</code>",
+  "python": "<code>df</code> (in Jupyter)"
+ },
+ {
+  "task": "Count rows",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>count</code>",
+  "r": "<code>nrow(df)</code>",
+  "python": "<code>len(df)</code>"
+ },
+ {
+  "task": "Summary statistics",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>summarize</code>",
+  "r": "<code>summary(df)</code>",
+  "python": "<code>df.describe()</code>"
+ },
+ {
+  "task": "Summary of one variable",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>summarize x</code>",
+  "r": "<code>summary(df$x)</code>",
+  "python": "<code>df[\"x\"].describe()</code>"
+ },
+ {
+  "task": "Frequency table",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>tabulate x</code>",
+  "r": "<code>count(df, x)</code>",
+  "python": "<code>df[\"x\"].value_counts()</code>"
+ },
+ {
+  "task": "Two-way table",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>tabulate x y</code>",
+  "r": "<code>table(df$x, df$y)</code>",
+  "python": "<code>pd.crosstab(df[\"x\"], df[\"y\"])</code>"
+ },
+ {
+  "task": "Count missing values",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>misstable summarize</code>",
+  "r": "<code>colSums(is.na(df))</code>",
+  "python": "<code>df.isna().sum()</code>"
+ },
+ {
+  "task": "Check for duplicates",
+  "section": "Look at your data",
+  "page": "from-stata",
+  "stata": "<code>duplicates report id year</code>",
+  "r": "<code>sum(duplicated(df[c(\"id\", \"year\")]))</code>",
+  "python": "<code>df.duplicated([\"id\", \"year\"]).sum()</code>"
+ },
+ {
+  "task": "Keep rows that meet a condition",
+  "section": "Keep and drop",
+  "page": "from-stata",
+  "stata": "<code>keep if x &gt; 0</code>",
+  "r": "<code>df &lt;- filter(df, x &gt; 0)</code>",
+  "python": "<code>df = df[df[\"x\"] &gt; 0]</code>"
+ },
+ {
+  "task": "Drop rows with a missing value",
+  "section": "Keep and drop",
+  "page": "from-stata",
+  "stata": "<code>drop if missing(x)</code>",
+  "r": "<code>df &lt;- filter(df, !is.na(x))</code>",
+  "python": "<code>df = df.dropna(subset=[\"x\"])</code>"
+ },
+ {
+  "task": "Keep rows that match a list",
+  "section": "Keep and drop",
+  "page": "from-stata",
+  "stata": "<code>keep if inlist(state, \"CA\", \"NY\")</code>",
+  "r": "<code>df &lt;- filter(df, state %in% c(\"CA\", \"NY\"))</code>",
+  "python": "<code>df = df[df[\"state\"].isin([\"CA\", \"NY\"])]</code>"
+ },
+ {
+  "task": "Keep rows in a range",
+  "section": "Keep and drop",
+  "page": "from-stata",
+  "stata": "<code>keep if inrange(age, 18, 65)</code>",
+  "r": "<code>df &lt;- filter(df, between(age, 18, 65))</code>",
+  "python": "<code>df = df[df[\"age\"].between(18, 65)]</code>"
+ },
+ {
+  "task": "Keep some variables",
+  "section": "Keep and drop",
+  "page": "from-stata",
+  "stata": "<code>keep id year x</code>",
+  "r": "<code>df &lt;- select(df, id, year, x)</code>",
+  "python": "<code>df = df[[\"id\", \"year\", \"x\"]]</code>"
+ },
+ {
+  "task": "Drop a variable",
+  "section": "Keep and drop",
+  "page": "from-stata",
+  "stata": "<code>drop x</code>",
+  "r": "<code>df &lt;- select(df, -x)</code>",
+  "python": "<code>df = df.drop(columns=\"x\")</code>"
+ },
+ {
+  "task": "Sort",
+  "section": "Keep and drop",
+  "page": "from-stata",
+  "stata": "<code>sort id year</code>",
+  "r": "<code>df &lt;- arrange(df, id, year)</code>",
+  "python": "<code>df = df.sort_values([\"id\", \"year\"])</code>"
+ },
+ {
+  "task": "Sort largest first",
+  "section": "Keep and drop",
+  "page": "from-stata",
+  "stata": "<code>gsort -x</code>",
+  "r": "<code>df &lt;- arrange(df, desc(x))</code>",
+  "python": "<code>df = df.sort_values(\"x\", ascending=False)</code>"
+ },
+ {
+  "task": "New variable",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>gen y = x^2</code>",
+  "r": "<code>df &lt;- mutate(df, y = x^2)</code>",
+  "python": "<code>df[\"y\"] = df[\"x\"] ** 2</code>"
+ },
+ {
+  "task": "Natural log",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>gen lny = ln(y)</code>",
+  "r": "<code>df &lt;- mutate(df, lny = log(y))</code>",
+  "python": "<code>df[\"lny\"] = np.log(df[\"y\"])</code>"
+ },
+ {
+  "task": "Dummy variable",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>gen d = (x &gt; 100)</code>",
+  "r": "<code>df &lt;- mutate(df, d = as.integer(x &gt; 100))</code>",
+  "python": "<code>df[\"d\"] = (df[\"x\"] &gt; 100).astype(int)</code>"
+ },
+ {
+  "task": "Change values that meet a condition",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>replace y = 0 if x &lt; 0</code>",
+  "r": "<code>df &lt;- mutate(df, y = if_else(x &lt; 0, 0, y))</code>",
+  "python": "<code>df.loc[df[\"x\"] &lt; 0, \"y\"] = 0</code>"
+ },
+ {
+  "task": "Rename",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>rename old new</code>",
+  "r": "<code>df &lt;- rename(df, new = old)</code>",
+  "python": "<code>df = df.rename(columns={\"old\": \"new\"})</code>"
+ },
+ {
+  "task": "Text to number",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>destring x, replace</code>",
+  "r": "<code>df &lt;- mutate(df, x = as.numeric(x))</code>",
+  "python": "<code>df[\"x\"] = pd.to_numeric(df[\"x\"], errors=\"coerce\")</code>"
+ },
+ {
+  "task": "Number to text",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>tostring x, replace</code>",
+  "r": "<code>df &lt;- mutate(df, x = as.character(x))</code>",
+  "python": "<code>df[\"x\"] = df[\"x\"].astype(str)</code>"
+ },
+ {
+  "task": "Text to categories",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>encode state, gen(state_id)</code>",
+  "r": "<code>df &lt;- mutate(df, state_id = factor(state))</code>",
+  "python": "<code>df[\"state_id\"] = df[\"state\"].astype(\"category\")</code>"
+ },
+ {
+  "task": "Quartiles",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>xtile q = x, nq(4)</code>",
+  "r": "<code>df &lt;- mutate(df, q = ntile(x, 4))</code>",
+  "python": "<code>df[\"q\"] = pd.qcut(df[\"x\"], 4, labels=False) + 1</code>"
+ },
+ {
+  "task": "Text to date",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>gen date = date(s, \"YMD\")</code>",
+  "r": "<code>df &lt;- mutate(df, date = lubridate::ymd(s))</code>",
+  "python": "<code>df[\"date\"] = pd.to_datetime(df[\"s\"])</code>"
+ },
+ {
+  "task": "Year from a date",
+  "section": "Create and change variables",
+  "page": "from-stata",
+  "stata": "<code>gen yr = year(date)</code>",
+  "r": "<code>df &lt;- mutate(df, yr = lubridate::year(date))</code>",
+  "python": "<code>df[\"yr\"] = df[\"date\"].dt.year</code>"
+ },
+ {
+  "task": "Group mean on every row",
+  "section": "Work by group",
+  "page": "from-stata",
+  "stata": "<code>bysort id: egen m = mean(x)</code>",
+  "r": "<code>df &lt;- mutate(df, m = mean(x, na.rm = TRUE), .by = id)</code>",
+  "python": "<code>df[\"m\"] = df.groupby(\"id\")[\"x\"].transform(\"mean\")</code>"
+ },
+ {
+  "task": "Rows per group",
+  "section": "Work by group",
+  "page": "from-stata",
+  "stata": "<code>bysort id: gen n = _N</code>",
+  "r": "<code>df &lt;- mutate(df, n = n(), .by = id)</code>",
+  "python": "<code>df[\"n\"] = df.groupby(\"id\")[\"id\"].transform(\"size\")</code>"
+ },
+ {
+  "task": "Number rows within a group",
+  "section": "Work by group",
+  "page": "from-stata",
+  "stata": "<code>bysort id (year): gen t = _n</code>",
+  "r": "<code>df &lt;- df %&gt;% arrange(id, year) %&gt;% mutate(t = row_number(), .by = id)</code>",
+  "python": "<code>df = df.sort_values([\"id\", \"year\"])</code><br><code>df[\"t\"] = df.groupby(\"id\").cumcount() + 1</code>"
+ },
+ {
+  "task": "Previous value in the group",
+  "section": "Work by group",
+  "page": "from-stata",
+  "stata": "<code>bysort id (year): gen lag_x = x[_n-1]</code>",
+  "r": "<code>df &lt;- df %&gt;% arrange(id, year) %&gt;% mutate(lag_x = lag(x), .by = id)</code>",
+  "python": "<code>df = df.sort_values([\"id\", \"year\"])</code><br><code>df[\"lag_x\"] = df.groupby(\"id\")[\"x\"].shift(1)</code>"
+ },
+ {
+  "task": "One row per group",
+  "section": "Work by group",
+  "page": "from-stata",
+  "stata": "<code>collapse (mean) x, by(state)</code>",
+  "r": "<code>df &lt;- summarise(df, x = mean(x, na.rm = TRUE), .by = state)</code>",
+  "python": "<code>df = df.groupby(\"state\", as_index=False)[\"x\"].mean()</code>"
+ },
+ {
+  "task": "Several statistics per group",
+  "section": "Work by group",
+  "page": "from-stata",
+  "stata": "<code>collapse (mean) x (sum) y, by(state year)</code>",
+  "r": "<code>df &lt;- summarise(df, x = mean(x, na.rm = TRUE), y = sum(y, na.rm = TRUE), .by = c(state, year))</code>",
+  "python": "<code>df = df.groupby([\"state\", \"year\"], as_index=False).agg(x=(\"x\", \"mean\"), y=(\"y\", \"sum\"))</code>"
+ },
+ {
+  "task": "Merge, keep everything",
+  "section": "Merge, append and reshape",
+  "page": "from-stata",
+  "stata": "<code>merge 1:1 id using other</code>",
+  "r": "<code>df &lt;- full_join(df, other, by = \"id\")</code>",
+  "python": "<code>df = df.merge(other, on=\"id\", how=\"outer\")</code>"
+ },
+ {
+  "task": "Merge, keep all of <code>df</code>",
+  "section": "Merge, append and reshape",
+  "page": "from-stata",
+  "stata": "<code>merge m:1 state using other, keep(master match)</code>",
+  "r": "<code>df &lt;- left_join(df, other, by = \"state\")</code>",
+  "python": "<code>df = df.merge(other, on=\"state\", how=\"left\")</code>"
+ },
+ {
+  "task": "Merge, keep matches only",
+  "section": "Merge, append and reshape",
+  "page": "from-stata",
+  "stata": "<code>merge 1:1 id using other, keep(match)</code>",
+  "r": "<code>df &lt;- inner_join(df, other, by = \"id\")</code>",
+  "python": "<code>df = df.merge(other, on=\"id\", how=\"inner\")</code>"
+ },
+ {
+  "task": "Stack two datasets",
+  "section": "Merge, append and reshape",
+  "page": "from-stata",
+  "stata": "<code>append using other</code>",
+  "r": "<code>df &lt;- bind_rows(df, other)</code>",
+  "python": "<code>df = pd.concat([df, other], ignore_index=True)</code>"
+ },
+ {
+  "task": "Wide to long",
+  "section": "Merge, append and reshape",
+  "page": "from-stata",
+  "stata": "<code>reshape long inc, i(id) j(year)</code>",
+  "r": "<code>df &lt;- pivot_longer(df, starts_with(\"inc\"), names_to = \"year\", names_prefix = \"inc\", values_to = \"inc\")</code>",
+  "python": "<code>df = pd.wide_to_long(df, stubnames=\"inc\", i=\"id\", j=\"year\").reset_index()</code>"
+ },
+ {
+  "task": "Long to wide",
+  "section": "Merge, append and reshape",
+  "page": "from-stata",
+  "stata": "<code>reshape wide inc, i(id) j(year)</code>",
+  "r": "<code>df &lt;- pivot_wider(df, names_from = year, values_from = inc, names_prefix = \"inc\")</code>",
+  "python": "<code>df = df.pivot(index=\"id\", columns=\"year\", values=\"inc\").add_prefix(\"inc\").reset_index()</code>"
+ },
+ {
+  "task": "OLS",
+  "section": "Run regressions",
+  "page": "from-stata",
+  "stata": "<code>reg y x1 x2</code>",
+  "r": "<code>fit &lt;- feols(y ~ x1 + x2, data = df)</code>",
+  "python": "<code>fit = pf.feols(\"y ~ x1 + x2\", data=df)</code>"
+ },
+ {
+  "task": "Robust standard errors",
+  "section": "Run regressions",
+  "page": "from-stata",
+  "stata": "<code>reg y x, robust</code>",
+  "r": "<code>fit &lt;- feols(y ~ x, data = df, vcov = \"hetero\")</code>",
+  "python": "<code>fit = pf.feols(\"y ~ x\", data=df, vcov=\"hetero\")</code>"
+ },
+ {
+  "task": "Clustered standard errors",
+  "section": "Run regressions",
+  "page": "from-stata",
+  "stata": "<code>reg y x, cluster(state)</code>",
+  "r": "<code>fit &lt;- feols(y ~ x, data = df, cluster = ~state)</code>",
+  "python": "<code>fit = pf.feols(\"y ~ x\", data=df, vcov={\"CRV1\": \"state\"})</code>"
+ },
+ {
+  "task": "Dummies for a category",
+  "section": "Run regressions",
+  "page": "from-stata",
+  "stata": "<code>reg y x i.state</code>",
+  "r": "<code>fit &lt;- feols(y ~ x + i(state), data = df)</code>",
+  "python": "<code>fit = pf.feols(\"y ~ x + C(state)\", data=df)</code>"
+ },
+ {
+  "task": "Interaction",
+  "section": "Run regressions",
+  "page": "from-stata",
+  "stata": "<code>reg y c.x##i.treat</code>",
+  "r": "<code>fit &lt;- feols(y ~ x * factor(treat), data = df)</code>",
+  "python": "<code>fit = pf.feols(\"y ~ x * C(treat)\", data=df)</code>"
+ },
+ {
+  "task": "Logit",
+  "section": "Run regressions",
+  "page": "from-stata",
+  "stata": "<code>logit d x</code>",
+  "r": "<code>fit &lt;- feglm(d ~ x, data = df, family = binomial)</code>",
+  "python": "<code>fit = smf.logit(\"d ~ x\", data=df).fit()</code>"
+ },
+ {
+  "task": "Probit",
+  "section": "Run regressions",
+  "page": "from-stata",
+  "stata": "<code>probit d x</code>",
+  "r": "<code>fit &lt;- feglm(d ~ x, data = df, family = binomial(link = \"probit\"))</code>",
+  "python": "<code>fit = smf.probit(\"d ~ x\", data=df).fit()</code>"
+ },
+ {
+  "task": "Instrumental variables",
+  "section": "Run regressions",
+  "page": "from-stata",
+  "stata": "<code>ivregress 2sls y (x = z)</code>",
+  "python": "<code>fit = pf.feols(\"y ~ 1 + [x ~ z]\", data=df)</code>"
+ },
+ {
+  "task": "Show results",
+  "section": "After a regression",
+  "page": "from-stata",
+  "stata": "(printed automatically)",
+  "r": "<code>summary(fit)</code>",
+  "python": "<code>fit.summary()</code>"
+ },
+ {
+  "task": "Coefficients",
+  "section": "After a regression",
+  "page": "from-stata",
+  "stata": "<code>display _b[x]</code>",
+  "r": "<code>coef(fit)</code>",
+  "python": "<code>fit.coef()</code>"
+ },
+ {
+  "task": "Standard errors",
+  "section": "After a regression",
+  "page": "from-stata",
+  "stata": "<code>display _se[x]</code>",
+  "r": "<code>se(fit)</code>",
+  "python": "<code>fit.se()</code>"
+ },
+ {
+  "task": "Fitted values",
+  "section": "After a regression",
+  "page": "from-stata",
+  "stata": "<code>predict yhat</code>",
+  "r": "<code>predict(fit)</code>",
+  "python": "<code>fit.predict()</code>"
+ },
+ {
+  "task": "Residuals",
+  "section": "After a regression",
+  "page": "from-stata",
+  "stata": "<code>predict e, residuals</code>",
+  "r": "<code>resid(fit)</code>",
+  "python": "<code>fit.resid()</code>"
+ },
+ {
+  "task": "Table of several models",
+  "section": "After a regression",
+  "page": "from-stata",
+  "stata": "<code>esttab m1 m2</code>",
+  "r": "<code>etable(m1, m2)</code>",
+  "python": "<code>pf.etable([m1, m2])</code>"
+ },
+ {
+  "task": "Save the table for LaTeX",
+  "section": "After a regression",
+  "page": "from-stata",
+  "stata": "<code>esttab m1 m2 using table.tex</code>",
+  "r": "<code>etable(m1, m2, tex = TRUE, file = \"table.tex\")</code>",
+  "python": "<code>pf.etable([m1, m2], type=\"tex\")</code>"
+ },
+ {
+  "task": "<code>x &gt; 100</code>",
+  "section": "Missing values",
+  "page": "from-stata",
+  "stata": "true (missing counts as very large)",
+  "r": "<code>NA</code>",
+  "python": "<code>False</code>"
+ },
+ {
+  "task": "Mean of a column with gaps",
+  "section": "Missing values",
+  "page": "from-stata",
+  "stata": "skips missing",
+  "r": "<code>NA</code>, unless you add <code>na.rm = TRUE</code>",
+  "python": "skips missing"
+ },
+ {
+  "task": "Get help",
+  "section": "Basics",
+  "page": "from-stata",
+  "stata": "<code>help regress</code>",
+  "r": "<code>?lm</code>",
+  "python": "<code>help(pd.read_csv)</code>"
+ },
+ {
+  "task": "Install a package",
+  "section": "Basics",
+  "page": "from-stata",
+  "stata": "<code>ssc install reghdfe</code>",
+  "r": "<code>install.packages(\"fixest\")</code>",
+  "python": "<code>pip install pyfixest</code> (in a terminal)"
+ },
+ {
+  "task": "Comment",
+  "section": "Basics",
+  "page": "from-stata",
+  "stata": "<code>* comment</code>",
+  "r": "<code># comment</code>",
+  "python": "<code># comment</code>"
+ },
+ {
+  "task": "Store a number",
+  "section": "Basics",
+  "page": "from-stata",
+  "stata": "<code>local n = 5</code>",
+  "r": "<code>n &lt;- 5</code>",
+  "python": "<code>n = 5</code>"
+ },
+ {
+  "task": "Set a random seed",
+  "section": "Basics",
+  "page": "from-stata",
+  "stata": "<code>set seed 42</code>",
+  "r": "<code>set.seed(42)</code>",
+  "python": "<code>rng = np.random.default_rng(42)</code>"
+ },
+ {
+  "task": "Loop over numbers",
+  "section": "Basics",
+  "page": "from-stata",
+  "stata": "<code>forvalues i = 1/10 { ... }</code>",
+  "r": "<code>for (i in 1:10) { ... }</code>",
+  "python": "<code>for i in range(1, 11): ...</code>"
+ },
+ {
+  "task": "Loop over variables",
+  "section": "Basics",
+  "page": "from-stata",
+  "stata": "<code>foreach v of varlist x y { ... }</code>",
+  "r": "<code>for (v in c(\"x\", \"y\")) { ... }</code>",
+  "python": "<code>for v in [\"x\", \"y\"]: ...</code>"
+ },
+ {
+  "task": "Open <code>data.xlsx</code>",
+  "section": "Open and save files",
+  "page": "from-excel",
+  "r": "<code>df &lt;- read_excel(\"data.xlsx\")</code>",
+  "python": "<code>df = pd.read_excel(\"data.xlsx\")</code>",
+  "stata": "<code>import excel \"data.xlsx\", firstrow clear</code>"
+ },
+ {
+  "task": "Open one sheet",
+  "section": "Open and save files",
+  "page": "from-excel",
+  "r": "<code>df &lt;- read_excel(\"data.xlsx\", sheet = \"Sales\")</code>",
+  "python": "<code>df = pd.read_excel(\"data.xlsx\", sheet_name=\"Sales\")</code>",
+  "stata": "<code>import excel \"data.xlsx\", sheet(\"Sales\") firstrow clear</code>"
+ },
+ {
+  "task": "Skip title rows above the headers",
+  "section": "Open and save files",
+  "page": "from-excel",
+  "r": "<code>df &lt;- read_excel(\"data.xlsx\", skip = 3)</code>",
+  "python": "<code>df = pd.read_excel(\"data.xlsx\", skiprows=3)</code>",
+  "stata": "<code>import excel \"data.xlsx\", cellrange(A4) firstrow clear</code>"
+ },
+ {
+  "task": "Open a CSV",
+  "section": "Open and save files",
+  "page": "from-excel",
+  "r": "<code>df &lt;- read_csv(\"data.csv\")</code>",
+  "python": "<code>df = pd.read_csv(\"data.csv\")</code>",
+  "stata": "<code>import delimited \"data.csv\", clear</code>"
+ },
+ {
+  "task": "Save as Excel",
+  "section": "Open and save files",
+  "page": "from-excel",
+  "r": "<code>writexl::write_xlsx(df, \"out.xlsx\")</code>",
+  "python": "<code>df.to_excel(\"out.xlsx\", index=False)</code>",
+  "stata": "<code>export excel \"out.xlsx\", firstrow(variables) replace</code>"
+ },
+ {
+  "task": "Save as CSV",
+  "section": "Open and save files",
+  "page": "from-excel",
+  "r": "<code>write_csv(df, \"out.csv\")</code>",
+  "python": "<code>df.to_csv(\"out.csv\", index=False)</code>",
+  "stata": "<code>export delimited \"out.csv\", replace</code>"
+ },
+ {
+  "task": "Scroll through the sheet",
+  "section": "Look at your data",
+  "page": "from-excel",
+  "r": "<code>View(df)</code>",
+  "python": "<code>df</code> (in Jupyter)",
+  "stata": "<code>browse</code>"
+ },
+ {
+  "task": "First few rows",
+  "section": "Look at your data",
+  "page": "from-excel",
+  "r": "<code>head(df)</code>",
+  "python": "<code>df.head()</code>",
+  "stata": "<code>list in 1/5</code>"
+ },
+ {
+  "task": "Row count",
+  "section": "Look at your data",
+  "page": "from-excel",
+  "r": "<code>nrow(df)</code>",
+  "python": "<code>len(df)</code>",
+  "stata": "<code>count</code>"
+ },
+ {
+  "task": "Column headers",
+  "section": "Look at your data",
+  "page": "from-excel",
+  "r": "<code>names(df)</code>",
+  "python": "<code>df.columns</code>",
+  "stata": "<code>describe, simple</code>"
+ },
+ {
+  "task": "Column types",
+  "section": "Look at your data",
+  "page": "from-excel",
+  "r": "<code>glimpse(df)</code>",
+  "python": "<code>df.dtypes</code>",
+  "stata": "<code>describe</code>"
+ },
+ {
+  "task": "<code>=COUNTBLANK(B:B)</code>",
+  "section": "Look at your data",
+  "page": "from-excel",
+  "r": "<code>sum(is.na(df$price))</code>",
+  "python": "<code>df[\"price\"].isna().sum()</code>",
+  "stata": "<code>count if missing(price)</code>"
+ },
+ {
+  "task": "Filter: price above 100",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- filter(df, price &gt; 100)</code>",
+  "python": "<code>df = df[df[\"price\"] &gt; 100]</code>",
+  "stata": "<code>keep if price &gt; 100 &amp; !missing(price)</code>"
+ },
+ {
+  "task": "Filter: region is North or South",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- filter(df, region %in% c(\"North\", \"South\"))</code>",
+  "python": "<code>df = df[df[\"region\"].isin([\"North\", \"South\"])]</code>",
+  "stata": "<code>keep if inlist(region, \"North\", \"South\")</code>"
+ },
+ {
+  "task": "Filter: name contains \"Ltd\"",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- filter(df, str_detect(name, \"Ltd\"))</code>",
+  "python": "<code>df = df[df[\"name\"].str.contains(\"Ltd\", na=False)]</code>",
+  "stata": "<code>keep if strpos(name, \"Ltd\") &gt; 0</code>"
+ },
+ {
+  "task": "Sort A to Z",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- arrange(df, name)</code>",
+  "python": "<code>df = df.sort_values(\"name\")</code>",
+  "stata": "<code>sort name</code>"
+ },
+ {
+  "task": "Sort largest to smallest",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- arrange(df, desc(price))</code>",
+  "python": "<code>df = df.sort_values(\"price\", ascending=False)</code>",
+  "stata": "<code>gsort -price</code>"
+ },
+ {
+  "task": "Delete a column",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- select(df, -qty)</code>",
+  "python": "<code>df = df.drop(columns=\"qty\")</code>",
+  "stata": "<code>drop qty</code>"
+ },
+ {
+  "task": "Rename a header",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- rename(df, new = old)</code>",
+  "python": "<code>df = df.rename(columns={\"old\": \"new\"})</code>",
+  "stata": "<code>rename old new</code>"
+ },
+ {
+  "task": "Remove Duplicates",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- distinct(df)</code>",
+  "python": "<code>df = df.drop_duplicates()</code>",
+  "stata": "<code>duplicates drop</code>"
+ },
+ {
+  "task": "Find and Replace",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, name = str_replace_all(name, \"Inc.\", \"Inc\"))</code>",
+  "python": "<code>df[\"name\"] = df[\"name\"].str.replace(\"Inc.\", \"Inc\", regex=False)</code>",
+  "stata": "<code>replace name = subinstr(name, \"Inc.\", \"Inc\", .)</code>"
+ },
+ {
+  "task": "Fill blanks with the value above",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- fill(df, region)</code>",
+  "python": "<code>df[\"region\"] = df[\"region\"].ffill()</code>",
+  "stata": "<code>replace region = region[_n-1] if missing(region)</code>"
+ },
+ {
+  "task": "Delete rows with blanks",
+  "section": "Filter, sort and clean",
+  "page": "from-excel",
+  "r": "<code>df &lt;- drop_na(df)</code>",
+  "python": "<code>df = df.dropna()</code>",
+  "stata": "<code>egen nmiss = rowmiss(_all)</code><br><code>drop if nmiss &gt; 0</code>"
+ },
+ {
+  "task": "<code>=B2*C2</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = price * qty)</code>",
+  "python": "<code>df[\"new\"] = df[\"price\"] * df[\"qty\"]</code>",
+  "stata": "<code>gen new = price * qty</code>"
+ },
+ {
+  "task": "<code>=ROUND(B2, 2)</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = round(price, 2))</code>",
+  "python": "<code>df[\"new\"] = df[\"price\"].round(2)</code>",
+  "stata": "<code>gen new = round(price, 0.01)</code>"
+ },
+ {
+  "task": "<code>=LN(B2)</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = log(price))</code>",
+  "python": "<code>df[\"new\"] = np.log(df[\"price\"])</code>",
+  "stata": "<code>gen new = ln(price)</code>"
+ },
+ {
+  "task": "<code>=IF(B2&gt;100, \"High\", \"Low\")</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = if_else(price &gt; 100, \"High\", \"Low\"))</code>",
+  "python": "<code>df[\"new\"] = np.where(df[\"price\"] &gt; 100, \"High\", \"Low\")</code>",
+  "stata": "<code>gen new = cond(missing(price), \"\", cond(price &gt; 100, \"High\", \"Low\"))</code>"
+ },
+ {
+  "task": "<code>=A2 &amp; \" \" &amp; B2</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = str_c(first, \" \", last))</code>",
+  "python": "<code>df[\"new\"] = df[\"first\"] + \" \" + df[\"last\"]</code>",
+  "stata": "<code>gen new = first + \" \" + last</code>"
+ },
+ {
+  "task": "<code>=LEFT(A2, 3)</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = str_sub(name, 1, 3))</code>",
+  "python": "<code>df[\"new\"] = df[\"name\"].str[:3]</code>",
+  "stata": "<code>gen new = substr(name, 1, 3)</code>"
+ },
+ {
+  "task": "<code>=TRIM(A2)</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = str_squish(name))</code>",
+  "python": "<code>df[\"new\"] = df[\"name\"].str.split().str.join(\" \")</code>",
+  "stata": "<code>gen new = stritrim(strtrim(name))</code>"
+ },
+ {
+  "task": "<code>=UPPER(A2)</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = str_to_upper(name))</code>",
+  "python": "<code>df[\"new\"] = df[\"name\"].str.upper()</code>",
+  "stata": "<code>gen new = upper(name)</code>"
+ },
+ {
+  "task": "<code>=YEAR(A2)</code>",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = lubridate::year(date))</code>",
+  "python": "<code>df[\"new\"] = df[\"date\"].dt.year</code>",
+  "stata": "<code>gen new = year(date)</code>, or <code>year(dofc(date))</code> if <code>describe</code> shows <code>date</code> as <code>%tc</code>"
+ },
+ {
+  "task": "<code>=B3-B2</code> (change from row above)",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = price - lag(price))</code>",
+  "python": "<code>df[\"new\"] = df[\"price\"].diff()</code>",
+  "stata": "<code>gen new = price - price[_n-1]</code>"
+ },
+ {
+  "task": "<code>=B3/B2-1</code> (growth rate)",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = price / lag(price) - 1)</code>",
+  "python": "<code>df[\"new\"] = df[\"price\"].pct_change()</code>",
+  "stata": "<code>gen new = price / price[_n-1] - 1</code>"
+ },
+ {
+  "task": "<code>=SUM($B$2:B2)</code> (running total)",
+  "section": "Formulas",
+  "page": "from-excel",
+  "r": "<code>df &lt;- mutate(df, new = cumsum(price))</code>",
+  "python": "<code>df[\"new\"] = df[\"price\"].cumsum()</code>",
+  "stata": "<code>gen new = sum(price)</code>"
+ },
+ {
+  "task": "<code>=XLOOKUP(...)</code> or <code>=VLOOKUP(..., FALSE)</code>",
+  "section": "Lookups",
+  "page": "from-excel",
+  "r": "<code>df &lt;- left_join(df, other, by = \"id\")</code>",
+  "python": "<code>df = df.merge(other, on=\"id\", how=\"left\")</code>",
+  "stata": "<code>merge m:1 id using \"other.dta\", keep(master match) nogenerate</code>"
+ },
+ {
+  "task": "Keep only rows that found a match",
+  "section": "Lookups",
+  "page": "from-excel",
+  "r": "<code>df &lt;- inner_join(df, other, by = \"id\")</code>",
+  "python": "<code>df = df.merge(other, on=\"id\", how=\"inner\")</code>",
+  "stata": "<code>merge m:1 id using \"other.dta\", keep(match) nogenerate</code>"
+ },
+ {
+  "task": "Find rows with no match (<code>#N/A</code>)",
+  "section": "Lookups",
+  "page": "from-excel",
+  "r": "<code>anti_join(df, other, by = \"id\")</code>",
+  "python": "<code>df[~df[\"id\"].isin(other[\"id\"])]</code>",
+  "stata": "<code>merge m:1 id using \"other.dta\"</code><br><code>list if _merge == 1</code>"
+ },
+ {
+  "task": "Paste one sheet below another",
+  "section": "Lookups",
+  "page": "from-excel",
+  "r": "<code>df &lt;- bind_rows(df, other)</code>",
+  "python": "<code>df = pd.concat([df, other], ignore_index=True)</code>",
+  "stata": "<code>append using \"other.dta\"</code>"
+ },
+ {
+  "task": "<code>=SUM(B:B)</code>",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>sum(df$price, na.rm = TRUE)</code>",
+  "python": "<code>df[\"price\"].sum()</code>",
+  "stata": "<code>tabstat price, statistics(sum)</code>"
+ },
+ {
+  "task": "<code>=AVERAGE(B:B)</code>",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>mean(df$price, na.rm = TRUE)</code>",
+  "python": "<code>df[\"price\"].mean()</code>",
+  "stata": "<code>summarize price</code>"
+ },
+ {
+  "task": "<code>=MEDIAN(B:B)</code>",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>median(df$price, na.rm = TRUE)</code>",
+  "python": "<code>df[\"price\"].median()</code>",
+  "stata": "<code>tabstat price, statistics(median)</code>"
+ },
+ {
+  "task": "<code>=STDEV.S(B:B)</code>",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>sd(df$price, na.rm = TRUE)</code>",
+  "python": "<code>df[\"price\"].std()</code>",
+  "stata": "<code>summarize price</code>"
+ },
+ {
+  "task": "<code>=COUNTIF(C:C, \"North\")</code>",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>sum(df$region == \"North\", na.rm = TRUE)</code>",
+  "python": "<code>(df[\"region\"] == \"North\").sum()</code>",
+  "stata": "<code>count if region == \"North\"</code>"
+ },
+ {
+  "task": "<code>=SUMIF(C:C, \"North\", B:B)</code>",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>sum(df$price[df$region == \"North\"], na.rm = TRUE)</code>",
+  "python": "<code>df.loc[df[\"region\"] == \"North\", \"price\"].sum()</code>",
+  "stata": "<code>tabstat price if region == \"North\", statistics(sum)</code>"
+ },
+ {
+  "task": "Pivot table: total by region",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>summarise(df, total = sum(price), .by = region)</code>",
+  "python": "<code>df.groupby(\"region\")[\"price\"].sum()</code>",
+  "stata": "<code>tabstat price, by(region) statistics(sum)</code>"
+ },
+ {
+  "task": "Pivot table: regions × years",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>df %&gt;% summarise(total = sum(price), .by = c(region, year)) %&gt;% pivot_wider(names_from = year, values_from = total)</code>",
+  "python": "<code>pd.pivot_table(df, index=\"region\", columns=\"year\", values=\"price\", aggfunc=\"sum\")</code>",
+  "stata": "<code>table region year, statistic(sum price)</code>"
+ },
+ {
+  "task": "Pivot table: count of rows",
+  "section": "Summaries and pivot tables",
+  "page": "from-excel",
+  "r": "<code>count(df, region)</code>",
+  "python": "<code>df[\"region\"].value_counts()</code>",
+  "stata": "<code>tabulate region</code>"
+ },
+ {
+  "task": "Scatter chart",
+  "section": "Charts and regression",
+  "page": "from-excel",
+  "r": "<code>ggplot(df, aes(qty, price)) + geom_point()</code>",
+  "python": "<code>sns.scatterplot(data=df, x=\"qty\", y=\"price\")</code>",
+  "stata": "<code>scatter price qty</code>"
+ },
+ {
+  "task": "Line chart",
+  "section": "Charts and regression",
+  "page": "from-excel",
+  "r": "<code>ggplot(df, aes(date, price)) + geom_line()</code>",
+  "python": "<code>sns.lineplot(data=df, x=\"date\", y=\"price\")</code>",
+  "stata": "<code>line price date, sort</code>"
+ },
+ {
+  "task": "Column chart",
+  "section": "Charts and regression",
+  "page": "from-excel",
+  "r": "<code>ggplot(df, aes(region, price)) + geom_col()</code>",
+  "python": "<code>sns.barplot(data=df, x=\"region\", y=\"price\", estimator=\"sum\")</code>",
+  "stata": "<code>graph bar (sum) price, over(region)</code>"
+ },
+ {
+  "task": "Histogram",
+  "section": "Charts and regression",
+  "page": "from-excel",
+  "r": "<code>ggplot(df, aes(price)) + geom_histogram()</code>",
+  "python": "<code>sns.histplot(data=df, x=\"price\")</code>",
+  "stata": "<code>histogram price</code>"
+ },
+ {
+  "task": "Add a trendline",
+  "section": "Charts and regression",
+  "page": "from-excel",
+  "r": "<code>+ geom_smooth(method = \"lm\")</code>",
+  "python": "<code>sns.regplot(data=df, x=\"qty\", y=\"price\")</code>",
+  "stata": "<code>twoway (scatter price qty) (lfit price qty)</code>"
+ },
+ {
+  "task": "<code>=CORREL(A:A, B:B)</code>",
+  "section": "Charts and regression",
+  "page": "from-excel",
+  "r": "<code>cor(df$qty, df$price, use = \"complete.obs\")</code>",
+  "python": "<code>df[\"qty\"].corr(df[\"price\"])</code>",
+  "stata": "<code>correlate qty price</code>"
+ },
+ {
+  "task": "Data Analysis → Regression",
+  "section": "Charts and regression",
+  "page": "from-excel",
+  "r": "<code>summary(lm(price ~ qty, data = df))</code>",
+  "python": "<code>smf.ols(\"price ~ qty\", data=df).fit().summary()</code>",
+  "stata": "<code>regress price qty</code>"
+ },
+ {
+  "task": "Install a package",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>install.packages(\"pkg\")</code>",
+  "python": "<code>pip install pkg</code> (in a terminal)"
+ },
+ {
+  "task": "Load a package",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>library(dplyr)</code>",
+  "python": "<code>import pandas as pd</code>"
+ },
+ {
+  "task": "Get help",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>?mean</code>",
+  "python": "<code>help(pd.DataFrame.mean)</code>"
+ },
+ {
+  "task": "Store a value",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>x &lt;- 5</code>",
+  "python": "<code>x = 5</code>"
+ },
+ {
+  "task": "Vector or list",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>c(1, 2, 3)</code>",
+  "python": "<code>[1, 2, 3]</code>"
+ },
+ {
+  "task": "Numbers 1 to 10",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>1:10</code>",
+  "python": "<code>range(1, 11)</code>"
+ },
+ {
+  "task": "Length",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>length(v)</code>",
+  "python": "<code>len(v)</code>"
+ },
+ {
+  "task": "Join text",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>paste0(\"a\", \"b\")</code>",
+  "python": "<code>\"a\" + \"b\"</code>"
+ },
+ {
+  "task": "True and false",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>TRUE</code>, <code>FALSE</code>",
+  "python": "<code>True</code>, <code>False</code>"
+ },
+ {
+  "task": "Missing value",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>NA</code>",
+  "python": "<code>np.nan</code>"
+ },
+ {
+  "task": "Loop",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>for (i in 1:10) { ... }</code>",
+  "python": "<code>for i in range(1, 11): ...</code>"
+ },
+ {
+  "task": "Function",
+  "section": "Basics",
+  "page": "from-r",
+  "r": "<code>f &lt;- function(x) x^2</code>",
+  "python": "<code>def f(x): return x ** 2</code>"
+ },
+ {
+  "task": "Open a CSV",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>df &lt;- read_csv(\"data.csv\")</code>",
+  "python": "<code>df = pd.read_csv(\"data.csv\")</code>"
+ },
+ {
+  "task": "Save a CSV",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>write_csv(df, \"out.csv\")</code>",
+  "python": "<code>df.to_csv(\"out.csv\", index=False)</code>"
+ },
+ {
+  "task": "Open a Stata file",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>df &lt;- haven::read_dta(\"data.dta\")</code>",
+  "python": "<code>df = pd.read_stata(\"data.dta\")</code>"
+ },
+ {
+  "task": "Columns and types",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>glimpse(df)</code>",
+  "python": "<code>df.info()</code>"
+ },
+ {
+  "task": "First rows",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>head(df)</code>",
+  "python": "<code>df.head()</code>"
+ },
+ {
+  "task": "Summary statistics",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>summary(df)</code>",
+  "python": "<code>df.describe()</code>"
+ },
+ {
+  "task": "Rows and columns",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>dim(df)</code>",
+  "python": "<code>df.shape</code>"
+ },
+ {
+  "task": "One column",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>df$x</code>",
+  "python": "<code>df[\"x\"]</code>"
+ },
+ {
+  "task": "First row",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>df[1, ]</code>",
+  "python": "<code>df.iloc[0]</code>"
+ },
+ {
+  "task": "Frequency table",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>count(df, x)</code>",
+  "python": "<code>df[\"x\"].value_counts()</code>"
+ },
+ {
+  "task": "Count missing",
+  "section": "Load and look at data",
+  "page": "from-r",
+  "r": "<code>sum(is.na(df$x))</code>",
+  "python": "<code>df[\"x\"].isna().sum()</code>"
+ },
+ {
+  "task": "Keep rows",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>filter(df, x &gt; 0)</code>",
+  "python": "<code>df[df[\"x\"] &gt; 0]</code>"
+ },
+ {
+  "task": "Keep rows, two conditions",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>filter(df, x &gt; 0, y &lt; 5)</code>",
+  "python": "<code>df[(df[\"x\"] &gt; 0) &amp; (df[\"y\"] &lt; 5)]</code>"
+ },
+ {
+  "task": "Keep rows in a list",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>filter(df, state %in% c(\"CA\", \"NY\"))</code>",
+  "python": "<code>df[df[\"state\"].isin([\"CA\", \"NY\"])]</code>"
+ },
+ {
+  "task": "Drop missing",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>filter(df, !is.na(x))</code>",
+  "python": "<code>df.dropna(subset=[\"x\"])</code>"
+ },
+ {
+  "task": "Keep columns",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>select(df, id, x)</code>",
+  "python": "<code>df[[\"id\", \"x\"]]</code>"
+ },
+ {
+  "task": "Drop a column",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>select(df, -x)</code>",
+  "python": "<code>df.drop(columns=\"x\")</code>"
+ },
+ {
+  "task": "Rename",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>rename(df, new = old)</code>",
+  "python": "<code>df.rename(columns={\"old\": \"new\"})</code>"
+ },
+ {
+  "task": "New column",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>mutate(df, z = x + y)</code>",
+  "python": "<code>df[\"z\"] = df[\"x\"] + df[\"y\"]</code>"
+ },
+ {
+  "task": "If/else column",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>mutate(df, z = if_else(x &gt; 0, 1, 0))</code>",
+  "python": "<code>df[\"z\"] = np.where(df[\"x\"] &gt; 0, 1, 0)</code>"
+ },
+ {
+  "task": "Sort",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>arrange(df, id, year)</code>",
+  "python": "<code>df.sort_values([\"id\", \"year\"])</code>"
+ },
+ {
+  "task": "Sort descending",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>arrange(df, desc(x))</code>",
+  "python": "<code>df.sort_values(\"x\", ascending=False)</code>"
+ },
+ {
+  "task": "Remove duplicates",
+  "section": "dplyr verbs",
+  "page": "from-r",
+  "r": "<code>distinct(df)</code>",
+  "python": "<code>df.drop_duplicates()</code>"
+ },
+ {
+  "task": "One row per group",
+  "section": "Work by group",
+  "page": "from-r",
+  "r": "<code>summarise(df, m = mean(x), .by = state)</code>",
+  "python": "<code>df.groupby(\"state\", as_index=False)[\"x\"].mean()</code>"
+ },
+ {
+  "task": "Several statistics",
+  "section": "Work by group",
+  "page": "from-r",
+  "r": "<code>summarise(df, m = mean(x), n = n(), .by = state)</code>",
+  "python": "<code>df.groupby(\"state\", as_index=False).agg(m=(\"x\", \"mean\"), n=(\"x\", \"size\"))</code>"
+ },
+ {
+  "task": "Group mean on every row",
+  "section": "Work by group",
+  "page": "from-r",
+  "r": "<code>mutate(df, m = mean(x), .by = state)</code>",
+  "python": "<code>df[\"m\"] = df.groupby(\"state\")[\"x\"].transform(\"mean\")</code>"
+ },
+ {
+  "task": "Previous value in group",
+  "section": "Work by group",
+  "page": "from-r",
+  "r": "<code>mutate(df, lag_x = lag(x), .by = id)</code>",
+  "python": "<code>df[\"lag_x\"] = df.groupby(\"id\")[\"x\"].shift(1)</code>"
+ },
+ {
+  "task": "Running total in group",
+  "section": "Work by group",
+  "page": "from-r",
+  "r": "<code>mutate(df, cx = cumsum(x), .by = id)</code>",
+  "python": "<code>df[\"cx\"] = df.groupby(\"id\")[\"x\"].cumsum()</code>"
+ },
+ {
+  "task": "Count by group",
+  "section": "Work by group",
+  "page": "from-r",
+  "r": "<code>count(df, state)</code>",
+  "python": "<code>df[\"state\"].value_counts()</code>"
+ },
+ {
+  "task": "Left join",
+  "section": "Joins and reshaping",
+  "page": "from-r",
+  "r": "<code>left_join(df, other, by = \"id\")</code>",
+  "python": "<code>df.merge(other, on=\"id\", how=\"left\")</code>"
+ },
+ {
+  "task": "Inner join",
+  "section": "Joins and reshaping",
+  "page": "from-r",
+  "r": "<code>inner_join(df, other, by = \"id\")</code>",
+  "python": "<code>df.merge(other, on=\"id\", how=\"inner\")</code>"
+ },
+ {
+  "task": "Full join",
+  "section": "Joins and reshaping",
+  "page": "from-r",
+  "r": "<code>full_join(df, other, by = \"id\")</code>",
+  "python": "<code>df.merge(other, on=\"id\", how=\"outer\")</code>"
+ },
+ {
+  "task": "Stack rows",
+  "section": "Joins and reshaping",
+  "page": "from-r",
+  "r": "<code>bind_rows(df, other)</code>",
+  "python": "<code>pd.concat([df, other], ignore_index=True)</code>"
+ },
+ {
+  "task": "Wide to long",
+  "section": "Joins and reshaping",
+  "page": "from-r",
+  "r": "<code>pivot_longer(df, -id, names_to = \"year\", values_to = \"inc\")</code>",
+  "python": "<code>df.melt(id_vars=\"id\", var_name=\"year\", value_name=\"inc\")</code>"
+ },
+ {
+  "task": "Long to wide",
+  "section": "Joins and reshaping",
+  "page": "from-r",
+  "r": "<code>pivot_wider(df, names_from = year, values_from = inc)</code>",
+  "python": "<code>df.pivot(index=\"id\", columns=\"year\", values=\"inc\").reset_index()</code>"
+ },
+ {
+  "task": "Contains text",
+  "section": "Text and dates",
+  "page": "from-r",
+  "r": "<code>str_detect(s, \"abc\")</code>",
+  "python": "<code>df[\"s\"].str.contains(\"abc\")</code>"
+ },
+ {
+  "task": "Replace text",
+  "section": "Text and dates",
+  "page": "from-r",
+  "r": "<code>str_replace_all(s, \"a\", \"b\")</code>",
+  "python": "<code>df[\"s\"].str.replace(\"a\", \"b\")</code>"
+ },
+ {
+  "task": "Lower case",
+  "section": "Text and dates",
+  "page": "from-r",
+  "r": "<code>str_to_lower(s)</code>",
+  "python": "<code>df[\"s\"].str.lower()</code>"
+ },
+ {
+  "task": "First 3 characters",
+  "section": "Text and dates",
+  "page": "from-r",
+  "r": "<code>str_sub(s, 1, 3)</code>",
+  "python": "<code>df[\"s\"].str[:3]</code>"
+ },
+ {
+  "task": "Text to number",
+  "section": "Text and dates",
+  "page": "from-r",
+  "r": "<code>as.numeric(x)</code>",
+  "python": "<code>pd.to_numeric(df[\"x\"], errors=\"coerce\")</code>"
+ },
+ {
+  "task": "Text to date",
+  "section": "Text and dates",
+  "page": "from-r",
+  "r": "<code>lubridate::ymd(s)</code>",
+  "python": "<code>pd.to_datetime(df[\"s\"])</code>"
+ },
+ {
+  "task": "Year from a date",
+  "section": "Text and dates",
+  "page": "from-r",
+  "r": "<code>lubridate::year(d)</code>",
+  "python": "<code>df[\"d\"].dt.year</code>"
+ }
+]

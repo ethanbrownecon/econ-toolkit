@@ -58,6 +58,7 @@ extra_javascript:
   - javascripts/mathjax.js
   - javascripts/flashcards.js
   - javascripts/book.js
+  - javascripts/translator.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 extra:
@@ -157,14 +158,15 @@ nav:
       - Sports: fields/sports.md
   - "Appendices":
       - "A  Cheat sheet": reference/cheatsheet.md
-      - "B  Economics dictionary": reference/dictionary.md
-      - "C  Flashcards": reference/flashcards.md
-      - "D  Econometrics glossary": reference/glossary.md
-      - "E  JEL codes": reference/jel-codes.md
-      - "F  Economists and their ideas": reference/economists.md
-      - "G  Recommended books": reference/books.md
-      - "H  Other resources": reference/resources.md
-      - "I  Troubleshooting": reference/troubleshooting.md
+      - "B  Command translator": reference/translator.md
+      - "C  Economics dictionary": reference/dictionary.md
+      - "D  Flashcards": reference/flashcards.md
+      - "E  Econometrics glossary": reference/glossary.md
+      - "F  JEL codes": reference/jel-codes.md
+      - "G  Economists and their ideas": reference/economists.md
+      - "H  Recommended books": reference/books.md
+      - "I  Other resources": reference/resources.md
+      - "J  Troubleshooting": reference/troubleshooting.md
 
 plugins:
   - search
