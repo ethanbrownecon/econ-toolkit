@@ -27,6 +27,8 @@ OLS picks the \(\beta\)s that make the squared prediction errors \(\varepsilon_i
 
 Heteroskedasticity (error variance that differs across observations) does not bias \(\beta\), but it does make classical standard errors wrong. **Always use robust or clustered standard errors.**
 
+<div class="demo" data-demo="ovb"><p>Loading the interactive demo…</p></div>
+
 ## Run it
 
 `wage1` has 526 workers from the 1976 Current Population Survey.

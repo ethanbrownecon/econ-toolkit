@@ -31,6 +31,8 @@ y_{it} = \beta_0 + \beta_1\,\text{treated}_i + \beta_2\,\text{post}_t + \delta\,
 
 The groups do **not** need the same level. They need the same trend.
 
+<div class="demo" data-demo="trends"><p>Loading the interactive demo…</p></div>
+
 ## Part 1: The classic two-by-two
 
 Kiel and McClain study house prices near a garbage incinerator in North Andover, Massachusetts. Rumors of the incinerator started after 1978, and it was built in 1981. Compare houses near the site (`nearinc`) with houses farther away, in 1978 and 1981 (`y81`).

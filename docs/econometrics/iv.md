@@ -113,6 +113,8 @@ The IV estimate is **larger** than OLS, which surprises many students. One expla
 ??? note "Where does 0.132 come from? The Wald estimator"
     With one instrument, the IV estimate equals the **reduced form** (instrument → outcome) divided by the **first stage** (instrument → treatment): 0.0446 / 0.337 = 0.132. Living near a college raises wages by 4.5% and schooling by 0.34 years, so each year of schooling is worth 0.0446 / 0.337 ≈ 13%.
 
+<div class="demo" data-demo="weakiv"><p>Loading the interactive demo…</p></div>
+
 ## Common mistakes
 
 - **Weak instruments.** If the first-stage F is small, IV is biased toward OLS and its confidence intervals are wrong. Report the first stage.

@@ -84,6 +84,8 @@ Do politicians gain from already holding office? `senate` (Cattaneo, Frandsen an
 
 **Start with the graph.** `rdplot` shows binned averages on each side and fitted curves. If you cannot see a jump in the picture, be skeptical of a significant estimate.
 
+<div class="demo" data-demo="rdbw"><p>Loading the interactive demo…</p></div>
+
 ## Fuzzy RD
 
 Sometimes crossing the cutoff only **raises the chance** of treatment: not every eligible student takes the scholarship. This is a **fuzzy** RD. It works like [IV](iv.md), with crossing the cutoff as the instrument. Add the treatment variable with `fuzzy(treatment)` in Stata, or `fuzzy = treatment` in R and Python.
