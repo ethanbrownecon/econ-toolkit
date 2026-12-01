@@ -132,6 +132,23 @@ Sixteen fields, from [labor](fields/labor.md) to [sports](fields/sports.md), eac
 
 </div>
 
+## About me
+
+I'm Ethan Brown, and I made this book. <!-- Add a sentence or two about yourself here: your school, your year, what you study, what you research or want to work on. -->
+
+I built it because I wanted one place that explains the tools behind economics research the way I wished someone had explained them to me: in plain English, with code that runs in Stata, R and Python. You can find more of my work on [GitHub](https://github.com/ethanbrownecon).
+
+<!-- Add more links here if you like, such as LinkedIn or a personal website:
+[LinkedIn](https://www.linkedin.com/in/YOUR-NAME) · [Website](https://YOUR-SITE)
+-->
+
+<!-- BUY ME A COFFEE: replace YOUR-USERNAME below with your Buy Me a Coffee username,
+     then delete this comment's first line and the closing line at the end.
+If the book has helped you, you can support it with a coffee. It keeps the site free for everyone.
+
+[:material-coffee: Buy me a coffee](https://buymeacoffee.com/YOUR-USERNAME){ .md-button }
+-->
+
 ## About this book
 
 The writing is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code under the [MIT license](https://github.com/ethanbrownecon/econ-toolkit/blob/main/LICENSE-CODE), so you can reuse both in your own teaching and projects. Found a mistake or want a new topic? [Open an issue](https://github.com/ethanbrownecon/econ-toolkit/issues/new/choose) or read the [contributing guide](https://github.com/ethanbrownecon/econ-toolkit/blob/main/CONTRIBUTING.md).
