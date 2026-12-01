@@ -146,7 +146,7 @@ I built it because I wanted one place that explains the tools behind economics r
      then delete this comment's first line and the closing line at the end.
 If the book has helped you, you can support it with a coffee. It keeps the site free for everyone.
 
-[:material-coffee: Buy me a coffee](https://buymeacoffee.com/YOUR-USERNAME){ .md-button }
+[:material-coffee: Buy me a coffee](https://buymeacoffee.com/ethanbrown){ .md-button } 
 -->
 
 ## About this book
