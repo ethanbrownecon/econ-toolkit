@@ -1,0 +1,44 @@
+{#- Comments with giscus, stored in GitHub Discussions.
+    Off until extra.giscus.repo_id and category_id are set in mkdocs.yml.
+    Turn off on one page with "comments: false" in its front matter. -#}
+{% set g = config.extra.giscus %}
+{% if g and g.repo_id and g.category_id and page.meta.comments != false and not page.is_homepage %}
+  <h2 id="__comments">Questions and comments</h2>
+  <p class="comments-note">Ask a question or point out a mistake. You need a free GitHub account. Comments are public and stored in this book's <a href="https://github.com/{{ g.repo }}/discussions">GitHub Discussions</a>.</p>
+  <script src="https://giscus.app/client.js"
+    data-repo="{{ g.repo }}"
+    data-repo-id="{{ g.repo_id }}"
+    data-category="{{ g.category }}"
+    data-category-id="{{ g.category_id }}"
+    data-mapping="pathname"
+    data-strict="1"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-input-position="top"
+    data-theme="light"
+    data-lang="en"
+    data-loading="lazy"
+    crossorigin="anonymous"
+    async>
+  </script>
+  <script>
+    // Match giscus to the light or dark color scheme
+    var giscus = document.querySelector("script[src*=giscus]");
+    var palette = __md_get("__palette");
+    if (palette && typeof palette.color === "object" && palette.color.scheme === "slate") {
+      giscus.setAttribute("data-theme", "dark");
+    }
+    document.addEventListener("DOMContentLoaded", function () {
+      var ref = document.querySelector("[data-md-component=palette]");
+      if (!ref) return;
+      ref.addEventListener("change", function () {
+        var p = __md_get("__palette");
+        if (p && typeof p.color === "object") {
+          var theme = p.color.scheme === "slate" ? "dark" : "light";
+          var frame = document.querySelector(".giscus-frame");
+          if (frame) frame.contentWindow.postMessage({ giscus: { setConfig: { theme: theme } } }, "https://giscus.app");
+        }
+      });
+    });
+  </script>
+{% endif %}

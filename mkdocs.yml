@@ -16,6 +16,7 @@ exclude_docs: |
 
 theme:
   name: material
+  custom_dir: overrides
   font:
     text: Inter
     code: JetBrains Mono
@@ -68,6 +69,16 @@ extra_javascript:
 
 extra:
   generator: false
+  # Comments at the end of each page, with giscus (https://giscus.app).
+  # Hidden until repo_id and category_id are filled in. See CONTRIBUTING.md.
+  giscus:
+    repo: ethanbrownecon/econ-toolkit
+    repo_id: ""
+    category: Comments
+    category_id: ""
+  # Privacy-friendly analytics with GoatCounter (https://www.goatcounter.com).
+  # Off until you set your GoatCounter code, such as "econtoolkit". See CONTRIBUTING.md.
+  goatcounter: ""
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/ethanbrownecon/econ-toolkit

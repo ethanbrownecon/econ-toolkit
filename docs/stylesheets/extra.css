@@ -1128,3 +1128,10 @@
 @media print {
   .md-typeset .run-btn { display: none; }
 }
+
+/* Comments (overrides/partials/comments.html) */
+.md-typeset .comments-note {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  color: var(--md-default-fg-color--light);
+}

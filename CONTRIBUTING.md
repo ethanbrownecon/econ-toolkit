@@ -45,3 +45,24 @@ mkdocs build --strict
 By contributing, you agree that your writing is licensed under CC BY 4.0 and your code under the MIT License, the same as the rest of the project.
 
 The site rebuilds and deploys automatically when a pull request is merged into `main`.
+
+## For the maintainer: turning on comments and analytics
+
+Both are built in and switched off until the settings in `mkdocs.yml` (under `extra:`) are filled in.
+
+**Comments (giscus).** Comments are stored in GitHub Discussions.
+
+1. In the repository's **Settings > General > Features**, tick **Discussions**.
+2. In **Discussions**, create a category called **Comments** with the format **Announcement**, so only giscus starts new threads.
+3. Install the [giscus GitHub app](https://github.com/apps/giscus) on this repository only.
+4. Go to [giscus.app](https://giscus.app), enter `ethanbrownecon/econ-toolkit`, choose the **Comments** category, and copy the values of `data-repo-id` and `data-category-id` from the generated code.
+5. Paste them into `repo_id` and `category_id` in `mkdocs.yml`, then push.
+
+Comments then appear at the end of every page except the home page. To turn them off on one page, add `comments: false` to that page's front matter.
+
+**Analytics (GoatCounter).** GoatCounter counts page views without cookies or personal data.
+
+1. Sign up at [goatcounter.com](https://www.goatcounter.com/) and choose a code, such as `econtoolkit`, which gives you `econtoolkit.goatcounter.com`.
+2. Put the code in `goatcounter:` in `mkdocs.yml`, then push.
+
+Page views appear in your GoatCounter dashboard. Because GoatCounter uses no cookies, the site needs no cookie banner.

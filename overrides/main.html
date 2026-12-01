@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{#- Privacy-friendly page counts with GoatCounter. Off until extra.goatcounter is set in mkdocs.yml. -#}
+{% block scripts %}
+  {{ super() }}
+  {% if config.extra.goatcounter %}
+    <script data-goatcounter="https://{{ config.extra.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    <script>
+      // Count pages opened with instant navigation too (the first page is counted by count.js)
+      document$.subscribe(function () {
+        if (window.__gcSeen && window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({ path: location.pathname + location.search });
+        }
+        window.__gcSeen = true;
+      });
+    </script>
+  {% endif %}
+{% endblock %}
