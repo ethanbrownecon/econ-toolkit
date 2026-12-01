@@ -618,3 +618,70 @@
 .fc-small .md-button { font-size: 0.7rem; padding: 0.3em 1em; }
 @media (prefers-reduced-motion: reduce) { .fc-inner, .fc-bar { transition: none; } }
 @media screen and (max-width: 44.9375em) { .fc-term { font-size: 1.25rem; } .fc-face { padding: 1.25rem; } }
+
+/* Book features: chapter label, reading progress (javascripts/book.js) ---- */
+
+.md-typeset .chapter-label {
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+  margin: 0 0 0.4rem;
+}
+
+.md-typeset .read-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line-soft);
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .read-toggle .md-button {
+  margin: 0;
+  cursor: pointer;
+}
+
+.md-nav__link.is-read::after {
+  content: "\2713";
+  margin-left: 0.4em;
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.md-typeset .reading-progress {
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  color: var(--md-default-fg-color--light);
+  margin-bottom: 1rem;
+}
+
+.md-typeset .reading-progress p {
+  margin: 0.4rem 0 0;
+}
+
+.md-typeset .rp-bar {
+  height: 0.3rem;
+  border-radius: 1rem;
+  background: var(--line-soft);
+  overflow: hidden;
+}
+
+.md-typeset .rp-bar span {
+  display: block;
+  height: 100%;
+  background: var(--brand);
+}
+
+@media print {
+  .md-typeset .read-toggle,
+  .md-typeset .reading-progress {
+    display: none;
+  }
+}

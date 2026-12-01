@@ -23,6 +23,8 @@ Every example runs in **Stata, R and Python**, side by side, and every result ha
 
 ## Contents
 
+<div id="reading-progress" class="reading-progress"></div>
+
 <div class="contents" markdown>
 
 <div markdown>
