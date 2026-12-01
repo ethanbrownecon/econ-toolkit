@@ -123,6 +123,7 @@ Sixteen fields, from [labor](fields/labor.md) to [sports](fields/sports.md), eac
 
 - [Cheat sheet](reference/cheatsheet.md)
 - [Command translator](reference/translator.md): Stata, R and Python side by side
+- [Package glossary](reference/packages.md): the right package for each task
 - [Economics dictionary](reference/dictionary.md) and [flashcards](reference/flashcards.md)
 - [Econometrics glossary](reference/glossary.md)
 - [JEL codes](reference/jel-codes.md)

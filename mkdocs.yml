@@ -161,14 +161,15 @@ nav:
   - "Appendices":
       - "A  Cheat sheet": reference/cheatsheet.md
       - "B  Command translator": reference/translator.md
-      - "C  Economics dictionary": reference/dictionary.md
-      - "D  Flashcards": reference/flashcards.md
-      - "E  Econometrics glossary": reference/glossary.md
-      - "F  JEL codes": reference/jel-codes.md
-      - "G  Economists and their ideas": reference/economists.md
-      - "H  Recommended books": reference/books.md
-      - "I  Other resources": reference/resources.md
-      - "J  Troubleshooting": reference/troubleshooting.md
+      - "C  Package glossary": reference/packages.md
+      - "D  Economics dictionary": reference/dictionary.md
+      - "E  Flashcards": reference/flashcards.md
+      - "F  Econometrics glossary": reference/glossary.md
+      - "G  JEL codes": reference/jel-codes.md
+      - "H  Economists and their ideas": reference/economists.md
+      - "I  Recommended books": reference/books.md
+      - "J  Other resources": reference/resources.md
+      - "K  Troubleshooting": reference/troubleshooting.md
 
 plugins:
   - search
