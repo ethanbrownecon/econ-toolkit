@@ -1,5 +1,5 @@
 site_name: The Econ Toolkit
-site_description: Practical technical guides for economics research and analysis.
+site_description: Data, code and causal inference for economics students.
 site_url: https://ethanbrownecon.github.io/econ-toolkit/
 repo_name: econ-toolkit
 repo_url: https://github.com/ethanbrownecon/econ-toolkit
@@ -201,6 +201,20 @@ plugins:
         troubleshooting.md: reference/troubleshooting.md
         vscode/README.md: setup/vscode.md
         writing/paper.md: research/writing-a-paper.md
+
+  # Must be last: builds the whole book as one printable page at /print_page/
+  - print-site:
+      add_to_navigation: false
+      add_cover_page: true
+      add_table_of_contents: true
+      toc_title: Contents
+      toc_depth: 1
+      enumerate_headings: false
+      add_full_urls: false
+      print_page_title: The Econ Toolkit
+      exclude:
+        - reference/flashcards.md
+
 
 markdown_extensions:
   - admonition

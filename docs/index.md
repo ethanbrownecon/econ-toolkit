@@ -19,7 +19,7 @@ Economics classes teach you what a regression means. They rarely teach you how t
 
 Every example runs in **Stata, R and Python**, side by side, and every result has been checked so your numbers can match ours.
 
-[Start reading](start.md){ .md-button .md-button--primary } [Coming from Stata?](languages/from-stata.md){ .md-button }
+[Start reading](start.md){ .md-button .md-button--primary } [Coming from Stata?](languages/from-stata.md){ .md-button } [:material-download: Download PDF](https://ethanbrownecon.github.io/econ-toolkit/econ-toolkit.pdf){ .md-button }
 
 ## Contents
 

@@ -163,6 +163,7 @@
     if (!article) return;
     var key = keyFor(location.href);
     var isHome = key === "" || key === "index.html";
+    if (key.indexOf("print_page") === 0) return;   // the printable whole-book page
     var read = load(READ_KEY, {});
 
     addChapterLabel(article, isHome);
