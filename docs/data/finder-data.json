@@ -1,0 +1,859 @@
+[
+ {
+  "name": "FRED",
+  "url": "https://fred.stlouisfed.org/",
+  "what": "800,000+ economic time series: GDP, unemployment, prices, interest rates, house prices",
+  "topics": [
+   "Macro",
+   "Finance",
+   "Labor",
+   "Housing",
+   "Energy"
+  ],
+  "where": "US",
+  "level": "Time series",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "Bureau of Labor Statistics",
+  "url": "https://www.bls.gov/data/",
+  "what": "Employment, unemployment, wages, CPI inflation and productivity, by industry and area",
+  "topics": [
+   "Labor",
+   "Macro"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "Bureau of Economic Analysis",
+  "url": "https://www.bea.gov/data",
+  "what": "GDP, personal income, spending and trade, national and regional",
+  "topics": [
+   "Macro",
+   "Trade"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "Census data (data.census.gov)",
+  "url": "https://data.census.gov/",
+  "what": "American Community Survey and census tables: population, income, housing by area",
+  "topics": [
+   "Demographics",
+   "Housing",
+   "Labor",
+   "Urban"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "IPUMS CPS",
+  "url": "https://cps.ipums.org/",
+  "what": "Monthly Current Population Survey microdata since 1962: wages, hours, jobs, program participation",
+  "topics": [
+   "Labor",
+   "Public",
+   "Demographics"
+  ],
+  "where": "US",
+  "level": "People",
+  "access": "Free account",
+  "api": false
+ },
+ {
+  "name": "IPUMS USA",
+  "url": "https://usa.ipums.org/",
+  "what": "Census and American Community Survey microdata back to 1850",
+  "topics": [
+   "Labor",
+   "Demographics",
+   "History",
+   "Housing"
+  ],
+  "where": "US",
+  "level": "People",
+  "access": "Free account",
+  "api": false
+ },
+ {
+  "name": "IPUMS International",
+  "url": "https://international.ipums.org/",
+  "what": "Census microdata from more than 100 countries",
+  "topics": [
+   "Demographics",
+   "Development",
+   "Labor"
+  ],
+  "where": "World",
+  "level": "People",
+  "access": "Free account",
+  "api": false
+ },
+ {
+  "name": "IPUMS Health Surveys",
+  "url": "https://healthsurveys.ipums.org/",
+  "what": "National Health Interview Survey microdata since 1963",
+  "topics": [
+   "Health"
+  ],
+  "where": "US",
+  "level": "People",
+  "access": "Free account",
+  "api": false
+ },
+ {
+  "name": "NLSY",
+  "url": "https://www.nlsinfo.org/",
+  "what": "National Longitudinal Surveys: the same people followed for decades",
+  "topics": [
+   "Labor",
+   "Education"
+  ],
+  "where": "US",
+  "level": "People",
+  "access": "Free account",
+  "api": false
+ },
+ {
+  "name": "PSID",
+  "url": "https://psidonline.isr.umich.edu/",
+  "what": "Panel Study of Income Dynamics: US families followed since 1968",
+  "topics": [
+   "Labor",
+   "Public",
+   "Demographics"
+  ],
+  "where": "US",
+  "level": "Households",
+  "access": "Free account",
+  "api": false
+ },
+ {
+  "name": "Federal Reserve data",
+  "url": "https://www.federalreserve.gov/data.htm",
+  "what": "Interest rates, money supply, household debt and the Survey of Consumer Finances",
+  "topics": [
+   "Finance",
+   "Macro"
+  ],
+  "where": "US",
+  "level": "Time series",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "data.gov",
+  "url": "https://data.gov/",
+  "what": "Catalog of 300,000+ US federal datasets",
+  "topics": [
+   "Any topic"
+  ],
+  "where": "US",
+  "level": "Other",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "World Bank Open Data",
+  "url": "https://data.worldbank.org/",
+  "what": "1,400+ development indicators for every country",
+  "topics": [
+   "Development",
+   "Macro",
+   "Trade",
+   "Health",
+   "Education"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "IMF Data",
+  "url": "https://data.imf.org/",
+  "what": "World Economic Outlook, balance of payments and government finance",
+  "topics": [
+   "Macro",
+   "Trade",
+   "Finance"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "OECD Data Explorer",
+  "url": "https://data-explorer.oecd.org/",
+  "what": "Statistics for OECD member countries: labor, education, health, taxes",
+  "topics": [
+   "Macro",
+   "Labor",
+   "Public",
+   "Education",
+   "Health"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "Eurostat",
+  "url": "https://ec.europa.eu/eurostat/data/database",
+  "what": "Official statistics for the European Union",
+  "topics": [
+   "Macro",
+   "Labor",
+   "Demographics"
+  ],
+  "where": "Europe",
+  "level": "Places",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "Penn World Table",
+  "url": "https://www.rug.nl/ggdc/productivity/pwt/",
+  "what": "Comparable GDP, capital, productivity and prices across 180+ countries",
+  "topics": [
+   "Macro",
+   "Development",
+   "Growth"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Maddison Project",
+  "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/",
+  "what": "GDP per person for most countries, some back to year 1",
+  "topics": [
+   "History",
+   "Growth"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Jordà-Schularick-Taylor Macrohistory Database",
+  "url": "https://www.macrohistory.net/database/",
+  "what": "Financial and macro data for 18 countries since 1870",
+  "topics": [
+   "History",
+   "Finance",
+   "Macro"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "ILOSTAT",
+  "url": "https://ilostat.ilo.org/data/",
+  "what": "Labor market statistics for every country",
+  "topics": [
+   "Labor",
+   "Development"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "UN Data",
+  "url": "https://data.un.org/",
+  "what": "United Nations statistics on population, trade and development",
+  "topics": [
+   "Development",
+   "Demographics"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "UN Comtrade",
+  "url": "https://comtradeplus.un.org/",
+  "what": "Trade flows between countries, by product",
+  "topics": [
+   "Trade"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Free account",
+  "api": true
+ },
+ {
+  "name": "CEPII Gravity database",
+  "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=8",
+  "what": "Bilateral trade with distance, language and borders",
+  "topics": [
+   "Trade"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "US Census Bureau trade data",
+  "url": "https://www.census.gov/foreign-trade/data/index.html",
+  "what": "US imports and exports by product and partner",
+  "topics": [
+   "Trade"
+  ],
+  "where": "US",
+  "level": "Time series",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "Demographic and Health Surveys",
+  "url": "https://dhsprogram.com/",
+  "what": "Household surveys on health, fertility and wealth in 90+ countries",
+  "topics": [
+   "Development",
+   "Health"
+  ],
+  "where": "World",
+  "level": "Households",
+  "access": "Application",
+  "api": false
+ },
+ {
+  "name": "Our World in Data",
+  "url": "https://ourworldindata.org/",
+  "what": "Clean long-run data on income, health, energy, emissions and more",
+  "topics": [
+   "Development",
+   "Health",
+   "Energy",
+   "Environment",
+   "History",
+   "Growth"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Opportunity Insights",
+  "url": "https://opportunityinsights.org/data/",
+  "what": "Social mobility by county, college and neighborhood",
+  "topics": [
+   "Inequality",
+   "Education",
+   "Urban"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "NCES Common Core of Data",
+  "url": "https://nces.ed.gov/ccd/",
+  "what": "Every US public school and district: enrollment, staff, finances",
+  "topics": [
+   "Education"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "College Scorecard",
+  "url": "https://collegescorecard.ed.gov/data/",
+  "what": "Costs, graduation rates and graduates' earnings for every college",
+  "topics": [
+   "Education"
+  ],
+  "where": "US",
+  "level": "Other",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "IPEDS",
+  "url": "https://nces.ed.gov/ipeds/",
+  "what": "College admissions, enrollment and finances",
+  "topics": [
+   "Education"
+  ],
+  "where": "US",
+  "level": "Other",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "CDC WONDER",
+  "url": "https://wonder.cdc.gov/",
+  "what": "Births, deaths and disease by county and year",
+  "topics": [
+   "Health"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "MEPS",
+  "url": "https://meps.ahrq.gov/mepsweb/",
+  "what": "Medical Expenditure Panel Survey: health spending and insurance",
+  "topics": [
+   "Health"
+  ],
+  "where": "US",
+  "level": "People",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "BRFSS",
+  "url": "https://www.cdc.gov/brfss/",
+  "what": "Health behaviors such as smoking, drinking and exercise, by state",
+  "topics": [
+   "Health"
+  ],
+  "where": "US",
+  "level": "People",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "EIA Open Data",
+  "url": "https://www.eia.gov/opendata/",
+  "what": "US energy prices, production, consumption and emissions",
+  "topics": [
+   "Energy",
+   "Environment"
+  ],
+  "where": "US",
+  "level": "Time series",
+  "access": "Free account",
+  "api": true
+ },
+ {
+  "name": "EPA Air Quality System",
+  "url": "https://www.epa.gov/aqs",
+  "what": "Pollution readings from monitors across the US",
+  "topics": [
+   "Environment",
+   "Health"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "NOAA Climate Data",
+  "url": "https://www.ncei.noaa.gov/cdo-web/",
+  "what": "Weather and climate records from stations worldwide",
+  "topics": [
+   "Environment",
+   "Agriculture"
+  ],
+  "where": "World",
+  "level": "Places",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "USDA Economic Research Service",
+  "url": "https://www.ers.usda.gov/data-products/",
+  "what": "Farm income, food prices and agricultural trade",
+  "topics": [
+   "Agriculture",
+   "Trade"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "USDA NASS Quick Stats",
+  "url": "https://quickstats.nass.usda.gov/",
+  "what": "Crop yields and acreage by county and year",
+  "topics": [
+   "Agriculture"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "IRS Statistics of Income",
+  "url": "https://www.irs.gov/statistics",
+  "what": "Tax return statistics by income, state and county",
+  "topics": [
+   "Public",
+   "Inequality"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "NBER TAXSIM",
+  "url": "https://taxsim.nber.org/",
+  "what": "Calculate federal and state taxes for any household",
+  "topics": [
+   "Public"
+  ],
+  "where": "US",
+  "level": "Other",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Census of Governments",
+  "url": "https://www.census.gov/programs-surveys/gov-finances.html",
+  "what": "State and local government revenue and spending",
+  "topics": [
+   "Public"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "World Inequality Database",
+  "url": "https://wid.world/",
+  "what": "Income and wealth inequality for every country, from tax records",
+  "topics": [
+   "Inequality",
+   "Public"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Kenneth French Data Library",
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+  "what": "Stock return factors and portfolios since 1926",
+  "topics": [
+   "Finance"
+  ],
+  "where": "US",
+  "level": "Time series",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "SEC EDGAR",
+  "url": "https://www.sec.gov/edgar/search/",
+  "what": "Company financial filings",
+  "topics": [
+   "Finance",
+   "Industrial organization"
+  ],
+  "where": "US",
+  "level": "Firms",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "WRDS",
+  "url": "https://wrds-www.wharton.upenn.edu/",
+  "what": "CRSP stock prices, Compustat company accounts and more",
+  "topics": [
+   "Finance",
+   "Industrial organization"
+  ],
+  "where": "World",
+  "level": "Firms",
+  "access": "Through your university",
+  "api": false
+ },
+ {
+  "name": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/",
+  "what": "Daily stock prices. The Python package yfinance downloads them.",
+  "topics": [
+   "Finance"
+  ],
+  "where": "World",
+  "level": "Firms",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Kilts Center (NielsenIQ)",
+  "url": "https://www.chicagobooth.edu/research/kilts/research-data",
+  "what": "Store-level retail prices and sales for academic use",
+  "topics": [
+   "Industrial organization"
+  ],
+  "where": "US",
+  "level": "Firms",
+  "access": "Through your university",
+  "api": false
+ },
+ {
+  "name": "BTS airline data (DB1B)",
+  "url": "https://www.transtats.bts.gov/",
+  "what": "A 10% sample of US airline tickets with fares, routes and carriers",
+  "topics": [
+   "Industrial organization",
+   "Transportation"
+  ],
+  "where": "US",
+  "level": "Other",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Zillow Research",
+  "url": "https://www.zillow.com/research/data/",
+  "what": "House prices and rents by region, monthly",
+  "topics": [
+   "Housing",
+   "Urban"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "MIT Election Data and Science Lab",
+  "url": "https://electionlab.mit.edu/data",
+  "what": "US election results by state, county and district",
+  "topics": [
+   "Political economy"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Voteview",
+  "url": "https://voteview.com/data",
+  "what": "Every roll-call vote in Congress, with ideology scores",
+  "topics": [
+   "Political economy"
+  ],
+  "where": "US",
+  "level": "People",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "FBI Crime Data Explorer",
+  "url": "https://cde.ucr.cjis.gov/",
+  "what": "Reported crime by agency and year",
+  "topics": [
+   "Crime",
+   "Political economy"
+  ],
+  "where": "US",
+  "level": "Places",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "V-Dem",
+  "url": "https://www.v-dem.net/data/",
+  "what": "Democracy indicators for every country since 1789",
+  "topics": [
+   "Political economy",
+   "History"
+  ],
+  "where": "World",
+  "level": "Countries",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "AEA RCT Registry",
+  "url": "https://www.socialscienceregistry.org/",
+  "what": "Registered randomized trials in economics, with links to papers",
+  "topics": [
+   "Experiments"
+  ],
+  "where": "World",
+  "level": "Other",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "J-PAL",
+  "url": "https://www.povertyactionlab.org/",
+  "what": "Hundreds of randomized evaluations, many with public data",
+  "topics": [
+   "Experiments",
+   "Development"
+  ],
+  "where": "World",
+  "level": "Other",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "openICPSR (AEA)",
+  "url": "https://www.openicpsr.org/openicpsr/aea",
+  "what": "Replication packages for American Economic Association journals",
+  "topics": [
+   "Any topic",
+   "Replication"
+  ],
+  "where": "World",
+  "level": "Other",
+  "access": "Free account",
+  "api": false
+ },
+ {
+  "name": "Harvard Dataverse",
+  "url": "https://dataverse.harvard.edu/",
+  "what": "Replication data from published papers",
+  "topics": [
+   "Any topic",
+   "Replication"
+  ],
+  "where": "World",
+  "level": "Other",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "ICPSR",
+  "url": "https://www.icpsr.umich.edu/",
+  "what": "Archive of social science research data",
+  "topics": [
+   "Any topic"
+  ],
+  "where": "World",
+  "level": "Other",
+  "access": "Free account",
+  "api": false
+ },
+ {
+  "name": "Google Dataset Search",
+  "url": "https://datasetsearch.research.google.com/",
+  "what": "A search engine for datasets across the web",
+  "topics": [
+   "Any topic"
+  ],
+  "where": "World",
+  "level": "Other",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Kaggle Datasets",
+  "url": "https://www.kaggle.com/datasets",
+  "what": "Thousands of user-uploaded datasets. Quality varies, so check the source.",
+  "topics": [
+   "Any topic"
+  ],
+  "where": "World",
+  "level": "Other",
+  "access": "Free account",
+  "api": true
+ },
+ {
+  "name": "TidyTuesday",
+  "url": "https://github.com/rfordatascience/tidytuesday",
+  "what": "A new cleaned dataset every week since 2018, good for practice",
+  "topics": [
+   "Any topic",
+   "Practice"
+  ],
+  "where": "World",
+  "level": "Other",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Sports Reference",
+  "url": "https://www.sports-reference.com/",
+  "what": "Statistics for baseball, basketball, football, hockey and soccer",
+  "topics": [
+   "Sports"
+  ],
+  "where": "World",
+  "level": "People",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Lahman Baseball Database",
+  "url": "https://sabr.org/lahman-database/",
+  "what": "Every Major League player and season since 1871",
+  "topics": [
+   "Sports"
+  ],
+  "where": "US",
+  "level": "People",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "nflverse",
+  "url": "https://nflverse.nflverse.com/",
+  "what": "Play-by-play NFL data, with packages for R and Python",
+  "topics": [
+   "Sports"
+  ],
+  "where": "US",
+  "level": "Other",
+  "access": "Open download",
+  "api": true
+ },
+ {
+  "name": "football-data.co.uk",
+  "url": "https://www.football-data.co.uk/data.php",
+  "what": "Match results, statistics and betting odds for European soccer leagues",
+  "topics": [
+   "Sports"
+  ],
+  "where": "Europe",
+  "level": "Other",
+  "access": "Open download",
+  "api": false
+ },
+ {
+  "name": "Census RDCs (restricted data)",
+  "url": "https://www.census.gov/about/adrm/fsrdc.html",
+  "what": "Confidential Census and tax microdata, used in secure research centers",
+  "topics": [
+   "Labor",
+   "Industrial organization",
+   "Public"
+  ],
+  "where": "US",
+  "level": "Firms",
+  "access": "Application",
+  "api": false
+ }
+]

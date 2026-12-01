@@ -761,3 +761,73 @@
   letter-spacing: 0.04em;
   color: var(--brand);
 }
+
+/* Data source finder (data/datasets.md) --------------------------------- */
+
+.df-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 1rem 0 0.4rem;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+}
+
+.df-controls input[type="search"],
+.df-controls select {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+
+.df-controls input[type="search"] {
+  flex: 1 1 100%;
+}
+
+.md-typeset .df-count {
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  color: var(--md-default-fg-color--light);
+  margin: 0 0 0.4rem;
+}
+
+.md-typeset ul.df-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 32rem;
+  overflow-y: auto;
+  border-top: 1.5px solid var(--md-default-fg-color--light);
+  border-bottom: 1.5px solid var(--md-default-fg-color--light);
+  font-family: var(--sans);
+}
+
+.md-typeset ul.df-list li {
+  margin: 0;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.md-typeset ul.df-list li:first-child {
+  border-top: none;
+}
+
+.md-typeset ul.df-list a {
+  font-weight: 600;
+  font-size: 0.78rem;
+}
+
+.md-typeset .df-what {
+  display: block;
+  font-size: 0.72rem;
+}
+
+.md-typeset .df-meta {
+  display: block;
+  font-size: 0.62rem;
+  color: var(--md-default-fg-color--light);
+}

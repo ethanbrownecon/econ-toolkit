@@ -7,6 +7,25 @@ Where to find data, from small practice files to official government statistics.
     - **Writing a paper or thesis?** Use [government](#us-government-data) or [international](#international-data) sources. They are documented, citable and trusted.
     - **Want something fun?** Try [other sources](#other-sources), or analyze [your own data](#your-own-data).
 
+## Find a source
+
+Search every source on this site, or filter by topic, place, unit and how hard the data is to get. *Unit* is what one row describes: a person, a firm, a county, a country, or a point in time.
+
+<div id="df-app" class="df" data-src="../finder-data.json">
+  <div class="df-controls">
+    <input type="search" data-df="q" placeholder="Search: wages, house prices, pollution, elections…" aria-label="Search data sources">
+    <select data-df="topic" aria-label="Topic"></select>
+    <select data-df="where" aria-label="Where"></select>
+    <select data-df="level" aria-label="Unit"></select>
+    <select data-df="access" aria-label="Access"></select>
+    <label><input type="checkbox" data-df="api"> Has an API</label>
+  </div>
+  <p class="df-count" data-df="count">Loading…</p>
+  <ul class="df-list" data-df="list"></ul>
+</div>
+
+Not sure what you need yet? Read [Find data for your question](index.md) first.
+
 ## Practice data
 
 ### From this site
