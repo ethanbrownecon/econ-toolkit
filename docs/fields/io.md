@@ -14,7 +14,7 @@ Industrial organization (IO) studies how firms compete: market power, pricing, m
 
 [Panel fixed effects](../econometrics/panel.md) · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) around mergers and entry · demand estimation
 
-**JEL codes:** [L: Industrial Organization](../research/jel-codes.md#l) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [L: Industrial Organization](../reference/jel-codes.md#l) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -91,7 +91,7 @@ Across routes, a 10-point rise in the largest airline's share (0.1 on this scale
 | [Jean Tirole](https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/facts/) (Nobel 2014) | Market power and how to regulate concentrated industries |
 | [Ariel Pakes](https://en.wikipedia.org/wiki/Ariel_Pakes) | Methods to estimate demand and competition from market data |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

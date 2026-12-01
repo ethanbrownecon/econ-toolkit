@@ -12,9 +12,9 @@ Economic history studies how economies changed over the long run: the Industrial
 
 ## Methods you will use
 
-Long time series and [charts](../data-viz/README.md) · cross-country [regression](../econometrics/ols.md) · natural experiments from history, using [difference-in-differences](../econometrics/did.md) and [instrumental variables](../econometrics/iv.md)
+Long time series and [charts](../data/visualization.md) · cross-country [regression](../econometrics/ols.md) · natural experiments from history, using [difference-in-differences](../econometrics/did.md) and [instrumental variables](../econometrics/iv.md)
 
-**JEL codes:** [N: Economic History](../research/jel-codes.md#n) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [N: Economic History](../reference/jel-codes.md#n) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -144,7 +144,7 @@ South Korea and India were equally poor in 1950. By 2022 South Korea was more th
 | [Joel Mokyr](https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts/) (Nobel 2025) | The culture of knowledge behind sustained growth |
 | [Nathan Nunn](https://en.wikipedia.org/wiki/Nathan_Nunn) | Long-run effects of historical events |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

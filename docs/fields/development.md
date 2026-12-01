@@ -12,9 +12,9 @@ Development economics asks why some countries are rich and others poor, and what
 
 ## Methods you will use
 
-[Randomized experiments](../econometrics/glossary.md#pr) · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) · cross-country [regression](../econometrics/ols.md)
+[Randomized experiments](../reference/glossary.md#pr) · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) · cross-country [regression](../econometrics/ols.md)
 
-**JEL codes:** [O: Development, Innovation, Technological Change, and Growth](../research/jel-codes.md#o) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [O: Development, Innovation, Technological Change, and Growth](../reference/jel-codes.md#o) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -105,7 +105,7 @@ The relationship is not causal on its own. Healthier people can work more, and r
 | [Daron Acemoglu](https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/) (Nobel 2024), [Simon Johnson](https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/facts/) (Nobel 2024) and [James Robinson](https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/facts/) (Nobel 2024) | Institutions as the root cause of prosperity |
 | [Nathan Nunn](https://en.wikipedia.org/wiki/Nathan_Nunn) | Long-run effects of history, such as the slave trades, on development today |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

@@ -24,8 +24,6 @@ theme:
     repo: fontawesome/brands/github
   favicon: assets/favicon.svg
   features:
-    - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.sections
     - navigation.instant
     - navigation.instant.progress
@@ -68,103 +66,140 @@ extra:
       link: https://github.com/ethanbrownecon/econ-toolkit
 
 nav:
-  - Home: index.md
-  - Start here: start-here.md
-  - Get set up:
-      - Choose an editor: editors/index.md
-      - VS Code: vscode/README.md
-      - RStudio and Positron: editors/rstudio.md
-      - Stata's Do-file Editor: editors/stata.md
-      - Jupyter notebooks: editors/jupyter.md
-      - Git & GitHub: git-github/README.md
-      - Command line: command-line/README.md
-      - Markdown: markdown/README.md
-  - Templates:
-      - Overview: templates/index.md
-      - Stata do-file: templates/stata.md
-      - R script: templates/r.md
-      - Python script: templates/python.md
-      - LaTeX paper: templates/paper.md
-      - Beamer slides: templates/slides.md
-  - Projects:
-      - Overview: projects/index.md
-      - "Project 1: Wages and education": projects/wages.md
-      - "Project 2: The economy in charts": projects/fred.md
-      - "Replication: Minimum wages (DiD)": projects/replication-card-krueger.md
-      - "Replication: Drunk driving (RD)": projects/replication-hansen.md
-      - "Replication: Stand your ground laws (DiD)": projects/replication-castle.md
-      - "Replication: Job training (matching)": projects/replication-lalonde.md
-      - "Replication: Return to schooling (IV)": projects/replication-card.md
-      - "Fun project: Spotify": projects/spotify.md
-      - "Fun project: Home advantage": projects/home-advantage.md
-  - Data:
-      - Datasets: data/datasets.md
-      - APIs: data/apis.md
-      - Web scraping: data/scraping.md
-  - Experiments:
-      - Overview: experiments/index.md
-      - Design, power and randomization: experiments/design.md
-      - oTree: experiments/otree.md
-      - z-Tree: experiments/ztree.md
-      - Surveys and other tools: experiments/tools.md
-  - Econometrics:
-      - Overview: econometrics/index.md
-      - Linear regression: econometrics/ols.md
-      - Logit and probit: econometrics/logit.md
-      - Fixed and random effects: econometrics/panel.md
-      - Instrumental variables: econometrics/iv.md
-      - Difference-in-differences: econometrics/did.md
-      - Synthetic control and SDID: econometrics/synthetic.md
-      - Regression discontinuity: econometrics/rd.md
-      - Matching and propensity scores: econometrics/matching.md
-      - Glossary: econometrics/glossary.md
-  - Fields:
-      - Overview: fields/index.md
+  - Welcome: index.md
+  - How to use this book: start.md
+  - "I. Get started":
+      - "1  Choose your tools": setup/index.md
+      - "2  VS Code": setup/vscode.md
+      - "3  RStudio and Positron": setup/rstudio.md
+      - "4  Stata's Do-file Editor": setup/stata-editor.md
+      - "5  Jupyter notebooks": setup/jupyter.md
+      - "6  Project templates":
+          - Overview: templates/index.md
+          - Stata do-file: templates/stata.md
+          - R script: templates/r.md
+          - Python script: templates/python.md
+          - LaTeX paper: templates/paper.md
+          - Beamer slides: templates/slides.md
+      - "7  Git and GitHub": setup/git.md
+      - "8  The command line": setup/command-line.md
+      - "9  Markdown": setup/markdown.md
+  - "II. Learn a language":
+      - "10  Stata": languages/stata.md
+      - "11  R": languages/r.md
+      - "12  Python": languages/python.md
+      - "13  SQL": languages/sql.md
+      - "14  Switching languages":
+          - Overview: languages/switching.md
+          - From Stata: languages/from-stata.md
+          - From Excel: languages/from-excel.md
+          - From R: languages/from-r.md
+  - "III. Data":
+      - "15  Find data for your question": data/index.md
+      - "16  Datasets": data/datasets.md
+      - "17  APIs": data/apis.md
+      - "18  Web scraping": data/scraping.md
+      - "19  Visualize data": data/visualization.md
+  - "IV. Econometrics":
+      - "20  Choose a method": econometrics/index.md
+      - "21  Linear regression": econometrics/ols.md
+      - "22  Logit and probit": econometrics/logit.md
+      - "23  Fixed and random effects": econometrics/panel.md
+      - "24  Instrumental variables": econometrics/iv.md
+      - "25  Difference-in-differences": econometrics/did.md
+      - "26  Synthetic control": econometrics/synthetic.md
+      - "27  Regression discontinuity": econometrics/rd.md
+      - "28  Matching": econometrics/matching.md
+      - "29  Machine learning": econometrics/machine-learning.md
+  - "V. Experiments":
+      - "30  Running experiments": experiments/index.md
+      - "31  Design, power and randomization": experiments/design.md
+      - "32  oTree": experiments/otree.md
+      - "33  z-Tree": experiments/ztree.md
+      - "34  Surveys and other tools": experiments/tools.md
+  - "VI. Research":
+      - "Overview": research/index.md
+      - "35  Read a paper": research/reading-papers.md
+      - "36  Find papers": research/finding-papers.md
+      - "37  Economics journals": research/journals.md
+      - "38  Write your first paper": research/writing-a-paper.md
+      - "39  LaTeX": research/latex.md
+      - "40  Reproducible research": research/reproducibility.md
+  - "VII. Projects":
+      - "Overview": projects/index.md
+      - "Wages and education": projects/wages.md
+      - "The economy in charts": projects/fred.md
+      - "Replication: Minimum wages": projects/replication-card-krueger.md
+      - "Replication: Drunk driving": projects/replication-hansen.md
+      - "Replication: Stand your ground laws": projects/replication-castle.md
+      - "Replication: Job training": projects/replication-lalonde.md
+      - "Replication: Return to schooling": projects/replication-card.md
+      - "Your Spotify listening": projects/spotify.md
+      - "Home advantage": projects/home-advantage.md
+  - "VIII. Fields of economics":
+      - "Overview": fields/index.md
       - Labor: fields/labor.md
       - Public: fields/public.md
       - Development: fields/development.md
       - Health: fields/health.md
+      - Education: fields/education.md
       - Environmental: fields/environmental.md
+      - Energy and agriculture: fields/energy.md
       - Urban and real estate: fields/urban.md
       - Industrial organization: fields/io.md
       - Macroeconomics: fields/macro.md
       - Finance: fields/finance.md
       - International trade: fields/trade.md
-      - Education: fields/education.md
       - Political economy and law: fields/political-economy.md
       - Behavioral and experimental: fields/behavioral.md
       - Economic history: fields/history.md
       - Sports: fields/sports.md
-      - Energy and agricultural: fields/energy.md
-  - Research:
-      - Overview: research/index.md
-      - How to read a paper: research/reading-papers.md
-      - Find papers: research/finding-papers.md
-      - Economics journals: research/journals.md
-      - JEL codes: research/jel-codes.md
-      - Write your first paper: writing/paper.md
-  - Coming from:
-      - Overview: coming-from/index.md
-      - Stata: coming-from/stata.md
-      - Excel: coming-from/excel.md
-      - R: coming-from/r.md
-  - Guides:
-      - LaTeX: latex/README.md
-      - R: r/README.md
-      - Stata: stata/README.md
-      - Python: python/README.md
-      - SQL: sql/README.md
-      - Data visualization: data-viz/README.md
-      - Machine learning: machine-learning/README.md
-      - Reproducible research: reproducible-research/README.md
-  - Resources:
-      - Other resources: resources/index.md
-      - Economics dictionary: resources/dictionary.md
-      - Flashcards: resources/flashcards.md
-      - Recommended books: resources/books.md
-      - Economists and their ideas: resources/economists.md
-      - Troubleshooting: troubleshooting.md
-      - Cheat sheet: cheatsheet.md
+  - "Appendices":
+      - "A  Cheat sheet": reference/cheatsheet.md
+      - "B  Economics dictionary": reference/dictionary.md
+      - "C  Flashcards": reference/flashcards.md
+      - "D  Econometrics glossary": reference/glossary.md
+      - "E  JEL codes": reference/jel-codes.md
+      - "F  Economists and their ideas": reference/economists.md
+      - "G  Recommended books": reference/books.md
+      - "H  Other resources": reference/resources.md
+      - "I  Troubleshooting": reference/troubleshooting.md
+
+plugins:
+  - search
+  - redirects:
+      redirect_maps:
+        cheatsheet.md: reference/cheatsheet.md
+        coming-from/excel.md: languages/from-excel.md
+        coming-from/index.md: languages/switching.md
+        coming-from/r.md: languages/from-r.md
+        coming-from/stata.md: languages/from-stata.md
+        command-line/README.md: setup/command-line.md
+        data-viz/README.md: data/visualization.md
+        econometrics/glossary.md: reference/glossary.md
+        editors/index.md: setup/index.md
+        editors/jupyter.md: setup/jupyter.md
+        editors/rstudio.md: setup/rstudio.md
+        editors/stata.md: setup/stata-editor.md
+        git-github/README.md: setup/git.md
+        latex/README.md: research/latex.md
+        machine-learning/README.md: econometrics/machine-learning.md
+        markdown/README.md: setup/markdown.md
+        python/README.md: languages/python.md
+        r/README.md: languages/r.md
+        reproducible-research/README.md: research/reproducibility.md
+        research/jel-codes.md: reference/jel-codes.md
+        resources/books.md: reference/books.md
+        resources/dictionary.md: reference/dictionary.md
+        resources/economists.md: reference/economists.md
+        resources/flashcards.md: reference/flashcards.md
+        resources/index.md: reference/resources.md
+        sql/README.md: languages/sql.md
+        start-here.md: start.md
+        stata/README.md: languages/stata.md
+        troubleshooting.md: reference/troubleshooting.md
+        vscode/README.md: setup/vscode.md
+        writing/paper.md: research/writing-a-paper.md
 
 markdown_extensions:
   - admonition
@@ -192,3 +227,7 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+validation:
+  anchors: warn
+  unrecognized_links: warn

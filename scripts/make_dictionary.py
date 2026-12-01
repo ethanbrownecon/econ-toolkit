@@ -2,8 +2,8 @@
 Build the economics dictionary page and the flashcard data.
 
 Writes:
-    docs/resources/dictionary.md        the A-Z dictionary page
-    docs/resources/flashcard-data.json  cards for docs/resources/flashcards.md,
+    docs/reference/dictionary.md        the A-Z dictionary page
+    docs/reference/flashcard-data.json  cards for docs/reference/flashcards.md,
                                         from this list and the econometrics glossary
 
 Edit the list of terms below, then run from the repository root:
@@ -15,9 +15,9 @@ import json
 import re
 from pathlib import Path
 
-DICTIONARY = Path("docs/resources/dictionary.md")
-GLOSSARY = Path("docs/econometrics/glossary.md")
-CARDS = Path("docs/resources/flashcard-data.json")
+DICTIONARY = Path("docs/reference/dictionary.md")
+GLOSSARY = Path("docs/reference/glossary.md")
+CARDS = Path("docs/reference/flashcard-data.json")
 T = [
 ("Anchoring","Behavioral","Relying too much on the first number you see when making a judgment, such as a high \"original price\" on a sale tag."),
 ("Antitrust","Policy","Laws and enforcement that promote competition by blocking **cartels**, harmful mergers and abuse of **market power**."),
@@ -176,7 +176,7 @@ Short, plain-English definitions of the terms you will hear in economics classes
     Quiz yourself on every term here, and on the econometrics glossary, with the [flashcards](flashcards.md). Your progress is saved in your browser.
 
 !!! tip "Find a term fast"
-    Jump to a letter below, or press ++ctrl+f++ (++cmd+f++ on a Mac). Terms in **bold** inside a definition have their own entry. For statistics and research-method terms, such as *standard error* or *instrument*, see the [econometrics glossary](../econometrics/glossary.md).
+    Jump to a letter below, or press ++ctrl+f++ (++cmd+f++ on a Mac). Terms in **bold** inside a definition have their own entry. For statistics and research-method terms, such as *standard error* or *instrument*, see the [econometrics glossary](glossary.md).
 """)
 w("**Jump to:** " + " · ".join(f"[{l}](#{l.lower()})" for l in letters) + "\n")
 w("**Topics:** " + ", ".join(topics) + ". *Method* covers the basic ideas of how economists think.\n")
@@ -188,7 +188,7 @@ for l in letters:
     w("")
 w("""## Learn more
 
-- [Econometrics glossary](../econometrics/glossary.md): statistics and causal inference terms
+- [Econometrics glossary](glossary.md): statistics and causal inference terms
 - [Jargon decoder](../research/reading-papers.md#jargon-decoder): phrases economists use in papers
 - [Economists and their ideas](economists.md): who came up with many of these concepts
 - [CORE Econ, *The Economy*](https://www.core-econ.org/the-economy/): a free textbook that explains each idea in depth

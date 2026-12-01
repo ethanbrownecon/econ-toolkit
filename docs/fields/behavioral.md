@@ -17,7 +17,7 @@ Randomized experiments, analyzed with [regression](../econometrics/ols.md) · [l
 !!! tip "Why randomization is so powerful"
     When a treatment is assigned by lottery, the treated and control groups are alike on average in everything, measured or not. A simple difference in means is then the causal effect. No other method needs so few assumptions. See [selection bias](../econometrics/index.md#the-core-problem-correlation-is-not-causation).
 
-**JEL codes:** [D9](../research/jel-codes.md#d) behavioral economics, [C9](../research/jel-codes.md#c) design of experiments · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [D9](../reference/jel-codes.md#d) behavioral economics, [C9](../reference/jel-codes.md#c) design of experiments · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -120,7 +120,7 @@ The biggest jump comes from the first few cents. Standard theory says such small
 | [Richard Thaler](https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/facts/) (Nobel 2017) | Mental accounting and nudges |
 | [David Laibson](https://en.wikipedia.org/wiki/David_Laibson) | Present bias and why people under-save |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

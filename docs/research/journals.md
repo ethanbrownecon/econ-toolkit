@@ -86,7 +86,7 @@ Economics publishing is **slow**. A paper often takes two to five years from fir
 Top journals accept well under 10% of submissions. Most published papers were rejected somewhere first.
 
 !!! info "Data and code are now part of publishing"
-    Most leading journals now require authors to share their data and code. The AEA's [data and code policy](https://www.aeaweb.org/journals/data/data-code-policy) even has a data editor check that the code reproduces the paper's results before publication. Replication packages are a great way to learn: download one and rerun a paper you have read. See the [reproducible research guide](../reproducible-research/README.md).
+    Most leading journals now require authors to share their data and code. The AEA's [data and code policy](https://www.aeaweb.org/journals/data/data-code-policy) even has a data editor check that the code reproduces the paper's results before publication. Replication packages are a great way to learn: download one and rerun a paper you have read. See the [reproducible research guide](reproducibility.md).
 
 ## Working papers: research before it is published
 
@@ -117,4 +117,4 @@ Ask your department too. Many run their own undergraduate journals, research con
 
 - [How to read an economics paper](reading-papers.md)
 - [Find papers and manage your reading](finding-papers.md)
-- [JEL codes](jel-codes.md): the topic labels under every abstract
+- [JEL codes](../reference/jel-codes.md): the topic labels under every abstract

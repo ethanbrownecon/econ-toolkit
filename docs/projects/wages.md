@@ -5,7 +5,7 @@ Does more education mean higher wages? In this project you load a small survey d
 !!! info "What you will practice"
     Loading a CSV · looking at data · removing duplicates · fixing text · handling missing values · creating variables · summary statistics · a chart · a regression · saving results
 
-    **Time:** about 45 minutes. **You need:** Stata, R or Python installed. See [VS Code](../vscode/README.md) to set up.
+    **Time:** about 45 minutes. **You need:** Stata, R or Python installed. See [VS Code](../setup/vscode.md) to set up.
 
 ## The data
 

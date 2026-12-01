@@ -14,7 +14,7 @@ Sports economics uses sports as a laboratory. Athletes' performance, pay and dec
 
 Natural experiments with [difference-in-differences](../econometrics/did.md) · [regression](../econometrics/ols.md) with team and player [fixed effects](../econometrics/panel.md) · [regression discontinuity](../econometrics/rd.md) around rules and thresholds
 
-**JEL codes:** [Z2: Sports Economics](../research/jel-codes.md#z) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [Z2: Sports Economics](../reference/jel-codes.md#z) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -47,7 +47,7 @@ The sports starter is a full guided project on this site: **[Fun project: Is hom
 | [Stefan Szymanski](https://en.wikipedia.org/wiki/Stefan_Szymanski) | The economics of soccer; coauthor of *Soccernomics* |
 | [Steven Levitt](https://en.wikipedia.org/wiki/Steven_Levitt) | Using sports data to study incentives, from sumo match-fixing to penalty kicks |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

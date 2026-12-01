@@ -54,4 +54,4 @@ In [Overleaf](https://www.overleaf.com/), upload it to the same project as your 
 - **Highlight what matters in tables.** If you show a regression table, tell the audience which number to look at.
 - **Practice out loud** at least twice, with a timer.
 
-See also [Beamer slides](../latex/README.md#beamer-slides) in the LaTeX guide and [Write your first paper](../writing/paper.md#present-your-paper).
+See also [Beamer slides](../research/latex.md#beamer-slides) in the LaTeX guide and [Write your first paper](../research/writing-a-paper.md#present-your-paper).

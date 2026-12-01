@@ -153,7 +153,7 @@ FRED needs a free key. Get one in two minutes: create an account at [fred.stloui
     unrate = fred.get_series("UNRATE", observation_start="2000-01-01")
     ```
 
-The [command line guide](../command-line/README.md#environment-variables-and-secrets) explains environment variables.
+The [command line guide](../setup/command-line.md#environment-variables-and-secrets) explains environment variables.
 
 ## Good habits
 

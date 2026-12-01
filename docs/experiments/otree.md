@@ -5,7 +5,7 @@
 !!! info "What you will build"
     A complete three-player **public goods game**: each player gets 100 points and chooses how many to put in a group account. The account is doubled and split equally, so everyone gains if all contribute, but each player gains most by keeping their own points. You will run it in your browser, test it with automatic bots and export the data.
 
-    **You need:** Python installed (see the [Python guide](../python/README.md#set-up)) and basic Python.
+    **You need:** Python installed (see the [Python guide](../languages/python.md#set-up)) and basic Python.
 
 ## Install
 

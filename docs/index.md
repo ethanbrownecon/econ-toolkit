@@ -1,276 +1,137 @@
 ---
 hide:
-  - navigation
   - toc
 ---
 
-<div class="hero" markdown>
+<div class="cover" markdown>
 
-![](assets/brand/mark.svg){ .hero-mark }
+![](assets/brand/mark.svg){ .cover-mark }
 
-<span class="eyebrow">Free, open-source field guide</span>
+# The Econ Toolkit { .cover-title }
 
-# The technical skills behind economics research
+<p class="cover-subtitle">Data, code and causal inference for economics students</p>
 
-Plain-English guides to Stata, R, Python, LaTeX and Git, written for students starting their first research project.
-
-[Start here](start-here.md){ .md-button .md-button--primary }
-[Coming from Stata?](coming-from/stata.md){ .md-button }
+<p class="cover-byline">Ethan Brown</p>
 
 </div>
 
-## Start here
+Economics classes teach you what a regression means. They rarely teach you how to install Stata, clean a messy survey, find the data for your question, or turn your results into a paper. This book fills that gap. It is free, open source, and written for undergraduates starting their first research project.
 
-<div class="grid cards" markdown>
+Every example runs in **Stata, R and Python**, side by side, and every result has been checked so your numbers can match ours.
 
--   :material-numeric-1-circle-outline:{ .lg .middle } **Set up your editor**
+[Start reading](start.md){ .md-button .md-button--primary } [Coming from Stata?](languages/from-stata.md){ .md-button }
 
-    ---
+## Contents
 
-    Pick Stata's Do-file Editor, RStudio, VS Code or Jupyter, and set it up.
+<div class="contents" markdown>
 
-    [:octicons-arrow-right-24: Choose an editor](editors/index.md)
+<div markdown>
 
--   :material-numeric-2-circle-outline:{ .lg .middle } **Learn Git basics**
+**I. Get started**
 
-    ---
-
-    Save versions of your work and share it on GitHub.
-
-    [:octicons-arrow-right-24: Git & GitHub](git-github/README.md)
-
--   :material-numeric-3-circle-outline:{ .lg .middle } **Grab a template**
-
-    ---
-
-    Start every script with the same clean structure.
-
-    [:octicons-arrow-right-24: Templates](templates/index.md)
+- <span class="ch">1</span> [Choose your tools](setup/index.md)
+- <span class="ch">2</span> [VS Code](setup/vscode.md)
+- <span class="ch">3</span> [RStudio and Positron](setup/rstudio.md)
+- <span class="ch">4</span> [Stata's Do-file Editor](setup/stata-editor.md)
+- <span class="ch">5</span> [Jupyter notebooks](setup/jupyter.md)
+- <span class="ch">6</span> [Project templates](templates/index.md)
+- <span class="ch">7</span> [Git and GitHub](setup/git.md)
+- <span class="ch">8</span> [The command line](setup/command-line.md)
+- <span class="ch">9</span> [Markdown](setup/markdown.md)
 
 </div>
 
-## Learn by doing
+<div markdown>
 
-<div class="grid cards" markdown>
+**II. Learn a language**
 
--   :material-school-outline:{ .lg .middle } **Project 1: Wages and education**
+- <span class="ch">10</span> [Stata](languages/stata.md)
+- <span class="ch">11</span> [R](languages/r.md)
+- <span class="ch">12</span> [Python](languages/python.md)
+- <span class="ch">13</span> [SQL](languages/sql.md)
+- <span class="ch">14</span> [Switching languages](languages/switching.md)
 
-    ---
+**III. Data**
 
-    Load, clean, chart and run a regression on a survey dataset, in Stata, R or Python.
-
-    [:octicons-arrow-right-24: Start the project](projects/wages.md)
-
--   :material-spotify:{ .lg .middle } **Fun project: Spotify**
-
-    ---
-
-    Download your own listening history and find out what you really listen to.
-
-    [:octicons-arrow-right-24: Analyze your music](projects/spotify.md)
-
--   :material-soccer:{ .lg .middle } **Fun project: Home advantage**
-
-    ---
-
-    Did home advantage vanish when COVID emptied the stadiums? A natural experiment with football data.
-
-    [:octicons-arrow-right-24: Find out](projects/home-advantage.md)
-
--   :material-database-search-outline:{ .lg .middle } **Find data**
-
-    ---
-
-    Practice datasets, government sources, APIs and web scraping.
-
-    [:octicons-arrow-right-24: Datasets](data/datasets.md)
+- <span class="ch">15</span> [Find data for your question](data/index.md)
+- <span class="ch">16</span> [Datasets](data/datasets.md)
+- <span class="ch">17</span> [APIs](data/apis.md)
+- <span class="ch">18</span> [Web scraping](data/scraping.md)
+- <span class="ch">19</span> [Visualize data](data/visualization.md)
 
 </div>
 
-## Econometrics and causal inference
+<div markdown>
 
-<div class="grid cards" markdown>
+**IV. Econometrics**
 
--   :material-function-variant:{ .lg .middle } **Regression basics**
-
-    ---
-
-    [Linear regression](econometrics/ols.md), [logit and probit](econometrics/logit.md), and [fixed and random effects](econometrics/panel.md).
-
--   :material-call-split:{ .lg .middle } **Research designs**
-
-    ---
-
-    [Difference-in-differences](econometrics/did.md), [synthetic DiD](econometrics/synthetic.md), [regression discontinuity](econometrics/rd.md) and [instrumental variables](econometrics/iv.md).
-
--   :material-scale-balance:{ .lg .middle } **Which method?**
-
-    ---
-
-    Match your question and data to the right method, with real examples in Stata, R and Python.
-
-    [:octicons-arrow-right-24: Choose a method](econometrics/index.md)
+- <span class="ch">20</span> [Choose a method](econometrics/index.md)
+- <span class="ch">21</span> [Linear regression](econometrics/ols.md)
+- <span class="ch">22</span> [Logit and probit](econometrics/logit.md)
+- <span class="ch">23</span> [Fixed and random effects](econometrics/panel.md)
+- <span class="ch">24</span> [Instrumental variables](econometrics/iv.md)
+- <span class="ch">25</span> [Difference-in-differences](econometrics/did.md)
+- <span class="ch">26</span> [Synthetic control](econometrics/synthetic.md)
+- <span class="ch">27</span> [Regression discontinuity](econometrics/rd.md)
+- <span class="ch">28</span> [Matching](econometrics/matching.md)
+- <span class="ch">29</span> [Machine learning](econometrics/machine-learning.md)
 
 </div>
 
-## Explore a field
+<div markdown>
 
-Labor, development, health, finance, trade and eleven more: each [field page](fields/index.md) has big questions, data sources, a starter project with code, and ideas for your own research.
+**V. Experiments**
 
-[Browse the fields](fields/index.md){ .md-button }
+- <span class="ch">30</span> [Running experiments](experiments/index.md)
+- <span class="ch">31</span> [Design, power and randomization](experiments/design.md)
+- <span class="ch">32</span> [oTree](experiments/otree.md)
+- <span class="ch">33</span> [z-Tree](experiments/ztree.md)
+- <span class="ch">34</span> [Surveys and other tools](experiments/tools.md)
 
-## Read and write research
+**VI. Research**
 
-Learn [how to read an economics paper](research/reading-papers.md), [find papers](research/finding-papers.md), tell the [journals](research/journals.md) apart and decode the [JEL codes](research/jel-codes.md) under every abstract. Then [write your first paper](writing/paper.md).
-
-[Research skills](research/index.md){ .md-button }
-
-## Already know one tool?
-
-<div class="grid cards" markdown>
-
--   :material-swap-horizontal:{ .lg .middle } **Coming from Stata**
-
-    ---
-
-    `reg`, `merge`, `collapse` and more, translated line by line into R and Python.
-
-    [:octicons-arrow-right-24: Stata ⇄ R ⇄ Python](coming-from/stata.md)
-
--   :material-microsoft-excel:{ .lg .middle } **Coming from Excel**
-
-    ---
-
-    Formulas, filters, `VLOOKUP` and pivot tables, translated into code.
-
-    [:octicons-arrow-right-24: Excel ⇄ Stata ⇄ R ⇄ Python](coming-from/excel.md)
-
--   :material-language-r:{ .lg .middle } **Coming from R**
-
-    ---
-
-    tidyverse and `fixest`, translated into pandas and `pyfixest`.
-
-    [:octicons-arrow-right-24: R ⇄ Python](coming-from/r.md)
+- <span class="ch">35</span> [Read a paper](research/reading-papers.md)
+- <span class="ch">36</span> [Find papers](research/finding-papers.md)
+- <span class="ch">37</span> [Economics journals](research/journals.md)
+- <span class="ch">38</span> [Write your first paper](research/writing-a-paper.md)
+- <span class="ch">39</span> [LaTeX](research/latex.md)
+- <span class="ch">40</span> [Reproducible research](research/reproducibility.md)
 
 </div>
 
-## All guides
+<div markdown>
 
-<div class="grid cards" markdown>
+**VII. Projects**
 
--   :material-microsoft-visual-studio-code:{ .lg .middle } **VS Code**
+- [Wages and education](projects/wages.md)
+- [The economy in charts](projects/fred.md)
+- [Five replications](projects/index.md#replications) of famous papers
+- [Your Spotify listening](projects/spotify.md)
+- [Home advantage](projects/home-advantage.md)
 
-    Editor setup, extensions, shortcuts and settings.
+**VIII. Fields of economics**
 
-    [:octicons-arrow-right-24: Read](vscode/README.md)
-
--   :material-git:{ .lg .middle } **Git & GitHub**
-
-    Commits, branches, pull requests and GitHub Actions.
-
-    [:octicons-arrow-right-24: Read](git-github/README.md)
-
--   :material-sigma:{ .lg .middle } **LaTeX**
-
-    Papers, equations, regression tables and Beamer slides.
-
-    [:octicons-arrow-right-24: Read](latex/README.md)
-
--   :material-file-code-outline:{ .lg .middle } **Templates**
-
-    Ready-to-use Stata, R and Python script structures.
-
-    [:octicons-arrow-right-24: Read](templates/index.md)
-
--   :material-flask-outline:{ .lg .middle } **Experiments**
-
-    Power, randomization, oTree, z-Tree, surveys and recruitment.
-
-    [:octicons-arrow-right-24: Read](experiments/index.md)
-
--   :material-printer-outline:{ .lg .middle } **Cheat sheet**
-
-    The most-used commands in Stata, R and Python, on one printable page.
-
-    [:octicons-arrow-right-24: Print it](cheatsheet.md)
-
--   :material-lifebuoy:{ .lg .middle } **Troubleshooting**
-
-    A routine for fixing any error, and the most common errors by tool.
-
-    [:octicons-arrow-right-24: Read](troubleshooting.md)
-
--   :material-bookshelf:{ .lg .middle } **Other resources**
-
-    The best free books, courses, documentation and data sources.
-
-    [:octicons-arrow-right-24: Read](resources/index.md)
-
--   :material-console:{ .lg .middle } **Command line**
-
-    Files, paths, running scripts and virtual environments.
-
-    [:octicons-arrow-right-24: Read](command-line/README.md)
-
--   :material-language-markdown-outline:{ .lg .middle } **Markdown**
-
-    Headings, lists, tables, code blocks and a good README.
-
-    [:octicons-arrow-right-24: Read](markdown/README.md)
-
--   :material-api:{ .lg .middle } **APIs**
-
-    Pull data from FRED and the World Bank with code.
-
-    [:octicons-arrow-right-24: Read](data/apis.md)
-
--   :material-spider-web:{ .lg .middle } **Web scraping**
-
-    Read tables and data from web pages, politely.
-
-    [:octicons-arrow-right-24: Read](data/scraping.md)
-
--   :material-language-r:{ .lg .middle } **R**
-
-    tidyverse, fixest regressions, panels, IV and ggplot2.
-
-    [:octicons-arrow-right-24: Read](r/README.md)
-
--   :material-chart-box-outline:{ .lg .middle } **Stata**
-
-    Syntax, loops, regressions, panels, IV, tables and graphs.
-
-    [:octicons-arrow-right-24: Read](stata/README.md)
-
--   :material-language-python:{ .lg .middle } **Python**
-
-    pandas, pyfixest regressions, panels, IV and charts.
-
-    [:octicons-arrow-right-24: Read](python/README.md)
-
--   :material-database-outline:{ .lg .middle } **SQL**
-
-    Query data with DuckDB: filters, groups, joins and window functions.
-
-    [:octicons-arrow-right-24: Read](sql/README.md)
-
--   :material-chart-bar:{ .lg .middle } **Data visualization**
-
-    Choosing charts, six recipes, and exporting for papers.
-
-    [:octicons-arrow-right-24: Read](data-viz/README.md)
-
--   :material-robot-outline:{ .lg .middle } **Machine learning**
-
-    Prediction, cross-validation, LASSO, random forests and ML for causal inference.
-
-    [:octicons-arrow-right-24: Read](machine-learning/README.md)
-
--   :material-folder-check-outline:{ .lg .middle } **Reproducible research**
-
-    Project layout, master scripts, package versions and a replication checklist.
-
-    [:octicons-arrow-right-24: Read](reproducible-research/README.md)
+Sixteen fields, from [labor](fields/labor.md) to [sports](fields/sports.md), each with its big questions, data, economists and a starter project. [See all fields](fields/index.md).
 
 </div>
+
+<div markdown>
+
+**Appendices**
+
+- [Cheat sheet](reference/cheatsheet.md)
+- [Economics dictionary](reference/dictionary.md) and [flashcards](reference/flashcards.md)
+- [Econometrics glossary](reference/glossary.md)
+- [JEL codes](reference/jel-codes.md)
+- [Economists and their ideas](reference/economists.md)
+- [Recommended books](reference/books.md)
+- [Other resources](reference/resources.md)
+- [Troubleshooting](reference/troubleshooting.md)
+
+</div>
+
+</div>
+
+## About this book
+
+The writing is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code under the [MIT license](https://github.com/ethanbrownecon/econ-toolkit/blob/main/LICENSE-CODE), so you can reuse both in your own teaching and projects. Found a mistake or want a new topic? [Open an issue](https://github.com/ethanbrownecon/econ-toolkit/issues/new/choose) or read the [contributing guide](https://github.com/ethanbrownecon/econ-toolkit/blob/main/CONTRIBUTING.md).

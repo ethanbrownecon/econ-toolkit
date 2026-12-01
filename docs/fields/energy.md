@@ -14,7 +14,7 @@ Energy economics studies markets for oil, gas, electricity and renewables. Agric
 
 Time-series [regression](../econometrics/ols.md) with changes and lags · [panel data](../econometrics/panel.md) across counties or plants · [difference-in-differences](../econometrics/did.md) around policy changes · weather as a natural experiment
 
-**JEL codes:** [Q4](../research/jel-codes.md#q) energy, [Q1](../research/jel-codes.md#q) agriculture · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [Q4](../reference/jel-codes.md#q) energy, [Q1](../reference/jel-codes.md#q) agriculture · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -150,7 +150,7 @@ The levels regression says 3.3 cents, more than the 2.4 cents of mechanical pass
 | [Severin Borenstein](https://en.wikipedia.org/wiki/Severin_Borenstein) | How electricity markets work, and how they can be manipulated |
 | [William Nordhaus](https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/facts/) (Nobel 2018) | Climate change and energy policy |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

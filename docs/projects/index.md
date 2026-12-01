@@ -2,102 +2,36 @@
 
 Learn by doing. Each project takes one dataset from start to finish, with every step shown in Stata, R or Python and a "Check" after each step, so you know you are on track.
 
-<div class="grid cards" markdown>
+## First projects
 
--   :material-school-outline:{ .lg .middle } **Project 1: Wages and education**
+| Project | What you do | Time | Languages |
+|---|---|---|---|
+| [Wages and education](wages.md) | Load a survey, clean it, summarize it, chart it and run your first wage regression | 45 minutes | Stata, R, Python |
+| [The economy in charts](fred.md) | Download macro data from FRED and test Okun's law | 1 hour | Stata, R, Python |
 
-    ---
+## Replications
 
-    Load a survey, clean it, summarize it, chart it and run your first wage regression.
+Reproduce the main results of famous papers, one method each. Start with the minimum wage study.
 
-    **Level:** First project · **Time:** 45 minutes · **Stata, R, Python**
+| Paper | Question | Method | Time |
+|---|---|---|---|
+| [Card and Krueger (1994)](replication-card-krueger.md) | Do minimum wages cost jobs? | [Difference-in-differences](../econometrics/did.md), two-by-two | 60 minutes |
+| [Hansen (2015)](replication-hansen.md) | Do harsher punishments deter drunk driving? | [Regression discontinuity](../econometrics/rd.md) | 90 minutes |
+| [Cheng and Hoekstra (2013)](replication-castle.md) | Do "stand your ground" laws increase homicides? | [Difference-in-differences](../econometrics/did.md), staggered | 90 minutes |
+| [LaLonde (1986)](replication-lalonde.md) | Can observational methods recover an experiment? | [Matching](../econometrics/matching.md) | 90 minutes |
+| [Card (1995)](replication-card.md) | What is a year of college worth? | [Instrumental variables](../econometrics/iv.md) | 90 minutes |
 
-    [:octicons-arrow-right-24: Start](wages.md)
+All five run in Stata, R and Python, and every number has been checked against the paper.
 
--   :material-chart-line:{ .lg .middle } **Project 2: The economy in charts**
+## Just for fun
 
-    ---
-
-    Download 75 years of FRED data, shade recessions, and test the Phillips curve and Okun's law.
-
-    **Level:** Beginner · **Time:** 1 hour · **Stata, R, Python**
-
-    [:octicons-arrow-right-24: Start](fred.md)
-
--   :material-hamburger:{ .lg .middle } **Replication: Do minimum wages cost jobs?**
-
-    ---
-
-    Card and Krueger (1994): compare fast-food restaurants in New Jersey and Pennsylvania with a two-by-two difference-in-differences. A good first replication.
-
-    **Level:** Beginner · **Time:** 60 minutes · **Stata, R, Python**
-
-    [:octicons-arrow-right-24: Start](replication-card-krueger.md)
-
--   :material-gavel:{ .lg .middle } **Replication: Drunk driving and deterrence**
-
-    ---
-
-    Reproduce Hansen (2015) in the *American Economic Review* with a regression discontinuity design.
-
-    **Level:** Intermediate · **Time:** 90 minutes · **Stata, R, Python**
-
-    [:octicons-arrow-right-24: Start](replication-hansen.md)
-
--   :material-scale-balance:{ .lg .middle } **Replication: Stand your ground laws**
-
-    ---
-
-    Reproduce Cheng and Hoekstra (2013) with a staggered difference-in-differences design, from two-way fixed effects to Callaway and Sant'Anna.
-
-    **Level:** Intermediate · **Time:** 90 minutes · **Stata, R, Python**
-
-    [:octicons-arrow-right-24: Start](replication-castle.md)
-
--   :material-briefcase-outline:{ .lg .middle } **Replication: Can we recover an experiment?**
-
-    ---
-
-    LaLonde (1986) and Dehejia and Wahba (1999): compare regression, weighting and matching with a randomized job-training experiment.
-
-    **Level:** Intermediate · **Time:** 90 minutes · **Stata, R, Python**
-
-    [:octicons-arrow-right-24: Start](replication-lalonde.md)
-
--   :material-school:{ .lg .middle } **Replication: What is a year of college worth?**
-
-    ---
-
-    Card (1995): use growing up near a college as an instrument for schooling, from balance checks to overidentification tests.
-
-    **Level:** Intermediate · **Time:** 90 minutes · **Stata, R, Python**
-
-    [:octicons-arrow-right-24: Start](replication-card.md)
-
--   :material-spotify:{ .lg .middle } **Fun project: Your Spotify listening**
-
-    ---
-
-    Download your own listening history, find your real top artists, then run regressions, from dummies and interactions to logit, to test whether songs wear out.
-
-    **Level:** Beginner · **Time:** 2 hours · **R, Python**
-
-    [:octicons-arrow-right-24: Start](spotify.md)
-
--   :material-soccer:{ .lg .middle } **Fun project: Is home advantage real?**
-
-    ---
-
-    Use COVID's empty stadiums as a natural experiment on 3,420 Premier League matches. Do crowds sway referees?
-
-    **Level:** Beginner · **Time:** 1 hour · **Stata, R, Python**
-
-    [:octicons-arrow-right-24: Start](home-advantage.md)
-
-</div>
+| Project | What you do | Time | Languages |
+|---|---|---|---|
+| [Your Spotify listening](spotify.md) | Analyze your own listening history, then run regressions on what makes you skip a song | 2 hours | R, Python |
+| [Home advantage](home-advantage.md) | Use COVID's empty stadiums to test whether crowds cause home advantage | 1 hour | Stata, R, Python |
 
 !!! tip "Before you start"
-    Set up your editor with the [VS Code guide](../vscode/README.md). When you finish a project, move your code into a [template](../templates/index.md) so you can rerun it with one click.
+    Set up your editor with the [VS Code guide](../setup/vscode.md). When you finish a project, move your code into a [template](../templates/index.md) so you can rerun it with one click.
 
 ## Ideas for your own project
 

@@ -14,7 +14,7 @@ Urban economics studies cities: why people and firms cluster together, what driv
 
 Hedonic [regression](../econometrics/ols.md) · [difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) at school-district boundaries · [panel fixed effects](../econometrics/panel.md)
 
-**JEL codes:** [R: Urban, Rural, Regional, Real Estate, and Transportation Economics](../research/jel-codes.md#r) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [R: Urban, Rural, Regional, Real Estate, and Transportation Economics](../reference/jel-codes.md#r) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -90,7 +90,7 @@ Notice that bedrooms add little once size is controlled for. An extra bedroom in
 | [Edward Glaeser](https://en.wikipedia.org/wiki/Edward_Glaeser) | Why cities succeed, and how housing regulation raises prices |
 | [Raj Chetty](https://en.wikipedia.org/wiki/Raj_Chetty) | How the neighborhood a child grows up in shapes adult income |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

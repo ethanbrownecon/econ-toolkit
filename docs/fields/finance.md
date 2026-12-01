@@ -14,7 +14,7 @@ Financial economics studies markets for money and risk: stocks, bonds, interest 
 
 Time-series [regression](../econometrics/ols.md) · [logit and probit](../econometrics/logit.md) for predicting events · event studies around announcements · [panel data](../econometrics/panel.md) on firms
 
-**JEL codes:** [G: Financial Economics](../research/jel-codes.md#g) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [G: Financial Economics](../reference/jel-codes.md#g) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -162,7 +162,7 @@ An inverted curve signals that markets expect the Fed to cut rates, which usuall
 | [Eugene Fama](https://www.nobelprize.org/prizes/economic-sciences/2013/fama/facts/) (Nobel 2013) and [Robert Shiller](https://www.nobelprize.org/prizes/economic-sciences/2013/shiller/facts/) (Nobel 2013) | Efficient markets versus bubbles and excess volatility |
 | [Douglas Diamond](https://www.nobelprize.org/prizes/economic-sciences/2022/diamond/facts/) (Nobel 2022) and [Philip Dybvig](https://www.nobelprize.org/prizes/economic-sciences/2022/dybvig/facts/) (Nobel 2022) | Why banks are vulnerable to runs |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

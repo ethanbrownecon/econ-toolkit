@@ -12,7 +12,7 @@ Most applied economics papers follow the same structure. Knowing it lets you jum
 | Section | What it tells you | How carefully to read |
 |---|---|---|
 | **Abstract** | The question, the method and the main result in about 100 words | Always |
-| **JEL codes and keywords** | The topic, in standard labels. See [JEL codes](jel-codes.md). | Glance |
+| **JEL codes and keywords** | The topic, in standard labels. See [JEL codes](../reference/jel-codes.md). | Glance |
 | **Introduction** | The whole paper in miniature: question, approach, findings and contribution | **Always, closely.** The most important section. |
 | **Literature review** | How the paper fits with earlier work. Often part of the introduction. | Skim, and note papers to read next |
 | **Background** | The policy, program or institution being studied | When the setting is new to you |
@@ -116,7 +116,7 @@ Read it in this order:
 |---|---|---|
 | **Event study** | Coefficients before treatment should be near zero (no pre-trends). The effect appears after treatment. | [Difference-in-differences](../econometrics/did.md) |
 | **Regression discontinuity plot** | A visible jump in the outcome at the cutoff, and smooth lines on either side | [Regression discontinuity](../econometrics/rd.md) |
-| **Binned scatter plot (binscatter)** | Each dot is the average of many observations. Good for showing shape, but it hides how noisy the data are. | [Data visualization](../data-viz/README.md) |
+| **Binned scatter plot (binscatter)** | Each dot is the average of many observations. Good for showing shape, but it hides how noisy the data are. | [Data visualization](../data/visualization.md) |
 | **Coefficient plot** | Estimates with confidence intervals, often across groups. Check whether the intervals overlap zero and each other. | |
 | **Map** | Where the variation comes from. Watch for patterns that line up with other differences, such as the North and the South. | |
 
@@ -140,7 +140,7 @@ Read it in this order:
 | "**Semi-elasticity**" | The percent change in y for a one-unit change in x, from a log-level regression |
 | "**Conditional on**…" | Holding this constant, or controlling for it |
 
-For statistical terms, see the [econometrics glossary](../econometrics/glossary.md).
+For statistical terms, see the [econometrics glossary](../reference/glossary.md).
 
 ## Take notes
 
@@ -200,4 +200,4 @@ Also try any recent issue of the [Journal of Economic Perspectives](https://www.
 
 - [Find papers and manage your reading](finding-papers.md)
 - [Economics journals](journals.md)
-- [Write your first paper](../writing/paper.md)
+- [Write your first paper](writing-a-paper.md)

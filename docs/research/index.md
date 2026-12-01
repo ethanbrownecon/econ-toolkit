@@ -34,7 +34,7 @@ Economics runs on papers. These guides help you find research, read it well, und
 
     The labels under every abstract: all 20 categories and every code, organized by field.
 
-    [:octicons-arrow-right-24: JEL codes](jel-codes.md)
+    [:octicons-arrow-right-24: JEL codes](../reference/jel-codes.md)
 
 -   :material-file-document-edit:{ .lg .middle } **Write your first paper**
 
@@ -42,12 +42,12 @@ Economics runs on papers. These guides help you find research, read it well, und
 
     From a question to a finished paper, with tables and figures straight from your code.
 
-    [:octicons-arrow-right-24: Write a paper](../writing/paper.md)
+    [:octicons-arrow-right-24: Write a paper](writing-a-paper.md)
 
 </div>
 
 !!! tip "Who's who"
-    Meet the economists behind the ideas on the [economists and their ideas](../resources/economists.md) page, and find books to read on the [recommended books](../resources/books.md) page.
+    Meet the economists behind the ideas on the [economists and their ideas](../reference/economists.md) page, and find books to read on the [recommended books](../reference/books.md) page.
 
 ## A path through these guides
 
@@ -55,4 +55,4 @@ Economics runs on papers. These guides help you find research, read it well, und
 2. Find a [Journal of Economic Perspectives](https://www.aeaweb.org/journals/jep) article on it, and use it to [find](finding-papers.md) five key papers.
 3. [Read](reading-papers.md) each one in a first pass, and the closest one in a second pass. Take notes with the template.
 4. Replicate a result, using one of the [replication projects](../projects/index.md) as a model.
-5. [Write it up](../writing/paper.md).
+5. [Write it up](writing-a-paper.md).

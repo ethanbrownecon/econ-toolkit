@@ -14,7 +14,7 @@ Environmental economics studies pollution, climate change and natural resources.
 
 Hedonic [regression](../econometrics/ols.md) · [difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) · [instrumental variables](../econometrics/iv.md)
 
-**JEL codes:** [Q5: Environmental Economics](../research/jel-codes.md#q) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [Q5: Environmental Economics](../reference/jel-codes.md#q) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -89,7 +89,7 @@ Polluted areas may also differ in ways the data miss, such as industry, noise or
 | [William Nordhaus](https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/facts/) (Nobel 2018) | Integrated models of climate and the economy; the social cost of carbon |
 | [Michael Greenstone](https://en.wikipedia.org/wiki/Michael_Greenstone) | The health effects of air pollution and the value of clean air |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

@@ -7,7 +7,7 @@ Finding the right papers is a skill. This page shows where to search, how to fol
 | Tool | Best for | Cost |
 |---|---|---|
 | [Google Scholar](https://scholar.google.com/) | Searching almost everything. **Cited by** shows newer papers that cite one you like. | Free |
-| [EconLit](https://www.aeaweb.org/econlit/) | Searching only economics, by topic, [JEL code](jel-codes.md), journal or year | Through your library |
+| [EconLit](https://www.aeaweb.org/econlit/) | Searching only economics, by topic, [JEL code](../reference/jel-codes.md), journal or year | Through your library |
 | [IDEAS/RePEc](https://ideas.repec.org/) | Economics working papers and journals, author pages and rankings | Free |
 | [NBER Working Papers](https://www.nber.org/papers) | The newest research by leading US economists | Free |
 | [SSRN](https://papers.ssrn.com/) | Working papers in economics, finance and law | Free |
@@ -26,11 +26,11 @@ Finding the right papers is a skill. This page shows where to search, how to fol
 
 **3. Go forward.** Click **Cited by** in Google Scholar to find newer papers that cite it. Sort by relevance and skim titles. This is the fastest way to find out what happened since a paper was published.
 
-**4. Search by JEL code.** In EconLit, the [JEL code](jel-codes.md) for your topic, such as **J38** (wages: public policy), finds papers that use different words for the same thing.
+**4. Search by JEL code.** In EconLit, the [JEL code](../reference/jel-codes.md) for your topic, such as **J38** (wages: public policy), finds papers that use different words for the same thing.
 
 **5. Follow people.** Once you know who works on a topic, check their websites. Economists post their newest working papers there, often before anywhere else.
 
-**6. Use field words.** Economists rarely use everyday words. Search "labor supply elasticity", not "do people work less if taxes rise". The [jargon decoder](reading-papers.md#jargon-decoder) and [glossary](../econometrics/glossary.md) help.
+**6. Use field words.** Economists rarely use everyday words. Search "labor supply elasticity", not "do people work less if taxes rise". The [jargon decoder](reading-papers.md#jargon-decoder) and [glossary](../reference/glossary.md) help.
 
 !!! warning "Do not trust AI-generated citations"
     Chatbots often invent papers that sound real, with plausible authors, titles and journals. Never cite a paper you have not found and opened yourself. Check every reference against Google Scholar or the journal's website.
@@ -55,7 +55,7 @@ Once you have more than a handful of papers, you need a **reference manager**. [
 | **Collections and tags** | Organize papers by project, topic or method |
 | **Notes and PDF annotations** | Keep your [reading notes](reading-papers.md#take-notes) with the paper |
 | **Citations in Word and Google Docs** | Insert citations and build the reference list in any citation style |
-| **BibTeX export** | Create a `references.bib` file for [LaTeX](../latex/README.md) |
+| **BibTeX export** | Create a `references.bib` file for [LaTeX](latex.md) |
 
 !!! tip "Zotero and LaTeX"
     Install the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) add-on. It gives every paper a stable citation key, such as `card1994minimum`, and keeps an exported `references.bib` file up to date automatically. Point the [paper template](../templates/paper.md) at that file.
@@ -77,10 +77,10 @@ A literature review is not a list of summaries. Group papers by **what they find
 
 A spreadsheet helps. Make one row per paper and columns for question, data, method, finding and sample period. Sorting by method or finding often shows you the structure of the literature, and the gap your paper fills.
 
-For an undergraduate paper, 10 to 20 well-chosen references is usually plenty. See [Write your first paper](../writing/paper.md#2-read-the-literature) for how the literature fits into your paper.
+For an undergraduate paper, 10 to 20 well-chosen references is usually plenty. See [Write your first paper](writing-a-paper.md#2-read-the-literature) for how the literature fits into your paper.
 
 ## Next steps
 
 - [How to read an economics paper](reading-papers.md)
 - [Economics journals](journals.md)
-- [JEL codes](jel-codes.md)
+- [JEL codes](../reference/jel-codes.md)

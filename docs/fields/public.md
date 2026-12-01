@@ -14,7 +14,7 @@ Public economics studies what governments do and how it changes behavior: taxes,
 
 [Difference-in-differences](../econometrics/did.md) · [regression discontinuity](../econometrics/rd.md) · [synthetic control](../econometrics/synthetic.md) · [linear regression](../econometrics/ols.md) with time series
 
-**JEL codes:** [H: Public Economics](../research/jel-codes.md#h) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [H: Public Economics](../reference/jel-codes.md#h) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -95,7 +95,7 @@ The US tax code lets parents deduct a personal exemption for each child. A bigge
 | [Emmanuel Saez](https://en.wikipedia.org/wiki/Emmanuel_Saez) | Top incomes, inequality and optimal tax rates |
 | [Raj Chetty](https://en.wikipedia.org/wiki/Raj_Chetty) | Economic mobility, and how people respond to taxes and social programs |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

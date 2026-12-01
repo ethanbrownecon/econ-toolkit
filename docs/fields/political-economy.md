@@ -14,7 +14,7 @@ Political economy studies how political institutions shape economic outcomes: el
 
 [Regression discontinuity](../econometrics/rd.md) at election cutoffs and legal thresholds · [difference-in-differences](../econometrics/did.md) around law changes · [instrumental variables](../econometrics/iv.md) · [synthetic control](../econometrics/synthetic.md)
 
-**JEL codes:** [P](../research/jel-codes.md#p) political economy, [D7](../research/jel-codes.md#d) collective decision-making, [K](../research/jel-codes.md#k) law and economics · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [P](../reference/jel-codes.md#p) political economy, [D7](../reference/jel-codes.md#d) collective decision-making, [K](../reference/jel-codes.md#k) law and economics · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -57,7 +57,7 @@ This is the worked example on the **[regression discontinuity page](../econometr
 | [Daron Acemoglu](https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/) (Nobel 2024) and [James Robinson](https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/facts/) (Nobel 2024) | Inclusive and extractive institutions |
 | [Richard Posner](https://en.wikipedia.org/wiki/Richard_Posner) | Law and economics: legal rules judged by their incentives |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

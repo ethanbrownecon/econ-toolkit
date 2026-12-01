@@ -12,9 +12,9 @@ Health economics studies health, health care and health insurance: what makes pe
 
 ## Methods you will use
 
-[Randomized experiments](../econometrics/glossary.md#pr) · [regression discontinuity](../econometrics/rd.md) · [difference-in-differences](../econometrics/did.md) · [matching](../econometrics/matching.md) · [logit and probit](../econometrics/logit.md)
+[Randomized experiments](../reference/glossary.md#pr) · [regression discontinuity](../econometrics/rd.md) · [difference-in-differences](../econometrics/did.md) · [matching](../econometrics/matching.md) · [logit and probit](../econometrics/logit.md)
 
-**JEL codes:** [I1: Health](../research/jel-codes.md#i) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [I1: Health](../reference/jel-codes.md#i) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -93,7 +93,7 @@ Mothers who smoke differ in other ways too, such as income, education and diet. 
 | [Amy Finkelstein](https://en.wikipedia.org/wiki/Amy_Finkelstein) | Health insurance markets and the Oregon Health Insurance Experiment |
 | [Anne Case](https://en.wikipedia.org/wiki/Anne_Case) and [Angus Deaton](https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/facts/) (Nobel 2015) | Rising "deaths of despair" among less-educated Americans |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

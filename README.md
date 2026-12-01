@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-<h3>Plain-English guides to the technical skills behind economics research</h3>
+<h3>Data, code and causal inference for economics students</h3>
 
 <p>Stata · R · Python · LaTeX · Git · VS Code · SQL · Reproducible research</p>
 
@@ -18,9 +18,9 @@
 [![License: MIT](https://img.shields.io/badge/code-MIT-0f766e)](LICENSE-CODE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-65a30d)](CONTRIBUTING.md)
 
-**[Start here](https://ethanbrownecon.github.io/econ-toolkit/start-here/)** ·
-**[Templates](https://ethanbrownecon.github.io/econ-toolkit/templates/)** ·
-**[Coming from Stata](https://ethanbrownecon.github.io/econ-toolkit/coming-from/stata/)** ·
+**[Read the book](https://ethanbrownecon.github.io/econ-toolkit/)** ·
+**[How to use it](https://ethanbrownecon.github.io/econ-toolkit/start/)** ·
+**[Coming from Stata](https://ethanbrownecon.github.io/econ-toolkit/languages/from-stata/)** ·
 **[Suggest a topic](https://github.com/ethanbrownecon/econ-toolkit/issues/new/choose)**
 
 </div>
@@ -35,20 +35,19 @@ It is written for **undergraduates and new research assistants**. Every page is 
 
 ## What's inside
 
-| Section | What you get |
+The site is organized like a book, in eight parts plus appendices.
+
+| Part | What you get |
 |---|---|
-| **[Get set up](https://ethanbrownecon.github.io/econ-toolkit/editors/)** | Choosing an editor (VS Code, RStudio, Positron, Stata's Do-file Editor, Jupyter), Git & GitHub, command line and Markdown |
-| **[Templates](https://ethanbrownecon.github.io/econ-toolkit/templates/)** | Ready-to-run Stata, R and Python script templates, LaTeX paper and Beamer slides templates, plus a standard project folder layout |
-| **[Start here](https://ethanbrownecon.github.io/econ-toolkit/start-here/)** | A six-week learning path, plus paths for a first econometrics class, an RA job, a thesis or a data career |
-| **[Projects](https://ethanbrownecon.github.io/econ-toolkit/projects/)** | Guided projects: a wage regression, macro data from FRED, replications of Card and Krueger (1994), Hansen (2015), Cheng and Hoekstra (2013), LaLonde (1986) and Card (1995), analyzing your own Spotify history, and testing home advantage with COVID's empty stadiums |
-| **[Data](https://ethanbrownecon.github.io/econ-toolkit/data/datasets/)** | Practice and official datasets, plus guides to APIs and web scraping |
-| **[Econometrics](https://ethanbrownecon.github.io/econ-toolkit/econometrics/)** | OLS, logit, fixed and random effects, IV, DiD and event studies, synthetic DiD, regression discontinuity and matching, with Stata, R and Python code, plus a glossary |
-| **[Fields](https://ethanbrownecon.github.io/econ-toolkit/fields/)** | Sixteen fields of economics, each with big questions, data sources, a verified starter project in Stata, R and Python, and project ideas |
-| **[Experiments](https://ethanbrownecon.github.io/econ-toolkit/experiments/)** | Power and randomization in Stata, R and Python, a tested oTree public goods game, z-Tree, surveys and participant recruitment |
-| **[Research](https://ethanbrownecon.github.io/econ-toolkit/research/)** | How to read an economics paper, finding papers and managing references with Zotero, a guide to economics journals, the full JEL code list, and writing your first paper |
-| **[Coming from…](https://ethanbrownecon.github.io/econ-toolkit/coming-from/)** | Line-by-line translation tables: Stata → R/Python, Excel → Stata/R/Python and R → Python |
-| **[Guides](https://ethanbrownecon.github.io/econ-toolkit/latex/)** | LaTeX, R, Stata, Python, SQL, data visualization, machine learning and reproducible research |
-| **[Resources](https://ethanbrownecon.github.io/econ-toolkit/resources/)** | The best free books, courses and documentation, an economics dictionary, recommended books, well-known economists and their ideas, a troubleshooting guide and a printable cheat sheet |
+| **[I. Get started](https://ethanbrownecon.github.io/econ-toolkit/setup/)** | Choosing and setting up an editor (VS Code, RStudio, Positron, Stata's Do-file Editor, Jupyter), project templates, Git and GitHub, the command line and Markdown |
+| **[II. Learn a language](https://ethanbrownecon.github.io/econ-toolkit/languages/stata/)** | Stata, R, Python and SQL, plus line-by-line translations from Stata, Excel and R |
+| **[III. Data](https://ethanbrownecon.github.io/econ-toolkit/data/)** | Finding data for your question, datasets, APIs, web scraping and data visualization |
+| **[IV. Econometrics](https://ethanbrownecon.github.io/econ-toolkit/econometrics/)** | OLS, logit, fixed effects, IV, difference-in-differences, synthetic control, regression discontinuity, matching and machine learning, in Stata, R and Python |
+| **[V. Experiments](https://ethanbrownecon.github.io/econ-toolkit/experiments/)** | Design, power and randomization, oTree, z-Tree and surveys |
+| **[VI. Research](https://ethanbrownecon.github.io/econ-toolkit/research/)** | Reading papers, finding papers, economics journals, writing your first paper, LaTeX and reproducible research |
+| **[VII. Projects](https://ethanbrownecon.github.io/econ-toolkit/projects/)** | A wage regression, macro data from FRED, replications of Card and Krueger (1994), Hansen (2015), Cheng and Hoekstra (2013), LaLonde (1986) and Card (1995), your Spotify history, and home advantage in empty stadiums |
+| **[VIII. Fields](https://ethanbrownecon.github.io/econ-toolkit/fields/)** | Sixteen fields of economics, each with big questions, data, well-known economists and a starter project |
+| **[Appendices](https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/)** | Cheat sheet, economics dictionary and flashcards, econometrics glossary, JEL codes, economists and their ideas, recommended books, other resources and troubleshooting |
 
 ## Roadmap
 

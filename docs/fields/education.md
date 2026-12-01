@@ -12,9 +12,9 @@ The economics of education studies how schooling is produced and what it is wort
 
 ## Methods you will use
 
-[Randomized experiments](../econometrics/glossary.md#pr) · [regression discontinuity](../econometrics/rd.md) at test-score and enrollment cutoffs · [instrumental variables](../econometrics/iv.md) · [panel fixed effects](../econometrics/panel.md) for teachers and schools
+[Randomized experiments](../reference/glossary.md#pr) · [regression discontinuity](../econometrics/rd.md) at test-score and enrollment cutoffs · [instrumental variables](../econometrics/iv.md) · [panel fixed effects](../econometrics/panel.md) for teachers and schools
 
-**JEL codes:** [I2: Education and Research Institutions](../research/jel-codes.md#i) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [I2: Education and Research Institutions](../reference/jel-codes.md#i) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -100,7 +100,7 @@ Spending is in logs, so a 10% increase in spending goes with a pass rate about 0
 | [Eric Hanushek](https://en.wikipedia.org/wiki/Eric_Hanushek) | Teacher quality, school spending and student achievement |
 | [Raj Chetty](https://en.wikipedia.org/wiki/Raj_Chetty) | Long-run effects of good teachers, and college and mobility |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

@@ -5,7 +5,7 @@
 
 A ready-to-fill outline of an empirical economics paper. It loads every package needed for regression tables from Stata's `esttab`, R's `etable` and Python's `pyfixest`, reads tables and figures straight from your project's `output/` folder, and formats citations in author-year style. It compiles as is, with your own tables in place of the example.
 
-See [Write your first paper](../writing/paper.md) for what goes in each section, and the [Beamer slides template](slides.md) to present it.
+See [Write your first paper](../research/writing-a-paper.md) for what goes in each section, and the [Beamer slides template](slides.md) to present it.
 
 ## Where it goes
 
@@ -49,4 +49,4 @@ Or upload `paper/` and `output/` to [Overleaf](https://www.overleaf.com/), keepi
 | Comments under each section | A checklist of what that section should contain. Delete them as you write. |
 
 !!! warning "Label your variables before exporting tables"
-    Variable names containing `_`, such as `ln_wage`, stop LaTeX with `! Missing $ inserted.` Give variables readable labels when you export. See [tables from your code](../writing/paper.md#export-a-table-with-readable-labels).
+    Variable names containing `_`, such as `ln_wage`, stop LaTeX with `! Missing $ inserted.` Give variables readable labels when you export. See [tables from your code](../research/writing-a-paper.md#export-a-table-with-readable-labels).

@@ -42,6 +42,8 @@ jobs:
             --exclude 'zillow\.com'
             --exclude 'tableau\.com'
             --exclude 'dataverse\.harvard\.edu'
+            --exclude 'icpsr\.umich\.edu'
+            --exclude 'openicpsr\.org'
             --exclude 'psidonline\.isr\.umich\.edu'
             --exclude 'mostlyharmlesseconometrics\.com'
             --exclude 'spotify\.com'

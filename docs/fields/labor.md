@@ -14,7 +14,7 @@ Labor economics studies how people work and earn: wages, employment, education a
 
 [Linear regression](../econometrics/ols.md) · [panel fixed effects](../econometrics/panel.md) · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) · [matching](../econometrics/matching.md)
 
-**JEL codes:** [J: Labor and Demographic Economics](../research/jel-codes.md#j) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [J: Labor and Demographic Economics](../reference/jel-codes.md#j) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -97,7 +97,7 @@ Education and experience explain only a quarter of the gap. The rest could refle
 | [David Autor](https://en.wikipedia.org/wiki/David_Autor) | How technology and trade with China changed jobs and wages |
 | [George Borjas](https://en.wikipedia.org/wiki/George_Borjas) | The effects of immigration on native workers' wages |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

@@ -14,7 +14,7 @@ International trade studies why countries trade, what they trade, and how trade 
 
 Cross-country [regression](../econometrics/ols.md) · the gravity model · [instrumental variables](../econometrics/iv.md) · [difference-in-differences](../econometrics/did.md) around tariff changes · [panel fixed effects](../econometrics/panel.md)
 
-**JEL codes:** [F: International Economics](../research/jel-codes.md#f) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [F: International Economics](../reference/jel-codes.md#f) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -100,7 +100,7 @@ Why? A large country contains more variety within its borders, so more of its tr
 | [Marc Melitz](https://en.wikipedia.org/wiki/Marc_Melitz) | Heterogeneous firms: why only the most productive firms export |
 | [David Autor](https://en.wikipedia.org/wiki/David_Autor) | The "China shock" and its effect on US manufacturing workers |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

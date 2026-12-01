@@ -1,143 +1,144 @@
 /* ---------------------------------------------------------------------------
-   Econ Toolkit theme
-   Clean, light header; teal brand colour; rounded cards, tables and code.
+   The Econ Toolkit: a quiet, book-like theme
+   Serif body for reading, sans-serif headings and navigation, mostly black
+   and white, with teal kept for links and small highlights.
 --------------------------------------------------------------------------- */
+
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap");
 
 :root {
   --brand: #0f766e;
-  --brand-strong: #115e59;
-  --brand-soft: rgba(15, 118, 110, 0.08);
-  --brand-border: rgba(15, 118, 110, 0.25);
-  --brand-green: #65a30d;
-  --radius: 0.75rem;
-  --radius-sm: 0.4rem;
-  --line: rgba(15, 23, 42, 0.09);
-  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 16px rgba(15, 23, 42, 0.06);
+  --brand-soft: rgba(15, 118, 110, 0.07);
+  --line: rgba(15, 23, 42, 0.12);
+  --line-soft: rgba(15, 23, 42, 0.07);
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: Inter, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius: 0.35rem;
 }
 
 [data-md-color-scheme="default"] {
   --md-primary-fg-color: var(--brand);
   --md-primary-fg-color--light: #14b8a6;
-  --md-primary-fg-color--dark: var(--brand-strong);
+  --md-primary-fg-color--dark: #115e59;
   --md-accent-fg-color: #0d9488;
   --md-typeset-a-color: var(--brand);
   --md-default-bg-color: #ffffff;
-  --md-code-bg-color: #f6f8fa;
+  --md-default-fg-color: rgba(0, 0, 0, 0.84);
+  --md-code-bg-color: #f6f6f4;
 }
 
 [data-md-color-scheme="slate"] {
   --brand: #2dd4bf;
-  --brand-strong: #5eead4;
-  --brand-soft: rgba(45, 212, 191, 0.1);
-  --brand-border: rgba(45, 212, 191, 0.3);
-  --brand-green: #a3e635;
-  --line: rgba(226, 232, 240, 0.1);
-  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.25);
+  --brand-soft: rgba(45, 212, 191, 0.08);
+  --line: rgba(226, 232, 240, 0.16);
+  --line-soft: rgba(226, 232, 240, 0.08);
   --md-primary-fg-color: var(--brand);
   --md-primary-fg-color--light: #5eead4;
   --md-primary-fg-color--dark: #14b8a6;
   --md-accent-fg-color: #5eead4;
   --md-typeset-a-color: var(--brand);
-  --md-default-bg-color: #0d1117;
-  --md-code-bg-color: #161b22;
-  --md-hue: 215;
+  --md-default-bg-color: #121416;
+  --md-code-bg-color: #1b1e21;
+  --md-hue: 210;
 }
 
-/* Header and tabs: same colour as the page, thin divider ------------------ */
-
-.md-header,
-.md-tabs {
-  background-color: var(--md-default-bg-color);
-  color: var(--md-default-fg-color);
-}
+/* Header: plain, same color as the page --------------------------------- */
 
 .md-header {
+  background-color: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
   box-shadow: none;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--line-soft);
 }
 
 .md-header--shadow {
-  box-shadow: 0 1px 8px rgba(15, 23, 42, 0.06);
+  box-shadow: none;
 }
 
 .md-header__title {
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.01em;
 }
 
 .md-header__button.md-logo img {
-  height: 1.3rem;
+  height: 1.2rem;
   width: auto;
 }
 
-.hero-mark {
-  width: 8.5rem;
-  height: auto;
-  margin-bottom: 1.4rem;
-}
-
-.md-tabs {
-  border-bottom: 1px solid var(--line);
-}
-
-.md-tabs__link {
-  font-weight: 500;
-  opacity: 0.7;
-}
-
-.md-tabs__item--active .md-tabs__link,
-.md-tabs__link:hover {
-  color: var(--brand);
-  opacity: 1;
-}
-
-/* Search box on a light header */
 .md-search__form {
-  background-color: var(--brand-soft);
-  border-radius: 999px;
+  background-color: var(--line-soft);
+  border-radius: var(--radius);
 }
 
 .md-search__form:hover {
-  background-color: var(--brand-soft);
+  background-color: var(--line);
 }
 
 .md-search__input,
 .md-search__input::placeholder,
-.md-search__icon {
-  color: var(--md-default-fg-color--light);
-}
-
-[dir] .md-search__input {
-  border-radius: 999px;
-}
-
+.md-search__icon,
 .md-source {
   color: var(--md-default-fg-color--light);
 }
 
-/* Typography --------------------------------------------------------------- */
+/* Reading column ---------------------------------------------------------- */
+
+.md-content {
+  max-width: 46rem;
+}
+
+.md-main__inner {
+  margin-top: 1rem;
+}
+
+/* Typography: serif text, sans headings ----------------------------------- */
 
 .md-typeset {
-  font-size: 0.8rem;
-  line-height: 1.7;
+  font-family: var(--serif);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset table,
+.md-typeset .admonition,
+.md-typeset details,
+.md-typeset .tabbed-labels,
+.md-typeset .md-button,
+.md-typeset .grid,
+.md-typeset .fc,
+.md-typeset .task-list,
+.md-typeset figcaption {
+  font-family: var(--sans);
 }
 
 .md-typeset h1 {
-  font-weight: 800;
-  letter-spacing: -0.025em;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
   color: var(--md-default-fg-color);
-  margin-bottom: 0.6em;
+  margin: 0 0 1.2rem;
 }
 
 .md-typeset h2 {
-  font-weight: 700;
-  letter-spacing: -0.015em;
-  margin-top: 2.2em;
-  padding-top: 1.2em;
-  border-top: 1px solid var(--line);
+  font-size: 1.3rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  margin: 2.4rem 0 0.8rem;
 }
 
 .md-typeset h3 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 1.8rem 0 0.6rem;
+}
+
+.md-typeset h4 {
+  font-size: 0.9rem;
   font-weight: 650;
 }
 
@@ -146,7 +147,25 @@
   color: var(--md-default-fg-color--light);
 }
 
-/* Sidebar navigation ------------------------------------------------------ */
+.md-typeset a {
+  text-decoration: none;
+}
+
+.md-typeset a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.md-typeset ul li,
+.md-typeset ol li {
+  margin-bottom: 0.3em;
+}
+
+/* Sidebar: parts as small capitals, chapters as plain text ---------------- */
+
+.md-nav {
+  font-size: 0.68rem;
+}
 
 .md-nav__link--active {
   font-weight: 600;
@@ -154,12 +173,18 @@
 
 .md-nav__item--section > .md-nav__link {
   text-transform: uppercase;
-  font-size: 0.62rem;
-  letter-spacing: 0.06em;
-  opacity: 0.8;                 /* keeps small text above 4.5:1 contrast */
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  color: var(--md-default-fg-color--light);
+  margin-top: 1.1em;
 }
 
-/* Tables ------------------------------------------------------------------- */
+.md-sidebar--primary .md-nav__link {
+  margin-top: 0.35em;
+}
+
+/* Tables: booktabs style, rules above and below, no boxes ----------------- */
 
 .md-typeset__table {
   width: 100%;
@@ -168,30 +193,30 @@
 .md-typeset__table table:not([class]) {
   display: table;
   width: 100%;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  border-collapse: separate;
-  border-spacing: 0;
-  overflow: hidden;
-  font-size: 0.74rem;
+  border: none;
+  border-top: 1.5px solid var(--md-default-fg-color--light);
+  border-bottom: 1.5px solid var(--md-default-fg-color--light);
+  border-radius: 0;
+  border-collapse: collapse;
+  font-size: 0.72rem;
   box-shadow: none;
 }
 
 .md-typeset table:not([class]) th {
-  background-color: var(--brand-soft);
+  background: none;
   color: var(--md-default-fg-color);
-  font-weight: 650;
-  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  border-bottom: 1px solid var(--md-default-fg-color--lighter);
 }
 
 .md-typeset table:not([class]) th,
 .md-typeset table:not([class]) td {
-  padding: 0.55em 1em;
+  padding: 0.5em 0.9em 0.5em 0;
 }
 
 .md-typeset table:not([class]) td {
-  border-top: 1px solid var(--line);
-  vertical-align: middle;
+  border-top: 1px solid var(--line-soft);
+  vertical-align: top;
 }
 
 .md-typeset table:not([class]) tr:first-child td {
@@ -199,14 +224,12 @@
 }
 
 .md-typeset table:not([class]) tbody tr:hover {
-  background-color: var(--brand-soft);
+  background: none;
   box-shadow: none;
 }
 
-/* First column of a lookup table reads like a label */
 .md-typeset table:not([class]) td:first-child {
-  font-weight: 500;
-  min-width: 9rem;
+  min-width: 8rem;
 }
 
 /* Keep commands whole: wrap code in tables only at spaces, never mid-word */
@@ -232,230 +255,277 @@
   }
 }
 
-/* Code --------------------------------------------------------------------- */
+/* Code -------------------------------------------------------------------- */
 
 .md-typeset code {
-  border-radius: var(--radius-sm);
-  padding: 0.1em 0.35em;
+  border-radius: 0.2rem;
+  padding: 0.05em 0.3em;
+  font-size: 0.82em;
 }
 
 .md-typeset pre > code {
-  border-radius: var(--radius);
-  padding: 1em 1.2em;
+  padding: 0.9em 1.1em;
 }
 
 .md-typeset .highlight {
   border-radius: var(--radius);
-  border: 1px solid var(--line);
 }
 
 .md-typeset .highlight span.filename {
   border-radius: var(--radius) var(--radius) 0 0;
-  background-color: var(--brand-soft);
-  border-bottom: 1px solid var(--line);
+  background-color: var(--md-code-bg-color);
+  border-bottom: 1px solid var(--line-soft);
+  font-family: var(--sans);
   font-weight: 600;
 }
 
-.md-typeset .highlight span.filename + pre > code {
-  border-top-left-radius: 0;
-  border-top-right-radius: 0;
-}
-
-/* Content tabs: pill buttons ---------------------------------------------- */
-
-.md-typeset .tabbed-set {
-  border-radius: var(--radius);
-}
+/* Language tabs: simple underlined labels --------------------------------- */
 
 .md-typeset .tabbed-set > .tabbed-labels {
-  display: inline-flex;
-  width: fit-content;
-  max-width: 100%;
-  gap: 0.15rem;
-  padding: 0.15rem;
-  margin-bottom: 0.5rem;
-  border-radius: 999px;
-  background-color: var(--brand-soft);
-  box-shadow: none;
-}
-
-.js .md-typeset .tabbed-labels::before {
-  display: none !important;
+  box-shadow: inset 0 -1px 0 var(--line);
+  margin-bottom: 0.4rem;
 }
 
 .md-typeset .tabbed-set > .tabbed-labels > label {
-  border-radius: 999px;
-  padding: 0.2rem 0.9rem;
-  line-height: 1.4;
+  font-size: 0.68rem;
   font-weight: 600;
-  font-size: 0.66rem;
-  border-bottom: none;
-  margin: 0;
+  padding: 0.5rem 1rem 0.45rem 0;
+  margin-right: 1rem;
   color: var(--md-default-fg-color--light);
 }
 
 .md-typeset .tabbed-set > .tabbed-labels > label:hover {
-  color: var(--brand);
+  color: var(--md-default-fg-color);
 }
 
 .md-typeset .tabbed-set > input:nth-child(1):checked ~ .tabbed-labels > :nth-child(1),
 .md-typeset .tabbed-set > input:nth-child(2):checked ~ .tabbed-labels > :nth-child(2),
 .md-typeset .tabbed-set > input:nth-child(3):checked ~ .tabbed-labels > :nth-child(3),
 .md-typeset .tabbed-set > input:nth-child(4):checked ~ .tabbed-labels > :nth-child(4) {
-  background-color: var(--md-default-bg-color);
-  color: var(--brand);
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+  color: var(--md-default-fg-color);
 }
 
 .md-typeset .tabbed-content > .tabbed-block > :first-child {
   margin-top: 0;
 }
 
-/* Admonitions -------------------------------------------------------------- */
+/* Callouts: a thin rule on the left, no colored boxes --------------------- */
 
 .md-typeset .admonition,
 .md-typeset details {
-  border-radius: var(--radius);
-  border-width: 1px;
-  border-left-width: 4px;
+  border: none;
+  border-left: 3px solid var(--line);
+  border-radius: 0;
+  background: none;
   box-shadow: none;
   font-size: 0.76rem;
+  padding: 0.1rem 0 0.1rem 1rem;
+  margin: 1.5rem 0;
+}
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip,
+.md-typeset .admonition.info,
+.md-typeset details.info {
+  border-left-color: var(--brand);
+}
+
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-left-color: #d97706;
 }
 
 .md-typeset .admonition-title,
 .md-typeset summary {
+  background: none !important;
+  border: none;
   font-weight: 650;
+  padding: 0.3rem 0 0.1rem 0;
+  margin: 0;
 }
 
-/* Buttons ------------------------------------------------------------------ */
+[dir] .md-typeset .admonition-title,
+[dir] .md-typeset summary {
+  padding-left: 0;
+}
+
+.md-typeset details > summary {
+  padding-right: 1.8rem;
+  cursor: pointer;
+}
+
+.md-typeset .admonition-title::before,
+.md-typeset summary::before {
+  display: none;
+}
+
+.md-typeset summary::after {
+  color: var(--md-default-fg-color--light);
+  top: 0.35rem;
+}
+
+.md-typeset .admonition > :last-child,
+.md-typeset details > :last-child {
+  margin-bottom: 0.4rem;
+}
+
+/* Buttons: quiet, rectangular --------------------------------------------- */
 
 .md-typeset .md-button {
-  border-radius: 999px;
-  padding: 0.55em 1.4em;
+  border-radius: var(--radius);
+  padding: 0.45em 1.1em;
+  font-size: 0.75rem;
   font-weight: 600;
-  border-width: 1.5px;
-  margin: 0.2rem 0.3rem 0.2rem 0;
-  transition: all 0.15s ease;
+  border-width: 1px;
+  margin: 0.2rem 0.4rem 0.2rem 0;
 }
 
 .md-typeset .md-button--primary {
+  background-color: var(--md-default-fg-color);
+  border-color: var(--md-default-fg-color);
+  color: var(--md-default-bg-color);
+}
+
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button:hover {
   background-color: var(--brand);
   border-color: var(--brand);
   color: #fff;
 }
 
-[data-md-color-scheme="slate"] .md-typeset .md-button--primary {
-  color: #0d1117;
-}
-
-.md-typeset .md-button:hover {
-  transform: translateY(-1px);
-  box-shadow: var(--shadow);
-}
-
-/* Cards -------------------------------------------------------------------- */
+/* Cards: thin outlines only ----------------------------------------------- */
 
 .md-typeset .grid {
-  grid-gap: 0.8rem;
+  grid-gap: 0.7rem;
 }
 
 .md-typeset .grid.cards > ul > li,
 .md-typeset .grid > .card {
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 1.1rem 1.2rem;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  box-shadow: none;
+  padding: 0.9rem 1rem;
 }
 
 .md-typeset .grid.cards > ul > li:hover {
-  border-color: var(--brand-border);
-  box-shadow: var(--shadow);
-  transform: translateY(-2px);
+  border-color: var(--md-default-fg-color--light);
+  box-shadow: none;
 }
 
 .md-typeset .grid.cards > ul > li > hr {
-  margin: 0.6rem 0;
-  border-bottom-color: var(--line);
-}
-
-.md-typeset .grid.cards .lg {
-  font-size: 1.6em;
-  color: var(--brand);
-  margin-right: 0.3em;
-}
-
-.md-typeset .grid.cards p {
-  margin: 0.4em 0;
-}
-
-.md-typeset .grid.cards .soon {
-  display: inline-block;
-  font-size: 0.62rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 0.1em 0.6em;
-  border-radius: 999px;
-  background-color: var(--md-default-fg-color--lightest);
-  color: var(--md-default-fg-color--light);
-  margin-left: 0.4em;
-  vertical-align: middle;
-}
-
-/* Home page hero ----------------------------------------------------------- */
-
-.hero {
-  text-align: center;
-  padding: 2.5rem 0 1.5rem;
-}
-
-.md-typeset .hero h1 {
-  font-size: 2.6rem;
-  line-height: 1.15;
-  margin: 0 0 0.8rem;
-  background: linear-gradient(120deg, var(--brand) 15%, var(--brand-green) 95%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.md-typeset .hero p {
-  font-size: 1.05rem;
-  color: var(--md-default-fg-color--light);
-  max-width: 34rem;
-  margin: 0 auto 1.6rem;
-}
-
-.hero .headerlink {
   display: none;
 }
 
-.hero .eyebrow {
-  display: inline-block;
-  font-size: 0.7rem;
+.md-typeset .grid.cards .lg {
+  font-size: 1.2em;
+  color: var(--md-default-fg-color--light);
+  margin-right: 0.25em;
+}
+
+.md-typeset .grid.cards p {
+  margin: 0.35em 0;
+}
+
+/* Small "Start here" label used on the resources page */
+.md-typeset .pick {
+  font-family: var(--sans);
+  font-size: 0.58rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
   text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-left: 0.4em;
   color: var(--brand);
-  background: var(--brand-soft);
-  border: 1px solid var(--brand-border);
-  padding: 0.25em 0.9em;
-  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Cover (home page) ------------------------------------------------------- */
+
+.cover {
+  padding: 2.5rem 0 1.5rem;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 1.8rem;
+}
+
+.md-typeset .cover-mark {
+  width: 3.2rem;
+  height: auto;
   margin-bottom: 1.2rem;
 }
 
-/* Hide the "Home" h2 border on the landing page */
-.md-content__inner > .hero + h2 {
-  border-top: none;
+.md-typeset h1.cover-title {
+  font-size: 2.8rem;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.4rem;
 }
 
-/* Footer ------------------------------------------------------------------- */
+.md-typeset .cover-title .headerlink {
+  display: none;
+}
+
+.md-typeset .cover-subtitle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--md-default-fg-color--light);
+  margin: 0 0 1.2rem;
+}
+
+.md-typeset .cover-byline {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.md-typeset .contents {
+  columns: 2 14rem;
+  column-gap: 2.5rem;
+  font-family: var(--sans);
+  font-size: 0.74rem;
+}
+
+.md-typeset .contents > div {
+  break-inside: avoid;
+}
+
+.md-typeset .contents ul {
+  list-style: none;
+  margin: 0.3rem 0 1rem;
+  padding: 0;
+}
+
+.md-typeset .contents ul li {
+  margin: 0 0 0.2rem;
+}
+
+.md-typeset .contents .ch {
+  display: inline-block;
+  width: 1.7em;
+  color: var(--md-default-fg-color--light);
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset .contents p {
+  margin: 0.8rem 0 0.2rem;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset h1 {
+    font-size: 1.6rem;
+  }
+
+  .md-typeset h1.cover-title {
+    font-size: 2.1rem;
+  }
+}
+
+/* Footer: previous and next chapter --------------------------------------- */
 
 .md-footer,
 .md-footer-meta {
   background-color: var(--md-default-bg-color);
   color: var(--md-default-fg-color--light);
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--line-soft);
 }
 
 .md-footer__link,
@@ -465,30 +535,6 @@
 
 .md-footer__title {
   color: var(--md-default-fg-color);
-}
-
-@media screen and (max-width: 44.9375em) {
-  .md-typeset .hero h1 {
-    font-size: 2rem;
-  }
-}
-
-/* "Start here" badge on the resources page -------------------------------- */
-
-.md-typeset .pick {
-  display: inline-block;
-  font-size: 0.6rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 0.05em 0.6em;
-  margin-left: 0.4em;
-  border-radius: 999px;
-  color: var(--brand);
-  background-color: var(--brand-soft);
-  border: 1px solid var(--brand-border);
-  vertical-align: middle;
-  white-space: nowrap;
 }
 
 /* Printing (used by the cheat sheet) -------------------------------------- */
@@ -547,7 +593,7 @@
   }
 }
 
-/* ---------- Flashcards (resources/flashcards.md) ---------- */
+/* Flashcards (reference/flashcards.md) ------------------------------------ */
 .fc { margin: 1.5rem 0; }
 .fc-controls { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: flex-end; margin-bottom: 1rem; font-size: 0.75rem; }
 .fc-controls label { display: flex; flex-direction: column; gap: 0.25rem; font-weight: 600; }

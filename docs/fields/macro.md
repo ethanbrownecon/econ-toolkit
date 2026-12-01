@@ -12,9 +12,9 @@ Macroeconomics studies the economy as a whole: growth, recessions, unemployment,
 
 ## Methods you will use
 
-Time-series [regression](../econometrics/ols.md) · [panel data](../econometrics/panel.md) across countries or states · natural experiments and narrative identification · [charts](../data-viz/README.md) of long time series
+Time-series [regression](../econometrics/ols.md) · [panel data](../econometrics/panel.md) across countries or states · natural experiments and narrative identification · [charts](../data/visualization.md) of long time series
 
-**JEL codes:** [E: Macroeconomics and Monetary Economics](../research/jel-codes.md#e) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
+**JEL codes:** [E: Macroeconomics and Monetary Economics](../reference/jel-codes.md#e) · **Leading journals:** see [economics journals](../research/journals.md#top-field-journals)
 
 ## Data
 
@@ -51,7 +51,7 @@ The macro starter is a full guided project on this site: **[Project 2: The econo
 | [Ben Bernanke](https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/facts/) (Nobel 2022) | Banks and financial crises; chaired the Federal Reserve in 2008 |
 | [Robert Hall](https://www.nobelprize.org/prizes/economic-sciences/2026/hall/facts/) (Nobel 2026) and [Michael Woodford](https://www.nobelprize.org/prizes/economic-sciences/2026/woodford/facts/) (Nobel 2026) | Macro models built on household and firm decisions, used to guide stabilization policy |
 
-More on the [economists and their ideas](../resources/economists.md) page.
+More on the [economists and their ideas](../reference/economists.md) page.
 
 ## Classic papers
 

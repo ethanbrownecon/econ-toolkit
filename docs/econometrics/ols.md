@@ -70,7 +70,7 @@ Heteroskedasticity (error variance that differs across observations) does not bi
 | Coefficient on `educ`: 0.081 | One more year of education goes with about **8.1% higher** wages, for people with the same experience, tenure and sex |
 | Coefficient on `female`: −0.298 | Women earn about 26% less than men with the same education, experience and tenure (\(e^{-0.298} - 1 = -0.26\)) |
 | Standard error | How precisely the coefficient is estimated |
-| t-statistic and p-value | Whether the coefficient is distinguishable from zero. \(|t| > 1.96\) means p < 0.05. |
+| t-statistic and p-value | Whether the coefficient is distinguishable from zero. \(\lvert t \rvert > 1.96\) means p < 0.05. |
 | 95% confidence interval | The range of values consistent with the data |
 | R² | Share of the variation in the outcome that the model explains. A low R² does not mean the coefficients are wrong. |
 
