@@ -1,0 +1,2290 @@
+[
+  {
+    "id": "01-setup:Script header and settings",
+    "title": "Script header and settings",
+    "category": "Setup",
+    "keywords": [
+      "preamble",
+      "start",
+      "boilerplate",
+      "seed"
+    ],
+    "code": {
+      "stata": "clear all\nset more off\nset varabbrev off\nset seed 12345",
+      "r": "rm(list = ls())\noptions(scipen = 999)\nset.seed(12345)",
+      "python": "import numpy as np\nimport pandas as pd\n\npd.set_option(\"display.max_columns\", None)\nrng = np.random.default_rng(12345)"
+    }
+  },
+  {
+    "id": "01-setup:Project folders",
+    "title": "Project folders",
+    "category": "Setup",
+    "keywords": [
+      "paths",
+      "directory",
+      "global",
+      "working"
+    ],
+    "code": {
+      "stata": "global root \".\"\nglobal raw    \"$root/data/raw\"\nglobal clean  \"$root/data/clean\"\nglobal output \"$root/output\"\n\nforeach dir in \"$root/data\" \"$raw\" \"$clean\" \"$output\" {\n    capture mkdir \"`dir'\"\n}",
+      "r": "root <- \".\"\nraw <- file.path(root, \"data\", \"raw\")\nclean <- file.path(root, \"data\", \"clean\")\noutput <- file.path(root, \"output\")\n\nfor (dir in c(raw, clean, output)) dir.create(dir, recursive = TRUE, showWarnings = FALSE)",
+      "python": "from pathlib import Path\n\nroot = Path(\".\")\nraw = root / \"data\" / \"raw\"\nclean = root / \"data\" / \"clean\"\noutput = root / \"output\"\n\nfor folder in (raw, clean, output):\n    folder.mkdir(parents=True, exist_ok=True)"
+    }
+  },
+  {
+    "id": "01-setup:Install packages if missing",
+    "title": "Install packages if missing",
+    "category": "Setup",
+    "keywords": [
+      "ssc",
+      "pip",
+      "cran",
+      "dependencies"
+    ],
+    "code": {
+      "stata": "foreach pkg in reghdfe ftools estout {\n    capture which `pkg'\n    if _rc ssc install `pkg'\n}",
+      "r": "packages <- c(\"dplyr\", \"fixest\", \"ggplot2\")\nmissing <- setdiff(packages, rownames(installed.packages()))\nif (length(missing) > 0) install.packages(missing)\ninvisible(lapply(packages, library, character.only = TRUE))",
+      "python": "# Run in a terminal:\n#   pip install pandas numpy statsmodels pyfixest matplotlib\nimport importlib.util\n\nfor package in [\"pandas\", \"numpy\", \"statsmodels\", \"pyfixest\", \"matplotlib\"]:\n    if importlib.util.find_spec(package) is None:\n        print(f\"Missing: {package}\")"
+    }
+  },
+  {
+    "id": "01-setup:Keep a log of the output",
+    "title": "Keep a log of the output",
+    "category": "Setup",
+    "keywords": [
+      "log",
+      "sink",
+      "record"
+    ],
+    "code": {
+      "stata": "capture log close\nlog using \"analysis.log\", replace text\n\nsummarize\n\nlog close",
+      "r": "sink(\"analysis.log\", split = TRUE)\n\nprint(summary(df))\n\nsink()",
+      "python": "import contextlib\n\nwith open(\"analysis.log\", \"w\") as log, contextlib.redirect_stdout(log):\n    print(df.describe())"
+    }
+  },
+  {
+    "id": "02-import-export:Read a CSV file",
+    "title": "Read a CSV file",
+    "category": "Import and Export",
+    "keywords": [
+      "load",
+      "open",
+      "import",
+      "delimited"
+    ],
+    "code": {
+      "stata": "import delimited \"data.csv\", clear varnames(1) case(preserve)",
+      "r": "library(readr)\ndf <- read_csv(\"data.csv\", na = c(\"\", \"NA\", \".\"))",
+      "python": "import pandas as pd\n\ndf = pd.read_csv(\"data.csv\", na_values=[\".\"])"
+    }
+  },
+  {
+    "id": "02-import-export:Read an Excel file",
+    "title": "Read an Excel file",
+    "category": "Import and Export",
+    "keywords": [
+      "load",
+      "xlsx",
+      "sheet"
+    ],
+    "code": {
+      "stata": "import excel \"data.xlsx\", sheet(\"Sheet1\") firstrow clear",
+      "r": "library(readxl)\ndf <- read_excel(\"data.xlsx\", sheet = \"Sheet1\")",
+      "python": "import pandas as pd\n\ndf = pd.read_excel(\"data.xlsx\", sheet_name=\"Sheet1\")"
+    }
+  },
+  {
+    "id": "02-import-export:Read a Stata file",
+    "title": "Read a Stata file",
+    "category": "Import and Export",
+    "keywords": [
+      "load",
+      "dta",
+      "labels"
+    ],
+    "code": {
+      "stata": "use \"data.dta\", clear",
+      "r": "library(haven)\ndf <- read_dta(\"data.dta\")\ndf <- as_factor(df, only_labelled = TRUE)",
+      "python": "import pandas as pd\n\ndf = pd.read_stata(\"data.dta\")"
+    }
+  },
+  {
+    "id": "02-import-export:Save data",
+    "title": "Save data",
+    "category": "Import and Export",
+    "keywords": [
+      "write",
+      "export",
+      "csv",
+      "dta",
+      "excel"
+    ],
+    "code": {
+      "stata": "save \"clean.dta\", replace\nexport delimited \"clean.csv\", replace\nexport excel \"clean.xlsx\", firstrow(variables) replace",
+      "r": "library(readr)\nlibrary(haven)\nlibrary(writexl)\n\nwrite_csv(df, \"clean.csv\")\nwrite_dta(df, \"clean.dta\")\nwrite_xlsx(df, \"clean.xlsx\")\nsaveRDS(df, \"clean.rds\")",
+      "python": "df.to_csv(\"clean.csv\", index=False)\ndf.to_stata(\"clean.dta\", write_index=False)\ndf.to_excel(\"clean.xlsx\", index=False)"
+    }
+  },
+  {
+    "id": "02-import-export:Read and stack every CSV in a folder",
+    "title": "Read and stack every CSV in a folder",
+    "category": "Import and Export",
+    "keywords": [
+      "append",
+      "loop",
+      "many",
+      "files",
+      "combine"
+    ],
+    "code": {
+      "stata": "local files : dir \"monthly\" files \"*.csv\"\ntempfile combined\nlocal first = 1\n\nforeach f of local files {\n    import delimited \"monthly/`f'\", clear\n    gen source = \"`f'\"\n    if !`first' append using `combined'\n    save `combined', replace\n    local first = 0\n}",
+      "r": "library(dplyr)\nlibrary(readr)\n\nfiles <- list.files(\"monthly\", pattern = \"\\\\.csv$\", full.names = TRUE)\nnames(files) <- basename(files)\ndf <- bind_rows(lapply(files, read_csv), .id = \"source\")",
+      "python": "from pathlib import Path\n\nimport pandas as pd\n\nfiles = sorted(Path(\"monthly\").glob(\"*.csv\"))\ndf = pd.concat((pd.read_csv(f).assign(source=f.name) for f in files), ignore_index=True)"
+    }
+  },
+  {
+    "id": "03-inspect:Overview of a dataset",
+    "title": "Overview of a dataset",
+    "category": "Inspect Data",
+    "keywords": [
+      "describe",
+      "structure",
+      "types",
+      "head"
+    ],
+    "code": {
+      "stata": "describe\ncodebook, compact\nlist in 1/10",
+      "r": "str(df)\nhead(df, 10)\ndim(df)",
+      "python": "df.info()\nprint(df.head(10))\nprint(df.shape)"
+    }
+  },
+  {
+    "id": "03-inspect:Summary statistics",
+    "title": "Summary statistics",
+    "category": "Inspect Data",
+    "keywords": [
+      "mean",
+      "sd",
+      "percentiles",
+      "describe"
+    ],
+    "code": {
+      "stata": "summarize y x1 x2, detail\ntabstat y x1 x2, statistics(n mean sd min p50 max) columns(statistics)",
+      "r": "library(dplyr)\nlibrary(tidyr)\n\ndf %>%\n  select(y, x1, x2) %>%\n  pivot_longer(everything(), names_to = \"variable\") %>%\n  summarise(\n    n = sum(!is.na(value)), mean = mean(value, na.rm = TRUE), sd = sd(value, na.rm = TRUE),\n    min = min(value, na.rm = TRUE), median = median(value, na.rm = TRUE), max = max(value, na.rm = TRUE),\n    .by = variable\n  )",
+      "python": "print(df[[\"y\", \"x1\", \"x2\"]].describe(percentiles=[0.1, 0.5, 0.9]).T)"
+    }
+  },
+  {
+    "id": "03-inspect:Frequency tables and cross-tabs",
+    "title": "Frequency tables and cross-tabs",
+    "category": "Inspect Data",
+    "keywords": [
+      "tabulate",
+      "count",
+      "crosstab",
+      "shares"
+    ],
+    "code": {
+      "stata": "tabulate cat, missing\ntabulate cat d, row column",
+      "r": "table(df$cat, useNA = \"ifany\")\nprop.table(table(df$cat, df$d), margin = 1)",
+      "python": "import pandas as pd\n\nprint(df[\"cat\"].value_counts(dropna=False))\nprint(pd.crosstab(df[\"cat\"], df[\"d\"], normalize=\"index\"))"
+    }
+  },
+  {
+    "id": "03-inspect:Missing values report",
+    "title": "Missing values report",
+    "category": "Inspect Data",
+    "keywords": [
+      "na",
+      "count",
+      "share"
+    ],
+    "code": {
+      "stata": "misstable summarize\nmisstable patterns",
+      "r": "colSums(is.na(df))\nround(colMeans(is.na(df)), 3)",
+      "python": "report = df.isna().agg([\"sum\", \"mean\"]).T\nprint(report.sort_values(\"sum\", ascending=False))"
+    }
+  },
+  {
+    "id": "03-inspect:Check that identifiers are unique",
+    "title": "Check that identifiers are unique",
+    "category": "Inspect Data",
+    "keywords": [
+      "duplicates",
+      "key",
+      "isid",
+      "assert"
+    ],
+    "code": {
+      "stata": "isid id year\nduplicates report id year",
+      "r": "library(dplyr)\n\ndupes <- df %>% count(id, year) %>% filter(n > 1)\nstopifnot(nrow(dupes) == 0)",
+      "python": "dupes = df[df.duplicated([\"id\", \"year\"], keep=False)]\nassert dupes.empty, f\"{len(dupes)} rows share an id and year\""
+    }
+  },
+  {
+    "id": "03-inspect:Correlation matrix",
+    "title": "Correlation matrix",
+    "category": "Inspect Data",
+    "keywords": [
+      "corr",
+      "pairwise"
+    ],
+    "code": {
+      "stata": "pwcorr y x1 x2 x3, sig star(0.05)",
+      "r": "round(cor(df[, c(\"y\", \"x1\", \"x2\", \"x3\")], use = \"pairwise.complete.obs\"), 3)",
+      "python": "print(df[[\"y\", \"x1\", \"x2\", \"x3\"]].corr().round(3))"
+    }
+  },
+  {
+    "id": "04-clean:Rename and lowercase variables",
+    "title": "Rename and lowercase variables",
+    "category": "Clean Variables",
+    "keywords": [
+      "names",
+      "columns"
+    ],
+    "code": {
+      "stata": "rename *, lower\nrename x1 income",
+      "r": "library(dplyr)\n\ndf <- df %>%\n  rename_with(tolower) %>%\n  rename(income = x1)",
+      "python": "df.columns = df.columns.str.lower().str.strip().str.replace(\" \", \"_\")\ndf = df.rename(columns={\"x1\": \"income\"})"
+    }
+  },
+  {
+    "id": "04-clean:Recode missing-value codes",
+    "title": "Recode missing-value codes",
+    "category": "Clean Variables",
+    "keywords": [
+      "-99",
+      "-999",
+      "sentinel",
+      "na"
+    ],
+    "code": {
+      "stata": "mvdecode x1 x2, mv(-99 -999)",
+      "r": "library(dplyr)\n\ndf <- df %>% mutate(across(c(x1, x2), ~ replace(.x, .x %in% c(-99, -999), NA)))",
+      "python": "import numpy as np\n\ndf[[\"x1\", \"x2\"]] = df[[\"x1\", \"x2\"]].replace([-99, -999], np.nan)"
+    }
+  },
+  {
+    "id": "04-clean:Drop or fill missing values",
+    "title": "Drop or fill missing values",
+    "category": "Clean Variables",
+    "keywords": [
+      "impute",
+      "dropna",
+      "complete",
+      "cases"
+    ],
+    "code": {
+      "stata": "* Drop rows missing any key variable\ndrop if missing(y, x1, x2)\n\n* Or fill with the mean and flag it\nsummarize x3\ngen x3_missing = missing(x3)\nreplace x3 = r(mean) if missing(x3)",
+      "r": "library(dplyr)\nlibrary(tidyr)\n\n# Drop rows missing any key variable\ndf <- df %>% drop_na(y, x1, x2)\n\n# Or fill with the mean and flag it\ndf <- df %>%\n  mutate(x3_missing = as.integer(is.na(x3)),\n         x3 = coalesce(x3, mean(x3, na.rm = TRUE)))",
+      "python": "# Drop rows missing any key variable\ndf = df.dropna(subset=[\"y\", \"x1\", \"x2\"])\n\n# Or fill with the mean and flag it\ndf = df.assign(x3_missing=df[\"x3\"].isna().astype(int), x3=df[\"x3\"].fillna(df[\"x3\"].mean()))"
+    }
+  },
+  {
+    "id": "04-clean:Remove duplicate rows",
+    "title": "Remove duplicate rows",
+    "category": "Clean Variables",
+    "keywords": [
+      "unique",
+      "distinct",
+      "dedupe"
+    ],
+    "code": {
+      "stata": "duplicates drop\nduplicates drop id year, force",
+      "r": "library(dplyr)\n\ndf <- distinct(df)\ndf <- distinct(df, id, year, .keep_all = TRUE)",
+      "python": "df = df.drop_duplicates()\ndf = df.drop_duplicates(subset=[\"id\", \"year\"], keep=\"first\")"
+    }
+  },
+  {
+    "id": "04-clean:Convert text to numbers",
+    "title": "Convert text to numbers",
+    "category": "Clean Variables",
+    "keywords": [
+      "destring",
+      "parse",
+      "commas",
+      "currency"
+    ],
+    "code": {
+      "stata": "destring value_str, gen(value) ignore(\",$ \")",
+      "r": "library(readr)\n\ndf$value <- parse_number(df$value_str)",
+      "python": "import pandas as pd\n\ndf[\"value\"] = pd.to_numeric(df[\"value_str\"].str.replace(r\"[,$\\s]\", \"\", regex=True), errors=\"coerce\")"
+    }
+  },
+  {
+    "id": "04-clean:Clean up text",
+    "title": "Clean up text",
+    "category": "Clean Variables",
+    "keywords": [
+      "string",
+      "trim",
+      "lowercase",
+      "regex"
+    ],
+    "code": {
+      "stata": "gen name_clean = lower(strtrim(stritrim(name)))\nreplace name_clean = ustrregexra(name_clean, \"[^a-z0-9 ]\", \"\")",
+      "r": "library(stringr)\n\ndf$name_clean <- df$name %>%\n  str_squish() %>%\n  str_to_lower() %>%\n  str_remove_all(\"[^a-z0-9 ]\")",
+      "python": "df[\"name_clean\"] = (\n    df[\"name\"]\n    .str.strip()\n    .str.replace(r\"\\s+\", \" \", regex=True)\n    .str.lower()\n    .str.replace(r\"[^a-z0-9 ]\", \"\", regex=True)\n)"
+    }
+  },
+  {
+    "id": "04-clean:Split a text variable",
+    "title": "Split a text variable",
+    "category": "Clean Variables",
+    "keywords": [
+      "separate",
+      "substring",
+      "delimiter"
+    ],
+    "code": {
+      "stata": "split name, parse(\" \") gen(part)",
+      "r": "library(tidyr)\n\ndf <- separate_wider_delim(df, name, delim = \" \", names = c(\"part1\", \"part2\"),\n                           too_few = \"align_start\", too_many = \"merge\", cols_remove = FALSE)",
+      "python": "parts = df[\"name\"].str.strip().str.split(n=1, expand=True)\ndf[\"part1\"], df[\"part2\"] = parts[0], parts.get(1)"
+    }
+  },
+  {
+    "id": "04-clean:Parse dates",
+    "title": "Parse dates",
+    "category": "Clean Variables",
+    "keywords": [
+      "date",
+      "year",
+      "month",
+      "quarter",
+      "time"
+    ],
+    "code": {
+      "stata": "gen date = date(date_str, \"YMD\")\nformat date %td\n\ngen yr = year(date)\ngen mon = month(date)\ngen ym = mofd(date)\nformat ym %tm\ngen yq = qofd(date)\nformat yq %tq",
+      "r": "library(lubridate)\n\ndf$date <- ymd(df$date_str)\ndf$yr <- year(df$date)\ndf$mon <- month(df$date)\ndf$ym <- floor_date(df$date, \"month\")\ndf$yq <- quarter(df$date, type = \"year.quarter\")",
+      "python": "import pandas as pd\n\ndf[\"date\"] = pd.to_datetime(df[\"date_str\"], format=\"%Y-%m-%d\")\ndf[\"yr\"] = df[\"date\"].dt.year\ndf[\"mon\"] = df[\"date\"].dt.month\ndf[\"ym\"] = df[\"date\"].dt.to_period(\"M\")\ndf[\"yq\"] = df[\"date\"].dt.to_period(\"Q\")"
+    }
+  },
+  {
+    "id": "04-clean:Encode categories and make dummies",
+    "title": "Encode categories and make dummies",
+    "category": "Clean Variables",
+    "keywords": [
+      "factor",
+      "indicator",
+      "one-hot"
+    ],
+    "code": {
+      "stata": "encode name, gen(name_id)\ntabulate cat, generate(cat_)",
+      "r": "df$name_id <- as.integer(factor(df$name))\n\ndummies <- model.matrix(~ factor(cat) - 1, df)\ndf <- cbind(df, dummies)",
+      "python": "import pandas as pd\n\ndf[\"name_id\"] = pd.factorize(df[\"name\"], sort=True)[0] + 1\ndf = pd.concat([df, pd.get_dummies(df[\"cat\"], prefix=\"cat\", dtype=int)], axis=1)"
+    }
+  },
+  {
+    "id": "04-clean:Create variables with conditions",
+    "title": "Create variables with conditions",
+    "category": "Clean Variables",
+    "keywords": [
+      "if",
+      "else",
+      "case",
+      "when",
+      "replace"
+    ],
+    "code": {
+      "stata": "gen level = \"low\" if x1 < 0\nreplace level = \"mid\" if inrange(x1, 0, 1)\nreplace level = \"high\" if x1 > 1 & !missing(x1)",
+      "r": "library(dplyr)\n\ndf <- df %>%\n  mutate(level = case_when(\n    x1 < 0 ~ \"low\",\n    x1 <= 1 ~ \"mid\",\n    x1 > 1 ~ \"high\"\n  ))",
+      "python": "import numpy as np\n\ndf[\"level\"] = np.select(\n    [df[\"x1\"] < 0, df[\"x1\"].between(0, 1), df[\"x1\"] > 1],\n    [\"low\", \"mid\", \"high\"],\n    default=None,\n)"
+    }
+  },
+  {
+    "id": "04-clean:Cut into bins and quantiles",
+    "title": "Cut into bins and quantiles",
+    "category": "Clean Variables",
+    "keywords": [
+      "quartile",
+      "decile",
+      "xtile",
+      "groups"
+    ],
+    "code": {
+      "stata": "xtile x1_q = x1, nquantiles(4)\negen x1_bin = cut(x1), at(-100 -1 0 1 100) icodes",
+      "r": "library(dplyr)\n\ndf$x1_q <- ntile(df$x1, 4)\ndf$x1_bin <- cut(df$x1, breaks = c(-Inf, -1, 0, 1, Inf), right = FALSE)",
+      "python": "import numpy as np\nimport pandas as pd\n\ndf[\"x1_q\"] = pd.qcut(df[\"x1\"], 4, labels=False) + 1\ndf[\"x1_bin\"] = pd.cut(df[\"x1\"], bins=[-np.inf, -1, 0, 1, np.inf], right=False)"
+    }
+  },
+  {
+    "id": "04-clean:Winsorize and trim outliers",
+    "title": "Winsorize and trim outliers",
+    "category": "Clean Variables",
+    "keywords": [
+      "percentile",
+      "clip",
+      "extreme"
+    ],
+    "code": {
+      "stata": "_pctile x1, percentiles(1 99)\nlocal lo = r(r1)\nlocal hi = r(r2)\n\n* Winsorize: pull extremes in to the cutoffs\ngen x1_w = min(max(x1, `lo'), `hi') if !missing(x1)\n\n* Trim: drop extremes\ngen x1_t = x1 if inrange(x1, `lo', `hi')",
+      "r": "q <- quantile(df$x1, c(0.01, 0.99), na.rm = TRUE)\n\n# Winsorize: pull extremes in to the cutoffs\ndf$x1_w <- pmin(pmax(df$x1, q[1]), q[2])\n\n# Trim: drop extremes\ndf$x1_t <- ifelse(df$x1 >= q[1] & df$x1 <= q[2], df$x1, NA)",
+      "python": "lo, hi = df[\"x1\"].quantile([0.01, 0.99])\n\n# Winsorize: pull extremes in to the cutoffs\ndf[\"x1_w\"] = df[\"x1\"].clip(lo, hi)\n\n# Trim: drop extremes\ndf[\"x1_t\"] = df[\"x1\"].where(df[\"x1\"].between(lo, hi))"
+    }
+  },
+  {
+    "id": "04-clean:Standardize variables",
+    "title": "Standardize variables",
+    "category": "Clean Variables",
+    "keywords": [
+      "z-score",
+      "normalize",
+      "scale"
+    ],
+    "code": {
+      "stata": "foreach v of varlist x1 x2 x3 {\n    egen `v'_z = std(`v')\n}",
+      "r": "library(dplyr)\n\ndf <- df %>%\n  mutate(across(c(x1, x2, x3), ~ (.x - mean(.x, na.rm = TRUE)) / sd(.x, na.rm = TRUE), .names = \"{.col}_z\"))",
+      "python": "cols = [\"x1\", \"x2\", \"x3\"]\nz = (df[cols] - df[cols].mean()) / df[cols].std()\ndf = df.join(z.add_suffix(\"_z\"))"
+    }
+  },
+  {
+    "id": "04-clean:Log and inverse hyperbolic sine",
+    "title": "Log and inverse hyperbolic sine",
+    "category": "Clean Variables",
+    "keywords": [
+      "transform",
+      "ln",
+      "asinh",
+      "zeros"
+    ],
+    "code": {
+      "stata": "gen ln_w = ln(w) if w > 0\ngen ln1p_count = ln(1 + count)\ngen ihs_y = asinh(y)",
+      "r": "df$ln_w <- ifelse(df$w > 0, log(df$w), NA)\ndf$ln1p_count <- log1p(df$count)\ndf$ihs_y <- asinh(df$y)",
+      "python": "import numpy as np\n\ndf[\"ln_w\"] = np.log(df[\"w\"].where(df[\"w\"] > 0))\ndf[\"ln1p_count\"] = np.log1p(df[\"count\"])\ndf[\"ihs_y\"] = np.arcsinh(df[\"y\"])"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Group statistics on every row",
+    "title": "Group statistics on every row",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "egen",
+      "transform",
+      "by",
+      "group",
+      "mean"
+    ],
+    "code": {
+      "stata": "bysort g: egen y_mean = mean(y)\nbysort g: egen y_sd = sd(y)\nbysort g: gen g_n = _N\ngen y_dev = y - y_mean",
+      "r": "library(dplyr)\n\ndf <- df %>%\n  mutate(y_mean = mean(y, na.rm = TRUE), y_sd = sd(y, na.rm = TRUE), g_n = n(), y_dev = y - y_mean, .by = g)",
+      "python": "grouped = df.groupby(\"g\")[\"y\"]\ndf[\"y_mean\"] = grouped.transform(\"mean\")\ndf[\"y_sd\"] = grouped.transform(\"std\")\ndf[\"g_n\"] = grouped.transform(\"size\")\ndf[\"y_dev\"] = df[\"y\"] - df[\"y_mean\"]"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Collapse to one row per group",
+    "title": "Collapse to one row per group",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "aggregate",
+      "summarise",
+      "groupby"
+    ],
+    "code": {
+      "stata": "collapse (mean) y_mean=y (sd) y_sd=y (sum) count_total=count (count) n=y, by(g year)",
+      "r": "library(dplyr)\n\nby_group <- df %>%\n  summarise(\n    y_mean = mean(y, na.rm = TRUE), y_sd = sd(y, na.rm = TRUE),\n    count_total = sum(count, na.rm = TRUE), n = sum(!is.na(y)),\n    .by = c(g, year)\n  )",
+      "python": "by_group = df.groupby([\"g\", \"year\"], as_index=False).agg(\n    y_mean=(\"y\", \"mean\"), y_sd=(\"y\", \"std\"), count_total=(\"count\", \"sum\"), n=(\"y\", \"count\")\n)"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Weighted mean by group",
+    "title": "Weighted mean by group",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "weights",
+      "aggregate"
+    ],
+    "code": {
+      "stata": "collapse (mean) y x1 [aweight = w], by(g)",
+      "r": "library(dplyr)\n\nby_group <- df %>%\n  summarise(across(c(y, x1), ~ weighted.mean(.x, w, na.rm = TRUE)), .by = g)",
+      "python": "import numpy as np\nimport pandas as pd\n\nby_group = df.groupby(\"g\")[[\"y\", \"x1\", \"w\"]].apply(\n    lambda d: pd.Series({v: np.average(d[v], weights=d[\"w\"]) for v in [\"y\", \"x1\"]})\n)"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Merge and check the match",
+    "title": "Merge and check the match",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "join",
+      "m:1",
+      "left_join",
+      "validate"
+    ],
+    "code": {
+      "stata": "merge m:1 g using \"groups.dta\"\ntabulate _merge\nkeep if inlist(_merge, 1, 3)\ndrop _merge",
+      "r": "library(dplyr)\nlibrary(haven)\n\ngroups <- read_dta(\"groups.dta\")\nunmatched <- anti_join(df, groups, by = \"g\")\nmessage(nrow(unmatched), \" rows have no match\")\ndf <- left_join(df, groups, by = \"g\", relationship = \"many-to-one\")",
+      "python": "import pandas as pd\n\ngroups = pd.read_stata(\"groups.dta\")\ndf = df.merge(groups, on=\"g\", how=\"left\", validate=\"many_to_one\", indicator=True)\nprint(df[\"_merge\"].value_counts())\ndf = df.drop(columns=\"_merge\")"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Append datasets",
+    "title": "Append datasets",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "stack",
+      "bind",
+      "rows",
+      "concat",
+      "union"
+    ],
+    "code": {
+      "stata": "append using \"more.dta\", generate(source)",
+      "r": "library(dplyr)\nlibrary(haven)\n\nmore <- read_dta(\"more.dta\")\ndf <- bind_rows(original = df, more = more, .id = \"source\")",
+      "python": "import pandas as pd\n\nmore = pd.read_stata(\"more.dta\")\ndf = pd.concat([df.assign(source=\"original\"), more.assign(source=\"more\")], ignore_index=True)"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Reshape wide to long",
+    "title": "Reshape wide to long",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "pivot",
+      "melt",
+      "gather"
+    ],
+    "code": {
+      "stata": "* Columns inc2001, inc2002, ... become one row per id and year\nreshape long inc, i(id) j(year)",
+      "r": "library(tidyr)\n\n# Columns inc2001, inc2002, ... become one row per id and year\nlong <- pivot_longer(wide, starts_with(\"inc\"), names_to = \"year\", names_prefix = \"inc\",\n                     names_transform = as.integer, values_to = \"inc\")",
+      "python": "import pandas as pd\n\n# Columns inc2001, inc2002, ... become one row per id and year\nlong = pd.wide_to_long(wide, stubnames=\"inc\", i=\"id\", j=\"year\").reset_index()"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Reshape long to wide",
+    "title": "Reshape long to wide",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "pivot",
+      "cast",
+      "spread"
+    ],
+    "code": {
+      "stata": "keep id year y\nreshape wide y, i(id) j(year)",
+      "r": "library(tidyr)\n\nwide <- pivot_wider(df, id_cols = id, names_from = year, values_from = y, names_prefix = \"y\")",
+      "python": "wide = df.pivot(index=\"id\", columns=\"year\", values=\"y\").add_prefix(\"y\").reset_index()"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Sort and rank within groups",
+    "title": "Sort and rank within groups",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "order",
+      "top",
+      "rank"
+    ],
+    "code": {
+      "stata": "gsort g -y\nby g: gen rank = _n",
+      "r": "library(dplyr)\n\ndf <- df %>%\n  arrange(g, desc(y)) %>%\n  mutate(rank = row_number(), .by = g)",
+      "python": "df = df.sort_values([\"g\", \"y\"], ascending=[True, False])\ndf[\"rank\"] = df.groupby(\"g\").cumcount() + 1"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Keep the first or last row per group",
+    "title": "Keep the first or last row per group",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "earliest",
+      "latest",
+      "slice"
+    ],
+    "code": {
+      "stata": "bysort id (year): keep if _n == _N",
+      "r": "library(dplyr)\n\nlast <- df %>% slice_max(year, n = 1, by = id, with_ties = FALSE)",
+      "python": "last = df.sort_values([\"id\", \"year\"]).drop_duplicates(\"id\", keep=\"last\")"
+    }
+  },
+  {
+    "id": "05-combine-reshape:Fill gaps from the previous row",
+    "title": "Fill gaps from the previous row",
+    "category": "Merge, Collapse and Reshape",
+    "keywords": [
+      "carry",
+      "forward",
+      "ffill",
+      "locf"
+    ],
+    "code": {
+      "stata": "bysort id (year): replace x3 = x3[_n-1] if missing(x3)",
+      "r": "library(dplyr)\nlibrary(tidyr)\n\ndf <- df %>%\n  arrange(id, year) %>%\n  group_by(id) %>%\n  fill(x3, .direction = \"down\") %>%\n  ungroup()",
+      "python": "df = df.sort_values([\"id\", \"year\"])\ndf[\"x3\"] = df.groupby(\"id\")[\"x3\"].ffill()"
+    }
+  },
+  {
+    "id": "06-panel-data:Lags, leads and differences",
+    "title": "Lags, leads and differences",
+    "category": "Panel Data",
+    "keywords": [
+      "xtset",
+      "previous",
+      "period",
+      "shift"
+    ],
+    "code": {
+      "stata": "xtset id year\ngen y_lag = L.y\ngen y_lead = F.y\ngen y_diff = D.y",
+      "r": "library(dplyr)\n\n# Match on the year itself, so gaps in the panel give NA instead of the wrong year\ndf <- df %>%\n  mutate(y_lag = y[match(year - 1, year)],\n         y_lead = y[match(year + 1, year)],\n         y_diff = y - y_lag,\n         .by = id)",
+      "python": "# Match on the year itself, so gaps in the panel give NaN instead of the wrong year\nfor name, shift in {\"y_lag\": 1, \"y_lead\": -1}.items():\n    other = df[[\"id\", \"year\", \"y\"]].assign(year=df[\"year\"] + shift).rename(columns={\"y\": name})\n    df = df.merge(other, on=[\"id\", \"year\"], how=\"left\")\ndf[\"y_diff\"] = df[\"y\"] - df[\"y_lag\"]"
+    }
+  },
+  {
+    "id": "06-panel-data:Growth rates",
+    "title": "Growth rates",
+    "category": "Panel Data",
+    "keywords": [
+      "percent",
+      "change",
+      "log",
+      "difference"
+    ],
+    "code": {
+      "stata": "xtset id year\ngen growth = (w - L.w) / L.w\ngen log_growth = ln(w) - ln(L.w)",
+      "r": "library(dplyr)\n\ndf <- df %>%\n  arrange(id, year) %>%\n  mutate(growth = w / lag(w) - 1, log_growth = log(w) - lag(log(w)), .by = id)",
+      "python": "import numpy as np\n\ndf = df.sort_values([\"id\", \"year\"])\nprevious = df.groupby(\"id\")[\"w\"].shift(1)\ndf[\"growth\"] = df[\"w\"] / previous - 1\ndf[\"log_growth\"] = np.log(df[\"w\"]) - np.log(previous)"
+    }
+  },
+  {
+    "id": "06-panel-data:Check balance and fill the panel",
+    "title": "Check balance and fill the panel",
+    "category": "Panel Data",
+    "keywords": [
+      "tsfill",
+      "complete",
+      "unbalanced",
+      "gaps"
+    ],
+    "code": {
+      "stata": "xtset id year\nxtdescribe\ntsfill, full",
+      "r": "library(dplyr)\nlibrary(tidyr)\n\ntable(count(df, id)$n)\ndf <- complete(df, id, year = full_seq(year, 1))",
+      "python": "import pandas as pd\n\nprint(df.groupby(\"id\").size().value_counts())\nfull = pd.MultiIndex.from_product(\n    [df[\"id\"].unique(), range(df[\"year\"].min(), df[\"year\"].max() + 1)], names=[\"id\", \"year\"]\n)\ndf = df.set_index([\"id\", \"year\"]).reindex(full).reset_index()"
+    }
+  },
+  {
+    "id": "06-panel-data:Rolling average",
+    "title": "Rolling average",
+    "category": "Panel Data",
+    "keywords": [
+      "moving",
+      "window",
+      "smooth"
+    ],
+    "code": {
+      "stata": "xtset id year\ngen y_ma3 = (y + L.y + L2.y) / 3",
+      "r": "library(dplyr)\nlibrary(slider)\n\ndf <- df %>%\n  arrange(id, year) %>%\n  mutate(y_ma3 = slide_dbl(y, mean, .before = 2, .complete = TRUE), .by = id)",
+      "python": "df = df.sort_values([\"id\", \"year\"])\ndf[\"y_ma3\"] = df.groupby(\"id\")[\"y\"].transform(lambda s: s.rolling(3).mean())"
+    }
+  },
+  {
+    "id": "06-panel-data:Cumulative sum and first year",
+    "title": "Cumulative sum and first year",
+    "category": "Panel Data",
+    "keywords": [
+      "running",
+      "total",
+      "cohort",
+      "treatment",
+      "timing"
+    ],
+    "code": {
+      "stata": "bysort id (year): gen cum_count = sum(count)\nbysort id: egen first_year_d = min(cond(d == 1, year, .))",
+      "r": "library(dplyr)\n\ndf <- df %>%\n  arrange(id, year) %>%\n  mutate(cum_count = cumsum(coalesce(count, 0)),\n         first_year_d = if (any(d == 1, na.rm = TRUE)) min(year[which(d == 1)]) else NA,\n         .by = id)",
+      "python": "df = df.sort_values([\"id\", \"year\"])\ndf[\"cum_count\"] = df.groupby(\"id\")[\"count\"].cumsum()\ndf[\"first_year_d\"] = df[\"year\"].where(df[\"d\"] == 1).groupby(df[\"id\"]).transform(\"min\")"
+    }
+  },
+  {
+    "id": "06-panel-data:Demean within units",
+    "title": "Demean within units",
+    "category": "Panel Data",
+    "keywords": [
+      "within",
+      "transformation",
+      "fixed",
+      "effects"
+    ],
+    "code": {
+      "stata": "foreach v of varlist y x1 {\n    bysort id: egen `v'_bar = mean(`v')\n    gen `v'_dm = `v' - `v'_bar\n}",
+      "r": "library(dplyr)\n\ndf <- df %>%\n  mutate(across(c(y, x1), ~ .x - mean(.x, na.rm = TRUE), .names = \"{.col}_dm\"), .by = id)",
+      "python": "cols = [\"y\", \"x1\"]\ndemeaned = df[cols] - df.groupby(\"id\")[cols].transform(\"mean\")\ndf = df.join(demeaned.add_suffix(\"_dm\"))"
+    }
+  },
+  {
+    "id": "06-panel-data:Index to a base year",
+    "title": "Index to a base year",
+    "category": "Panel Data",
+    "keywords": [
+      "normalize",
+      "base",
+      "period",
+      "100"
+    ],
+    "code": {
+      "stata": "bysort id: egen base = max(cond(year == 2001, w, .))\ngen w_index = 100 * w / base",
+      "r": "library(dplyr)\n\ndf <- df %>% mutate(w_index = 100 * w / w[match(2001, year)], .by = id)",
+      "python": "base = df.loc[df[\"year\"] == 2001].set_index(\"id\")[\"w\"]\ndf[\"w_index\"] = 100 * df[\"w\"] / df[\"id\"].map(base)"
+    }
+  },
+  {
+    "id": "07-tables-tests:Summary statistics table to LaTeX",
+    "title": "Summary statistics table to LaTeX",
+    "category": "Tables and Tests",
+    "keywords": [
+      "export",
+      "descriptive",
+      "esttab",
+      "datasummary"
+    ],
+    "code": {
+      "stata": "* ssc install estout\nestpost summarize y x1 x2\nesttab using \"summary.tex\", replace booktabs nomtitle nonumber noobs ///\n    cells(\"count mean(fmt(3)) sd(fmt(3)) min(fmt(3)) max(fmt(3))\")",
+      "r": "library(modelsummary)\n\ndatasummary(y + x1 + x2 ~ N + Mean + SD + Min + Max, data = df,\n            output = \"summary.tex\")",
+      "python": "# to_latex needs jinja2: pip install jinja2\ntable = df[[\"y\", \"x1\", \"x2\"]].describe().T[[\"count\", \"mean\", \"std\", \"min\", \"max\"]]\nwith open(\"summary.tex\", \"w\") as f:\n    f.write(table.to_latex(float_format=\"%.3f\"))"
+    }
+  },
+  {
+    "id": "07-tables-tests:Balance table by treatment",
+    "title": "Balance table by treatment",
+    "category": "Tables and Tests",
+    "keywords": [
+      "covariates",
+      "difference",
+      "means",
+      "randomization"
+    ],
+    "code": {
+      "stata": "foreach v of varlist x1 x2 x3 {\n    quietly regress `v' d, vce(robust)\n    display \"`v'\" _col(12) \"control \" %8.3f _b[_cons] \"  difference \" %8.3f _b[d] \"  se \" %6.3f _se[d]\n}",
+      "r": "rows <- lapply(c(\"x1\", \"x2\", \"x3\"), function(v) {\n  test <- t.test(df[[v]][df$d == 1], df[[v]][df$d == 0])\n  data.frame(variable = v, treated = test$estimate[[1]], control = test$estimate[[2]],\n             difference = unname(test$estimate[1] - test$estimate[2]), p = test$p.value)\n})\nprint(do.call(rbind, rows))",
+      "python": "import pandas as pd\nfrom scipy import stats\n\nrows = []\nfor v in [\"x1\", \"x2\", \"x3\"]:\n    treated, control = df.loc[df[\"d\"] == 1, v].dropna(), df.loc[df[\"d\"] == 0, v].dropna()\n    test = stats.ttest_ind(treated, control, equal_var=False)\n    rows.append({\"variable\": v, \"treated\": treated.mean(), \"control\": control.mean(),\n                 \"difference\": treated.mean() - control.mean(), \"p\": test.pvalue})\nprint(pd.DataFrame(rows))"
+    }
+  },
+  {
+    "id": "07-tables-tests:t-tests",
+    "title": "t-tests",
+    "category": "Tables and Tests",
+    "keywords": [
+      "difference",
+      "means",
+      "paired",
+      "one",
+      "sample"
+    ],
+    "code": {
+      "stata": "ttest y, by(d) unequal\nttest y == 0\nttest x1 == x2",
+      "r": "t.test(y ~ d, data = df)\nt.test(df$y, mu = 0)\nt.test(df$x1, df$x2, paired = TRUE)",
+      "python": "from scipy import stats\n\nprint(stats.ttest_ind(df.loc[df[\"d\"] == 1, \"y\"], df.loc[df[\"d\"] == 0, \"y\"], equal_var=False))\nprint(stats.ttest_1samp(df[\"y\"], 0))\nprint(stats.ttest_rel(df[\"x1\"], df[\"x2\"]))"
+    }
+  },
+  {
+    "id": "07-tables-tests:Nonparametric and association tests",
+    "title": "Nonparametric and association tests",
+    "category": "Tables and Tests",
+    "keywords": [
+      "chi-square",
+      "ranksum",
+      "mann-whitney",
+      "kolmogorov"
+    ],
+    "code": {
+      "stata": "tabulate cat d, chi2 exact\nranksum y, by(d)\nksmirnov y, by(d)",
+      "r": "chisq.test(table(df$cat, df$d))\nwilcox.test(y ~ d, data = df)\nks.test(df$y[df$d == 1], df$y[df$d == 0])",
+      "python": "import pandas as pd\nfrom scipy import stats\n\nprint(stats.chi2_contingency(pd.crosstab(df[\"cat\"], df[\"d\"])))\ntreated, control = df.loc[df[\"d\"] == 1, \"y\"], df.loc[df[\"d\"] == 0, \"y\"]\nprint(stats.mannwhitneyu(treated, control))\nprint(stats.ks_2samp(treated, control))"
+    }
+  },
+  {
+    "id": "07-tables-tests:Regression table to LaTeX",
+    "title": "Regression table to LaTeX",
+    "category": "Tables and Tests",
+    "keywords": [
+      "export",
+      "esttab",
+      "etable",
+      "stars"
+    ],
+    "code": {
+      "stata": "* ssc install estout\neststo clear\neststo: regress y x1, vce(robust)\neststo: regress y x1 x2, vce(robust)\nesttab using \"regressions.tex\", replace booktabs label ///\n    se star(* 0.10 ** 0.05 *** 0.01) stats(N r2, labels(\"Observations\" \"R-squared\"))",
+      "r": "library(fixest)\n\nm1 <- feols(y ~ x1, df, vcov = \"hetero\")\nm2 <- feols(y ~ x1 + x2, df, vcov = \"hetero\")\netable(m1, m2, tex = TRUE, file = \"regressions.tex\", replace = TRUE)",
+      "python": "import pyfixest as pf\n\nm1 = pf.feols(\"y ~ x1\", df, vcov=\"hetero\")\nm2 = pf.feols(\"y ~ x1 + x2\", df, vcov=\"hetero\")\nwith open(\"regressions.tex\", \"w\") as f:\n    f.write(pf.etable([m1, m2], type=\"tex\"))"
+    }
+  },
+  {
+    "id": "08-regression:OLS with robust standard errors",
+    "title": "OLS with robust standard errors",
+    "category": "Linear Regression",
+    "keywords": [
+      "heteroskedasticity",
+      "white",
+      "reg",
+      "lm"
+    ],
+    "code": {
+      "stata": "regress y x1 x2, vce(robust)",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 + x2, df, vcov = \"hetero\")\nsummary(m)",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.ols(\"y ~ x1 + x2\", df).fit(cov_type=\"HC1\")\nprint(m.summary())"
+    }
+  },
+  {
+    "id": "08-regression:Clustered standard errors",
+    "title": "Clustered standard errors",
+    "category": "Linear Regression",
+    "keywords": [
+      "cluster",
+      "robust"
+    ],
+    "code": {
+      "stata": "regress y x1 x2, vce(cluster g)",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 + x2, df, cluster = ~g)\nsummary(m)",
+      "python": "import pyfixest as pf\n\nm = pf.feols(\"y ~ x1 + x2\", df, vcov={\"CRV1\": \"g\"})\nm.summary()"
+    }
+  },
+  {
+    "id": "08-regression:Two-way clustering",
+    "title": "Two-way clustering",
+    "category": "Linear Regression",
+    "keywords": [
+      "multiway",
+      "cluster"
+    ],
+    "code": {
+      "stata": "* ssc install reghdfe\nreghdfe y x1 x2, noabsorb vce(cluster g year)",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 + x2, df, cluster = ~ g + year)\nsummary(m)",
+      "python": "import pyfixest as pf\n\nm = pf.feols(\"y ~ x1 + x2\", df, vcov={\"CRV1\": \"g + year\"})\nm.summary()"
+    }
+  },
+  {
+    "id": "08-regression:Weighted least squares",
+    "title": "Weighted least squares",
+    "category": "Linear Regression",
+    "keywords": [
+      "wls",
+      "aweight",
+      "pweight",
+      "survey"
+    ],
+    "code": {
+      "stata": "regress y x1 x2 [pweight = w]",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 + x2, df, weights = ~w, vcov = \"hetero\")\nsummary(m)",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.wls(\"y ~ x1 + x2\", df, weights=df[\"w\"]).fit(cov_type=\"HC1\")\nprint(m.summary())"
+    }
+  },
+  {
+    "id": "08-regression:Interactions and marginal effects",
+    "title": "Interactions and marginal effects",
+    "category": "Linear Regression",
+    "keywords": [
+      "interaction",
+      "slope",
+      "margins",
+      "heterogeneity"
+    ],
+    "code": {
+      "stata": "regress y c.x1##i.d, vce(robust)\nmargins d, dydx(x1)",
+      "r": "library(marginaleffects)\n\nm <- lm(y ~ x1 * d, df)\navg_slopes(m, variables = \"x1\", by = \"d\", vcov = \"HC1\")",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.ols(\"y ~ x1 * d\", df).fit(cov_type=\"HC1\")\nprint(m.summary())\nprint(m.t_test(\"x1 = 0\"))            # slope when d = 0\nprint(m.t_test(\"x1 + x1:d = 0\"))     # slope when d = 1"
+    }
+  },
+  {
+    "id": "08-regression:Polynomial and spline terms",
+    "title": "Polynomial and spline terms",
+    "category": "Linear Regression",
+    "keywords": [
+      "quadratic",
+      "nonlinear",
+      "flexible"
+    ],
+    "code": {
+      "stata": "regress y c.x1##c.x1, vce(robust)\nmargins, dydx(x1) at(x1 = (-1 0 1))\n\nmkspline x1_s = x1, cubic nknots(4)\nregress y x1_s*, vce(robust)",
+      "r": "library(splines)\n\nquadratic <- lm(y ~ x1 + I(x1^2), df)\nspline <- lm(y ~ ns(x1, df = 3), df)\nsummary(quadratic)\nsummary(spline)",
+      "python": "import statsmodels.formula.api as smf\n\nquadratic = smf.ols(\"y ~ x1 + I(x1**2)\", df).fit(cov_type=\"HC1\")\nspline = smf.ols(\"y ~ cr(x1, df=3)\", df).fit(cov_type=\"HC1\")\nprint(quadratic.summary())\nprint(spline.summary())"
+    }
+  },
+  {
+    "id": "08-regression:Joint tests and linear combinations",
+    "title": "Joint tests and linear combinations",
+    "category": "Linear Regression",
+    "keywords": [
+      "f",
+      "test",
+      "wald",
+      "lincom",
+      "restriction"
+    ],
+    "code": {
+      "stata": "regress y x1 x2 x3, vce(robust)\ntest x2 x3\ntest x1 = x2\nlincom x1 + x2",
+      "r": "library(car)\nlibrary(sandwich)\n\nm <- lm(y ~ x1 + x2 + x3, df)\nV <- vcovHC(m, type = \"HC1\")\nlinearHypothesis(m, c(\"x2 = 0\", \"x3 = 0\"), vcov. = V)\nlinearHypothesis(m, \"x1 = x2\", vcov. = V)\ndeltaMethod(m, \"x1 + x2\", vcov. = V)",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.ols(\"y ~ x1 + x2 + x3\", df).fit(cov_type=\"HC1\")\nprint(m.f_test(\"x2 = 0, x3 = 0\"))\nprint(m.f_test(\"x1 = x2\"))\nprint(m.t_test(\"x1 + x2 = 0\"))"
+    }
+  },
+  {
+    "id": "08-regression:Delta method for nonlinear functions",
+    "title": "Delta method for nonlinear functions",
+    "category": "Linear Regression",
+    "keywords": [
+      "nlcom",
+      "ratio",
+      "standard",
+      "error"
+    ],
+    "code": {
+      "stata": "regress y x1 x2, vce(robust)\nnlcom ratio: _b[x1] / _b[x2]",
+      "r": "library(car)\nlibrary(sandwich)\n\nm <- lm(y ~ x1 + x2, df)\ndeltaMethod(m, \"x1 / x2\", vcov. = vcovHC(m, type = \"HC1\"))",
+      "python": "import numpy as np\nimport statsmodels.formula.api as smf\n\nm = smf.ols(\"y ~ x1 + x2\", df).fit(cov_type=\"HC1\")\nb1, b2 = m.params[\"x1\"], m.params[\"x2\"]\ngradient = np.array([1 / b2, -b1 / b2**2])\nV = m.cov_params().loc[[\"x1\", \"x2\"], [\"x1\", \"x2\"]].to_numpy()\nprint(b1 / b2, np.sqrt(gradient @ V @ gradient))"
+    }
+  },
+  {
+    "id": "08-regression:Fitted values and residuals",
+    "title": "Fitted values and residuals",
+    "category": "Linear Regression",
+    "keywords": [
+      "predict",
+      "residual",
+      "plot"
+    ],
+    "code": {
+      "stata": "regress y x1 x2\npredict yhat, xb\npredict e, residuals\nscatter e yhat, yline(0)",
+      "r": "m <- lm(y ~ x1 + x2, df, na.action = na.exclude)\ndf$yhat <- fitted(m)\ndf$e <- resid(m)\nplot(df$yhat, df$e)\nabline(h = 0)",
+      "python": "import matplotlib.pyplot as plt\nimport statsmodels.formula.api as smf\n\nm = smf.ols(\"y ~ x1 + x2\", df).fit()\ndf[\"yhat\"] = m.predict(df)\ndf[\"e\"] = df[\"y\"] - df[\"yhat\"]\nplt.scatter(df[\"yhat\"], df[\"e\"], s=8)\nplt.axhline(0, color=\"black\")\nplt.show()"
+    }
+  },
+  {
+    "id": "08-regression:Regression diagnostics",
+    "title": "Regression diagnostics",
+    "category": "Linear Regression",
+    "keywords": [
+      "vif",
+      "multicollinearity",
+      "breusch-pagan",
+      "ramsey",
+      "reset"
+    ],
+    "code": {
+      "stata": "regress y x1 x2 x3\nestat vif\nestat hettest\nestat ovtest",
+      "r": "library(car)\nlibrary(lmtest)\n\nm <- lm(y ~ x1 + x2 + x3, df)\nvif(m)\nbptest(m)\nresettest(m)",
+      "python": "import statsmodels.formula.api as smf\nfrom statsmodels.stats.diagnostic import het_breuschpagan, linear_reset\nfrom statsmodels.stats.outliers_influence import variance_inflation_factor\n\nm = smf.ols(\"y ~ x1 + x2 + x3\", df).fit()\nX = m.model.exog\nfor i, name in enumerate(m.model.exog_names[1:], start=1):\n    print(name, variance_inflation_factor(X, i))\nprint(\"Breusch-Pagan p:\", het_breuschpagan(m.resid, X)[1])\nprint(linear_reset(m, use_f=True))"
+    }
+  },
+  {
+    "id": "08-regression:Run several specifications",
+    "title": "Run several specifications",
+    "category": "Linear Regression",
+    "keywords": [
+      "loop",
+      "controls",
+      "robustness",
+      "outcomes"
+    ],
+    "code": {
+      "stata": "* ssc install estout\nlocal spec1 \"x1\"\nlocal spec2 \"x1 x2\"\nlocal spec3 \"x1 x2 x3\"\n\neststo clear\nforvalues i = 1/3 {\n    eststo m`i': regress y `spec`i'', vce(robust)\n}\nesttab, se keep(x1) mtitles",
+      "r": "library(fixest)\n\n# sw0 / csw add controls one step at a time\nmodels <- feols(y ~ x1 + csw0(x2, x3), df, vcov = \"hetero\")\netable(models)",
+      "python": "import pyfixest as pf\n\n# csw0 adds controls one step at a time\nmodels = pf.feols(\"y ~ x1 + csw0(x2, x3)\", df, vcov=\"hetero\")\nprint(pf.etable(models, type=\"df\"))"
+    }
+  },
+  {
+    "id": "08-regression:Coefficient plot",
+    "title": "Coefficient plot",
+    "category": "Linear Regression",
+    "keywords": [
+      "coefplot",
+      "confidence",
+      "intervals"
+    ],
+    "code": {
+      "stata": "* ssc install coefplot\nregress y x1 x2 x3, vce(robust)\ncoefplot, drop(_cons) xline(0)",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 + x2 + x3, df, vcov = \"hetero\")\ncoefplot(m, drop = \"Constant\")",
+      "python": "import matplotlib.pyplot as plt\nimport statsmodels.formula.api as smf\n\nm = smf.ols(\"y ~ x1 + x2 + x3\", df).fit(cov_type=\"HC1\")\nci = m.conf_int().drop(\"Intercept\")\nestimate = m.params.drop(\"Intercept\")\nplt.errorbar(estimate, estimate.index, xerr=[estimate - ci[0], ci[1] - estimate], fmt=\"o\", capsize=3)\nplt.axvline(0, color=\"gray\", linestyle=\"--\")\nplt.show()"
+    }
+  },
+  {
+    "id": "08-regression:Quantile regression",
+    "title": "Quantile regression",
+    "category": "Linear Regression",
+    "keywords": [
+      "median",
+      "qreg",
+      "quantiles"
+    ],
+    "code": {
+      "stata": "qreg y x1 x2, quantile(0.5) vce(robust)\nsqreg y x1 x2, quantiles(0.25 0.5 0.75) reps(200)",
+      "r": "library(quantreg)\n\nm <- rq(y ~ x1 + x2, tau = c(0.25, 0.5, 0.75), data = df)\nsummary(m, se = \"nid\")",
+      "python": "import statsmodels.formula.api as smf\n\nfor q in [0.25, 0.5, 0.75]:\n    m = smf.quantreg(\"y ~ x1 + x2\", df).fit(q=q)\n    print(q, m.params.round(3).to_dict())"
+    }
+  },
+  {
+    "id": "08-regression:Oaxaca-Blinder decomposition",
+    "title": "Oaxaca-Blinder decomposition",
+    "category": "Linear Regression",
+    "keywords": [
+      "gap",
+      "decomposition",
+      "groups",
+      "endowments"
+    ],
+    "code": {
+      "stata": "regress y x1 x2 if d == 1\nmatrix b1 = e(b)\nquietly mean x1 x2 if d == 1\nmatrix X1 = e(b), 1\n\nregress y x1 x2 if d == 0\nmatrix b0 = e(b)\nquietly mean x1 x2 if d == 0\nmatrix X0 = e(b), 1\n\nmatrix explained = (X1 - X0) * b0'\nmatrix unexplained = X1 * (b1 - b0)'\ndisplay \"Explained:   \" explained[1,1]\ndisplay \"Unexplained: \" unexplained[1,1]",
+      "r": "m1 <- lm(y ~ x1 + x2, df, subset = d == 1)\nm0 <- lm(y ~ x1 + x2, df, subset = d == 0)\nX1 <- colMeans(model.matrix(m1))\nX0 <- colMeans(model.matrix(m0))\n\nc(explained = sum((X1 - X0) * coef(m0)),\n  unexplained = sum(X1 * (coef(m1) - coef(m0))))",
+      "python": "import statsmodels.formula.api as smf\n\nm1 = smf.ols(\"y ~ x1 + x2\", df[df[\"d\"] == 1]).fit()\nm0 = smf.ols(\"y ~ x1 + x2\", df[df[\"d\"] == 0]).fit()\nX1 = m1.model.exog.mean(axis=0)\nX0 = m0.model.exog.mean(axis=0)\n\nprint(\"explained:\", (X1 - X0) @ m0.params.to_numpy())\nprint(\"unexplained:\", X1 @ (m1.params - m0.params).to_numpy())"
+    }
+  },
+  {
+    "id": "09-panel-regression:Unit fixed effects",
+    "title": "Unit fixed effects",
+    "category": "Panel Regression",
+    "keywords": [
+      "within",
+      "fe",
+      "xtreg"
+    ],
+    "code": {
+      "stata": "xtset id year\nxtreg y x1 x2, fe vce(cluster id)",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 + x2 | id, df, cluster = ~id)\nsummary(m)",
+      "python": "import pyfixest as pf\n\nm = pf.feols(\"y ~ x1 + x2 | id\", df, vcov={\"CRV1\": \"id\"})\nm.summary()"
+    }
+  },
+  {
+    "id": "09-panel-regression:Two-way and high-dimensional fixed effects",
+    "title": "Two-way and high-dimensional fixed effects",
+    "category": "Panel Regression",
+    "keywords": [
+      "reghdfe",
+      "twfe",
+      "absorb"
+    ],
+    "code": {
+      "stata": "* ssc install reghdfe\n* ssc install ftools\nreghdfe y x1 x2, absorb(id year) vce(cluster id)",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 + x2 | id + year, df, cluster = ~id)\nsummary(m)",
+      "python": "import pyfixest as pf\n\nm = pf.feols(\"y ~ x1 + x2 | id + year\", df, vcov={\"CRV1\": \"id\"})\nm.summary()"
+    }
+  },
+  {
+    "id": "09-panel-regression:Group-specific time effects and trends",
+    "title": "Group-specific time effects and trends",
+    "category": "Panel Regression",
+    "keywords": [
+      "interacted",
+      "fixed",
+      "effects",
+      "linear",
+      "trends"
+    ],
+    "code": {
+      "stata": "* ssc install reghdfe\nreghdfe y x1, absorb(id g#year) vce(cluster id)\nreghdfe y x1, absorb(id year i.g#c.year) vce(cluster id)",
+      "r": "library(fixest)\n\nby_year <- feols(y ~ x1 | id + g^year, df, cluster = ~id)\ntrends <- feols(y ~ x1 | id + year + g[year], df, cluster = ~id)\netable(by_year, trends)",
+      "python": "import pyfixest as pf\n\nby_year = pf.feols(\"y ~ x1 | id + g^year\", df, vcov={\"CRV1\": \"id\"})\nby_year.summary()"
+    }
+  },
+  {
+    "id": "09-panel-regression:Random effects and Hausman test",
+    "title": "Random effects and Hausman test",
+    "category": "Panel Regression",
+    "keywords": [
+      "re",
+      "gls",
+      "specification"
+    ],
+    "code": {
+      "stata": "xtset id year\nxtreg y x1 x2, fe\nestimates store fe\nxtreg y x1 x2, re\nestimates store re\nhausman fe re, sigmamore",
+      "r": "library(plm)\n\nfe <- plm(y ~ x1 + x2, df, index = c(\"id\", \"year\"), model = \"within\")\nre <- plm(y ~ x1 + x2, df, index = c(\"id\", \"year\"), model = \"random\")\nphtest(fe, re)",
+      "python": "import numpy as np\nfrom linearmodels.panel import PanelOLS, RandomEffects\nfrom scipy import stats\n\npanel = df.set_index([\"id\", \"year\"])\nfe = PanelOLS.from_formula(\"y ~ x1 + x2 + EntityEffects\", panel).fit()\nre = RandomEffects.from_formula(\"y ~ 1 + x1 + x2\", panel).fit()\n\nnames = [\"x1\", \"x2\"]\ndiff = fe.params[names] - re.params[names]\nV = fe.cov.loc[names, names] - re.cov.loc[names, names]\nstatistic = float(diff @ np.linalg.pinv(V) @ diff)\nprint(\"Hausman:\", statistic, \"p:\", stats.chi2.sf(statistic, len(names)))"
+    }
+  },
+  {
+    "id": "09-panel-regression:First differences",
+    "title": "First differences",
+    "category": "Panel Regression",
+    "keywords": [
+      "differenced",
+      "estimator"
+    ],
+    "code": {
+      "stata": "xtset id year\nregress D.y D.x1 D.x2, vce(cluster id) noconstant",
+      "r": "library(plm)\nlibrary(lmtest)\n\nm <- plm(y ~ x1 + x2 - 1, df, index = c(\"id\", \"year\"), model = \"fd\")\ncoeftest(m, vcov = vcovHC(m, cluster = \"group\"))",
+      "python": "from linearmodels.panel import FirstDifferenceOLS\n\npanel = df.set_index([\"id\", \"year\"])\nm = FirstDifferenceOLS.from_formula(\"y ~ x1 + x2\", panel).fit(cov_type=\"clustered\", cluster_entity=True)\nprint(m)"
+    }
+  },
+  {
+    "id": "09-panel-regression:Dynamic panel (Arellano-Bond)",
+    "title": "Dynamic panel (Arellano-Bond)",
+    "category": "Panel Regression",
+    "keywords": [
+      "gmm",
+      "lagged",
+      "dependent",
+      "nickell"
+    ],
+    "code": {
+      "stata": "xtset id year\nxtabond y x1, lags(1) vce(robust)\nestat abond",
+      "r": "library(plm)\n\nm <- pgmm(y ~ lag(y, 1) + x1 | lag(y, 2:99), data = df, index = c(\"id\", \"year\"),\n          effect = \"individual\", model = \"twosteps\")\nsummary(m, robust = TRUE)"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Linear probability model",
+    "title": "Linear probability model",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "lpm",
+      "binary"
+    ],
+    "code": {
+      "stata": "regress b x1 x2, vce(robust)",
+      "r": "library(fixest)\n\nm <- feols(b ~ x1 + x2, df, vcov = \"hetero\")\nsummary(m)",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.ols(\"b ~ x1 + x2\", df).fit(cov_type=\"HC1\")\nprint(m.summary())"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Logit with marginal effects",
+    "title": "Logit with marginal effects",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "logistic",
+      "binary",
+      "odds",
+      "margins"
+    ],
+    "code": {
+      "stata": "logit b x1 x2, vce(robust)\nmargins, dydx(*)\nlogit b x1 x2, or",
+      "r": "library(marginaleffects)\n\nm <- glm(b ~ x1 + x2, data = df, family = binomial(\"logit\"))\navg_slopes(m, vcov = \"HC1\")\nexp(coef(m))",
+      "python": "import numpy as np\nimport statsmodels.formula.api as smf\n\nm = smf.logit(\"b ~ x1 + x2\", df).fit(cov_type=\"HC1\")\nprint(m.get_margeff().summary())\nprint(np.exp(m.params))"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Probit with marginal effects",
+    "title": "Probit with marginal effects",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "binary",
+      "normal",
+      "margins"
+    ],
+    "code": {
+      "stata": "probit b x1 x2, vce(robust)\nmargins, dydx(*)",
+      "r": "library(marginaleffects)\n\nm <- glm(b ~ x1 + x2, data = df, family = binomial(\"probit\"))\navg_slopes(m, vcov = \"HC1\")",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.probit(\"b ~ x1 + x2\", df).fit(cov_type=\"HC1\")\nprint(m.get_margeff().summary())"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Ordered logit",
+    "title": "Ordered logit",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "ordinal",
+      "ranked",
+      "ologit"
+    ],
+    "code": {
+      "stata": "ologit ord x1 x2, vce(robust)\nmargins, dydx(*) predict(outcome(3))",
+      "r": "library(MASS)\n\nm <- polr(factor(ord, ordered = TRUE) ~ x1 + x2, data = df, Hess = TRUE)\nsummary(m)",
+      "python": "from statsmodels.miscmodels.ordinal_model import OrderedModel\n\nm = OrderedModel(df[\"ord\"], df[[\"x1\", \"x2\"]], distr=\"logit\").fit(method=\"bfgs\")\nprint(m.summary())"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Multinomial logit",
+    "title": "Multinomial logit",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "unordered",
+      "choice",
+      "mlogit"
+    ],
+    "code": {
+      "stata": "mlogit cat x1 x2, baseoutcome(1) vce(robust)\nmargins, dydx(*) predict(outcome(2))",
+      "r": "library(nnet)\n\nm <- multinom(factor(cat) ~ x1 + x2, data = df)\nsummary(m)",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.mnlogit(\"cat ~ x1 + x2\", df).fit()\nprint(m.summary())"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Poisson and PPML with fixed effects",
+    "title": "Poisson and PPML with fixed effects",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "count",
+      "gravity",
+      "ppmlhdfe"
+    ],
+    "code": {
+      "stata": "poisson count x1 x2, vce(robust)\n\n* ssc install ppmlhdfe\nppmlhdfe count x1 x2, absorb(id year) vce(cluster id)",
+      "r": "library(fixest)\n\nplain <- fepois(count ~ x1 + x2, df, vcov = \"hetero\")\nfixed <- fepois(count ~ x1 + x2 | id + year, df, cluster = ~id)\netable(plain, fixed)",
+      "python": "import pyfixest as pf\n\nplain = pf.fepois(\"count ~ x1 + x2\", df, vcov=\"hetero\")\nfixed = pf.fepois(\"count ~ x1 + x2 | id + year\", df, vcov={\"CRV1\": \"id\"})\nplain.summary()\nfixed.summary()"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Negative binomial",
+    "title": "Negative binomial",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "count",
+      "overdispersion",
+      "nbreg"
+    ],
+    "code": {
+      "stata": "nbreg count x1 x2, vce(robust)",
+      "r": "library(MASS)\n\nm <- glm.nb(count ~ x1 + x2, data = df)\nsummary(m)",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.negativebinomial(\"count ~ x1 + x2\", df).fit(cov_type=\"HC1\", maxiter=200)\nprint(m.summary())"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Tobit for censored outcomes",
+    "title": "Tobit for censored outcomes",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "censoring",
+      "zero",
+      "corner",
+      "solution"
+    ],
+    "code": {
+      "stata": "tobit y_cens x1 x2, ll(0) vce(robust)",
+      "r": "library(AER)\n\nm <- tobit(y_cens ~ x1 + x2, left = 0, data = df)\nsummary(m)"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Heckman selection model",
+    "title": "Heckman selection model",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "sample",
+      "selection",
+      "inverse",
+      "mills"
+    ],
+    "code": {
+      "stata": "heckman y_sel x1 x2, select(selected = x1 x2 z) twostep",
+      "r": "library(sampleSelection)\n\nm <- heckit(selected ~ x1 + x2 + z, y_sel ~ x1 + x2, data = df)\nsummary(m)",
+      "python": "import statsmodels.api as sm\nfrom scipy.stats import norm\n\n# Two-step estimate. These second-stage standard errors ignore the first step: bootstrap for inference.\nZ = sm.add_constant(df[[\"x1\", \"x2\", \"z\"]])\nfirst = sm.Probit(df[\"selected\"], Z).fit()\nindex = Z @ first.params\ndf[\"mills\"] = norm.pdf(index) / norm.cdf(index)\n\nsample = df[df[\"selected\"] == 1]\nX = sm.add_constant(sample[[\"x1\", \"x2\", \"mills\"]])\nprint(sm.OLS(sample[\"y_sel\"], X).fit().summary())"
+    }
+  },
+  {
+    "id": "10-limited-outcomes:Survival analysis",
+    "title": "Survival analysis",
+    "category": "Binary, Count and Limited Outcomes",
+    "keywords": [
+      "duration",
+      "hazard",
+      "cox",
+      "kaplan-meier"
+    ],
+    "code": {
+      "stata": "stset duration, failure(event)\nsts graph, by(d)\nstcox x1 x2 d, vce(robust)",
+      "r": "library(survival)\n\nkm <- survfit(Surv(duration, event) ~ d, data = df)\nplot(km, col = 1:2)\nm <- coxph(Surv(duration, event) ~ x1 + x2 + d, data = df, robust = TRUE)\nsummary(m)",
+      "python": "from lifelines import CoxPHFitter, KaplanMeierFitter\n\nax = None\nfor value, group in df.groupby(\"d\"):\n    km = KaplanMeierFitter().fit(group[\"duration\"], group[\"event\"], label=f\"d = {value}\")\n    ax = km.plot_survival_function(ax=ax)\n\nm = CoxPHFitter().fit(df[[\"duration\", \"event\", \"x1\", \"x2\", \"d\"]], \"duration\", \"event\", robust=True)\nm.print_summary()"
+    }
+  },
+  {
+    "id": "11-instrumental-variables:Two-stage least squares",
+    "title": "Two-stage least squares",
+    "category": "Instrumental Variables",
+    "keywords": [
+      "2sls",
+      "iv",
+      "endogeneity"
+    ],
+    "code": {
+      "stata": "ivregress 2sls y x1 (d = z), vce(robust) first",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 | d ~ z, df, vcov = \"hetero\")\nsummary(m)",
+      "python": "import pyfixest as pf\n\nm = pf.feols(\"y ~ x1 | d ~ z\", df, vcov=\"hetero\")\nm.summary()"
+    }
+  },
+  {
+    "id": "11-instrumental-variables:First stage strength",
+    "title": "First stage strength",
+    "category": "Instrumental Variables",
+    "keywords": [
+      "weak",
+      "instruments",
+      "f",
+      "statistic",
+      "reduced",
+      "form"
+    ],
+    "code": {
+      "stata": "ivregress 2sls y x1 (d = z z2), vce(robust)\nestat firststage\n\n* First stage and reduced form\nregress d z z2 x1, vce(robust)\ntest z z2\nregress y z z2 x1, vce(robust)",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 | d ~ z + z2, df, vcov = \"hetero\")\nfitstat(m, ~ ivf + ivwald)\nsummary(m, stage = 1)\nreduced <- feols(y ~ x1 + z + z2, df, vcov = \"hetero\")\nsummary(reduced)",
+      "python": "from linearmodels.iv import IV2SLS\n\nm = IV2SLS.from_formula(\"y ~ 1 + x1 + [d ~ z + z2]\", df).fit(cov_type=\"robust\")\nprint(m.first_stage)"
+    }
+  },
+  {
+    "id": "11-instrumental-variables:Overidentification and endogeneity tests",
+    "title": "Overidentification and endogeneity tests",
+    "category": "Instrumental Variables",
+    "keywords": [
+      "sargan",
+      "hansen",
+      "j",
+      "durbin",
+      "wu",
+      "hausman"
+    ],
+    "code": {
+      "stata": "ivregress 2sls y x1 (d = z z2), vce(robust)\nestat overid\nestat endogenous",
+      "r": "library(AER)\n\nm <- ivreg(y ~ d + x1 | x1 + z + z2, data = df)\nsummary(m, diagnostics = TRUE)",
+      "python": "from linearmodels.iv import IV2SLS\n\nm = IV2SLS.from_formula(\"y ~ 1 + x1 + [d ~ z + z2]\", df).fit(cov_type=\"robust\")\nprint(m.wooldridge_overid)\nprint(m.wooldridge_regression)"
+    }
+  },
+  {
+    "id": "11-instrumental-variables:IV with fixed effects",
+    "title": "IV with fixed effects",
+    "category": "Instrumental Variables",
+    "keywords": [
+      "panel",
+      "iv",
+      "ivreghdfe"
+    ],
+    "code": {
+      "stata": "* ssc install ivreghdfe\n* ssc install ivreg2\n* ssc install ranktest\nivreghdfe y x1 (d = z), absorb(id year) cluster(id)",
+      "r": "library(fixest)\n\nm <- feols(y ~ x1 | id + year | d ~ z, df, cluster = ~id)\nsummary(m)",
+      "python": "import pyfixest as pf\n\nm = pf.feols(\"y ~ x1 | id + year | d ~ z\", df, vcov={\"CRV1\": \"id\"})\nm.summary()"
+    }
+  },
+  {
+    "id": "11-instrumental-variables:LIML for weak instruments",
+    "title": "LIML for weak instruments",
+    "category": "Instrumental Variables",
+    "keywords": [
+      "limited",
+      "information",
+      "maximum",
+      "likelihood"
+    ],
+    "code": {
+      "stata": "ivregress liml y x1 (d = z z2), vce(robust)\nestat firststage",
+      "python": "from linearmodels.iv import IVLIML\n\nm = IVLIML.from_formula(\"y ~ 1 + x1 + [d ~ z + z2]\", df).fit(cov_type=\"robust\")\nprint(m.summary)"
+    }
+  },
+  {
+    "id": "12-difference-in-differences:Two groups, two periods",
+    "title": "Two groups, two periods",
+    "category": "Difference-in-Differences",
+    "keywords": [
+      "did",
+      "2x2"
+    ],
+    "code": {
+      "stata": "* treat: 1 for the treated group. post: 1 after treatment.\nregress y i.treat##i.post, vce(cluster id)",
+      "r": "library(fixest)\n\n# treat: 1 for the treated group. post: 1 after treatment.\nm <- feols(y ~ treat * post, df, cluster = ~id)\nsummary(m)",
+      "python": "import pyfixest as pf\n\n# treat: 1 for the treated group. post: 1 after treatment.\nm = pf.feols(\"y ~ treat * post\", df, vcov={\"CRV1\": \"id\"})\nm.summary()"
+    }
+  },
+  {
+    "id": "12-difference-in-differences:Two-way fixed effects",
+    "title": "Two-way fixed effects",
+    "category": "Difference-in-Differences",
+    "keywords": [
+      "twfe",
+      "did",
+      "panel"
+    ],
+    "code": {
+      "stata": "* ssc install reghdfe\n* first_treat: first treated year, 0 if never treated\ngen treated_now = first_treat > 0 & year >= first_treat\nreghdfe y treated_now, absorb(id year) vce(cluster id)",
+      "r": "library(fixest)\n\n# first_treat: first treated year, 0 if never treated\ndf$treated_now <- as.integer(df$first_treat > 0 & df$year >= df$first_treat)\nm <- feols(y ~ treated_now | id + year, df, cluster = ~id)\nsummary(m)",
+      "python": "import pyfixest as pf\n\n# first_treat: first treated year, 0 if never treated\ndf[\"treated_now\"] = ((df[\"first_treat\"] > 0) & (df[\"year\"] >= df[\"first_treat\"])).astype(int)\nm = pf.feols(\"y ~ treated_now | id + year\", df, vcov={\"CRV1\": \"id\"})\nm.summary()"
+    }
+  },
+  {
+    "id": "12-difference-in-differences:Event study with plot",
+    "title": "Event study with plot",
+    "category": "Difference-in-Differences",
+    "keywords": [
+      "leads",
+      "lags",
+      "dynamic",
+      "pretrends"
+    ],
+    "code": {
+      "stata": "* ssc install reghdfe\n* ssc install coefplot\n* Event time, binned at -4 and +4. Never-treated units go in the base period, -1.\ngen rel = year - first_treat if first_treat > 0\nreplace rel = max(-4, min(4, rel)) if !missing(rel)\nreplace rel = -1 if first_treat == 0\ngen rel_pos = rel + 4\n\nreghdfe y ib3.rel_pos, absorb(id year) vce(cluster id)\ncoefplot, keep(*.rel_pos) omitted baselevels vertical yline(0) ///\n    rename(0.rel_pos = \"-4\" 1.rel_pos = \"-3\" 2.rel_pos = \"-2\" 3.rel_pos = \"-1\" ///\n           4.rel_pos = \"0\" 5.rel_pos = \"1\" 6.rel_pos = \"2\" 7.rel_pos = \"3\" 8.rel_pos = \"4\")",
+      "r": "library(fixest)\n\n# Event time, binned at -4 and +4. Never-treated units go in the base period, -1.\ndf$rel <- ifelse(df$first_treat > 0, pmin(pmax(df$year - df$first_treat, -4), 4), -1)\n\nes <- feols(y ~ i(rel, ref = -1) | id + year, df, cluster = ~id)\niplot(es, xlab = \"Periods since treatment\")",
+      "python": "import numpy as np\nimport pyfixest as pf\n\n# Event time, binned at -4 and +4. Never-treated units go in the base period, -1.\ndf[\"rel\"] = np.where(df[\"first_treat\"] > 0, (df[\"year\"] - df[\"first_treat\"]).clip(-4, 4), -1).astype(int)\n\nes = pf.feols(\"y ~ i(rel, ref=-1) | id + year\", df, vcov={\"CRV1\": \"id\"})\nes.summary()\nes.iplot()"
+    }
+  },
+  {
+    "id": "12-difference-in-differences:Joint test of pre-trends",
+    "title": "Joint test of pre-trends",
+    "category": "Difference-in-Differences",
+    "keywords": [
+      "parallel",
+      "trends",
+      "placebo",
+      "leads"
+    ],
+    "code": {
+      "stata": "* ssc install reghdfe\ngen rel = cond(first_treat == 0, -1, max(-4, min(4, year - first_treat)))\ngen rel_pos = rel + 4\nreghdfe y ib3.rel_pos, absorb(id year) vce(cluster id)\ntestparm i(0 1 2).rel_pos",
+      "r": "library(fixest)\n\ndf$rel <- ifelse(df$first_treat > 0, pmin(pmax(df$year - df$first_treat, -4), 4), -1)\nes <- feols(y ~ i(rel, ref = -1) | id + year, df, cluster = ~id)\nwald(es, keep = \"rel::-[234]\")",
+      "python": "import numpy as np\nimport pyfixest as pf\n\ndf[\"rel\"] = np.where(df[\"first_treat\"] > 0, (df[\"year\"] - df[\"first_treat\"]).clip(-4, 4), -1).astype(int)\nes = pf.feols(\"y ~ i(rel, ref=-1) | id + year\", df, vcov={\"CRV1\": \"id\"})\n\nnames = list(es.coef().index)\nleads = [i for i, name in enumerate(names) if name.endswith((\"::-4\", \"::-3\", \"::-2\"))]\nR = np.eye(len(names))[leads]\nprint(es.wald_test(R=R))"
+    }
+  },
+  {
+    "id": "12-difference-in-differences:Callaway and Sant'Anna",
+    "title": "Callaway and Sant'Anna",
+    "category": "Difference-in-Differences",
+    "keywords": [
+      "staggered",
+      "adoption",
+      "group-time",
+      "att"
+    ],
+    "code": {
+      "stata": "* ssc install csdid\n* ssc install drdid\ncsdid y, ivar(id) time(year) gvar(first_treat) notyet\nestat simple\nestat event\ncsdid_plot",
+      "r": "library(did)\n\nout <- att_gt(yname = \"y\", tname = \"year\", idname = \"id\", gname = \"first_treat\",\n              data = df, control_group = \"notyettreated\")\nsummary(aggte(out, type = \"simple\"))\nevent <- aggte(out, type = \"dynamic\")\nggdid(event)",
+      "python": "import pyfixest as pf\n\n# Gardner's two-stage estimator, a related fix for staggered timing (not Callaway-Sant'Anna itself)\nfit = pf.event_study(df, yname=\"y\", idname=\"id\", tname=\"year\", gname=\"first_treat\", estimator=\"did2s\")\nfit.summary()"
+    }
+  },
+  {
+    "id": "12-difference-in-differences:Sun and Abraham",
+    "title": "Sun and Abraham",
+    "category": "Difference-in-Differences",
+    "keywords": [
+      "staggered",
+      "interaction",
+      "weighted"
+    ],
+    "code": {
+      "stata": "* ssc install eventstudyinteract\n* ssc install avar\ngen rel = year - first_treat if first_treat > 0\ngen never = first_treat == 0\ngen cohort = first_treat if first_treat > 0\n\ngen lead4 = rel <= -4 & !missing(rel)\ngen lead3 = rel == -3\ngen lead2 = rel == -2\nforvalues k = 0/3 {\n    gen lag`k' = rel == `k'\n}\ngen lag4 = rel >= 4 & !missing(rel)\n\neventstudyinteract y lead4 lead3 lead2 lag0 lag1 lag2 lag3 lag4, ///\n    cohort(cohort) control_cohort(never) absorb(id year) vce(cluster id)",
+      "r": "library(fixest)\n\ndf$cohort <- ifelse(df$first_treat == 0, 10000, df$first_treat)   # never treated\nm <- feols(y ~ sunab(cohort, year) | id + year, df, cluster = ~id)\niplot(m)\nsummary(m, agg = \"att\")"
+    }
+  },
+  {
+    "id": "13-regression-discontinuity:RD plot",
+    "title": "RD plot",
+    "category": "Regression Discontinuity",
+    "keywords": [
+      "rdplot",
+      "binned",
+      "running",
+      "variable"
+    ],
+    "code": {
+      "stata": "* ssc install rdrobust\n* score: running variable, cutoff at 0\nrdplot y score, c(0)",
+      "r": "library(rdrobust)\n\n# score: running variable, cutoff at 0\nrdplot(y = df$y, x = df$score, c = 0)",
+      "python": "from rdrobust import rdplot\n\n# score: running variable, cutoff at 0\nrdplot(y=df[\"y\"], x=df[\"score\"], c=0)"
+    }
+  },
+  {
+    "id": "13-regression-discontinuity:Sharp regression discontinuity",
+    "title": "Sharp regression discontinuity",
+    "category": "Regression Discontinuity",
+    "keywords": [
+      "rdd",
+      "local",
+      "polynomial",
+      "bandwidth"
+    ],
+    "code": {
+      "stata": "* ssc install rdrobust\nrdrobust y score, c(0) p(1) kernel(triangular) all",
+      "r": "library(rdrobust)\n\nm <- rdrobust(y = df$y, x = df$score, c = 0, p = 1, kernel = \"triangular\")\nsummary(m, all = TRUE)",
+      "python": "from rdrobust import rdrobust\n\nm = rdrobust(y=df[\"y\"], x=df[\"score\"], c=0, p=1, kernel=\"triangular\", all=True)\nprint(m)"
+    }
+  },
+  {
+    "id": "13-regression-discontinuity:Fuzzy regression discontinuity",
+    "title": "Fuzzy regression discontinuity",
+    "category": "Regression Discontinuity",
+    "keywords": [
+      "rdd",
+      "compliance",
+      "instrument"
+    ],
+    "code": {
+      "stata": "* ssc install rdrobust\nrdrobust y score, c(0) fuzzy(d_rd) all",
+      "r": "library(rdrobust)\n\nm <- rdrobust(y = df$y, x = df$score, c = 0, fuzzy = df$d_rd)\nsummary(m, all = TRUE)",
+      "python": "from rdrobust import rdrobust\n\nm = rdrobust(y=df[\"y\"], x=df[\"score\"], c=0, fuzzy=df[\"d_rd\"], all=True)\nprint(m)"
+    }
+  },
+  {
+    "id": "13-regression-discontinuity:Manipulation (density) test",
+    "title": "Manipulation (density) test",
+    "category": "Regression Discontinuity",
+    "keywords": [
+      "mccrary",
+      "sorting",
+      "rddensity"
+    ],
+    "code": {
+      "stata": "* Install from the authors (the SSC copy is missing a file):\n* net install lpdensity, from(\"https://raw.githubusercontent.com/nppackages/lpdensity/main/stata\") replace\n* net install rddensity, from(\"https://raw.githubusercontent.com/rdpackages/rddensity/main/stata\") replace\nrddensity score, c(0) plot",
+      "r": "library(rddensity)\n\ntest <- rddensity(df$score, c = 0)\nsummary(test)",
+      "python": "from rddensity import rddensity\n\ntest = rddensity(df[\"score\"], c=0)\nprint(test.test)     # p_jk is the robust p-value"
+    }
+  },
+  {
+    "id": "13-regression-discontinuity:Bandwidth sensitivity",
+    "title": "Bandwidth sensitivity",
+    "category": "Regression Discontinuity",
+    "keywords": [
+      "robustness",
+      "half",
+      "double"
+    ],
+    "code": {
+      "stata": "* ssc install rdrobust\nrdbwselect y score, c(0)\nrdrobust y score, c(0)\nlocal h = e(h_l)\n\nforeach m in 0.5 0.75 1 1.5 2 {\n    quietly rdrobust y score, c(0) h(`=`m' * `h'')\n    display \"h x `m':  estimate = \" %7.3f e(tau_cl) \"  robust p = \" %5.3f e(pv_rb)\n}",
+      "r": "library(rdrobust)\n\nh <- rdbwselect(df$y, df$score, c = 0)$bws[1, 1]\nfor (m in c(0.5, 0.75, 1, 1.5, 2)) {\n  fit <- rdrobust(df$y, df$score, c = 0, h = m * h)\n  cat(sprintf(\"h x %.2f: estimate = %.3f, robust p = %.3f\\n\", m, fit$coef[1], fit$pv[3]))\n}",
+      "python": "from rdrobust import rdbwselect, rdrobust\n\nh = rdbwselect(df[\"y\"], df[\"score\"], c=0).bws.iloc[0, 0]\nfor m in [0.5, 0.75, 1, 1.5, 2]:\n    fit = rdrobust(df[\"y\"], df[\"score\"], c=0, h=m * h)\n    print(f\"h x {m}: estimate = {fit.coef.iloc[0, 0]:.3f}, robust p = {fit.pv.iloc[2, 0]:.3f}\")"
+    }
+  },
+  {
+    "id": "13-regression-discontinuity:Covariate balance and placebo cutoffs",
+    "title": "Covariate balance and placebo cutoffs",
+    "category": "Regression Discontinuity",
+    "keywords": [
+      "falsification",
+      "predetermined"
+    ],
+    "code": {
+      "stata": "* ssc install rdrobust\nforeach v of varlist x1 x2 {\n    rdrobust `v' score, c(0)\n}\n\n* Placebo cutoff using only one side of the true cutoff\nrdrobust y score if score > 0, c(0.5)",
+      "r": "library(rdrobust)\n\nfor (v in c(\"x1\", \"x2\")) summary(rdrobust(df[[v]], df$score, c = 0))\n\n# Placebo cutoff using only one side of the true cutoff\nright <- df[df$score > 0, ]\nsummary(rdrobust(right$y, right$score, c = 0.5))",
+      "python": "from rdrobust import rdrobust\n\nfor v in [\"x1\", \"x2\"]:\n    print(rdrobust(df[v], df[\"score\"], c=0))\n\n# Placebo cutoff using only one side of the true cutoff\nright = df[df[\"score\"] > 0]\nprint(rdrobust(right[\"y\"], right[\"score\"], c=0.5))"
+    }
+  },
+  {
+    "id": "14-matching-weighting:Propensity score and overlap",
+    "title": "Propensity score and overlap",
+    "category": "Matching and Weighting",
+    "keywords": [
+      "common",
+      "support",
+      "logit"
+    ],
+    "code": {
+      "stata": "logit d x1 x2 x3\npredict pscore, pr\n\ntwoway (kdensity pscore if d == 1) (kdensity pscore if d == 0), ///\n    legend(order(1 \"Treated\" 2 \"Control\"))",
+      "r": "library(ggplot2)\n\ndf$pscore <- fitted(glm(d ~ x1 + x2 + x3, data = df, family = binomial))\nggplot(df, aes(pscore, fill = factor(d))) + geom_density(alpha = 0.4)",
+      "python": "import matplotlib.pyplot as plt\nimport statsmodels.formula.api as smf\n\ndf[\"pscore\"] = smf.logit(\"d ~ x1 + x2 + x3\", df).fit(disp=False).predict(df)\nfor value, group in df.groupby(\"d\"):\n    plt.hist(group[\"pscore\"], bins=30, alpha=0.5, density=True, label=f\"d = {value}\")\nplt.legend()\nplt.show()"
+    }
+  },
+  {
+    "id": "14-matching-weighting:Nearest-neighbor propensity score matching",
+    "title": "Nearest-neighbor propensity score matching",
+    "category": "Matching and Weighting",
+    "keywords": [
+      "psm",
+      "att",
+      "matchit"
+    ],
+    "code": {
+      "stata": "teffects psmatch (y) (d x1 x2 x3), atet\ntebalance summarize",
+      "r": "library(MatchIt)\nlibrary(marginaleffects)\n\nmatch <- matchit(d ~ x1 + x2 + x3, data = df, method = \"nearest\", distance = \"glm\", replace = TRUE)\nsummary(match)\nmatched <- match.data(match)\n\nfit <- lm(y ~ d * (x1 + x2 + x3), data = matched, weights = weights)\navg_comparisons(fit, variables = \"d\", vcov = \"HC3\", newdata = subset(matched, d == 1), wts = \"weights\")",
+      "python": "import numpy as np\nimport statsmodels.formula.api as smf\nfrom sklearn.neighbors import NearestNeighbors\n\n# ATT with one neighbor, with replacement. Bootstrap is not valid for matching standard errors.\ndf[\"pscore\"] = smf.logit(\"d ~ x1 + x2 + x3\", df).fit(disp=False).predict(df)\ntreated, control = df[df[\"d\"] == 1], df[df[\"d\"] == 0]\nnn = NearestNeighbors(n_neighbors=1).fit(control[[\"pscore\"]])\n_, index = nn.kneighbors(treated[[\"pscore\"]])\natt = np.mean(treated[\"y\"].to_numpy() - control[\"y\"].to_numpy()[index[:, 0]])\nprint(\"ATT:\", att)"
+    }
+  },
+  {
+    "id": "14-matching-weighting:Inverse probability weighting",
+    "title": "Inverse probability weighting",
+    "category": "Matching and Weighting",
+    "keywords": [
+      "ipw",
+      "ate",
+      "att"
+    ],
+    "code": {
+      "stata": "teffects ipw (y) (d x1 x2 x3), ate\nteffects ipw (y) (d x1 x2 x3), atet",
+      "r": "library(WeightIt)\n\nw_ate <- weightit(d ~ x1 + x2 + x3, data = df, method = \"glm\", estimand = \"ATE\")\nfit <- lm_weightit(y ~ d, data = df, weightit = w_ate)\nsummary(fit)",
+      "python": "import numpy as np\nimport statsmodels.formula.api as smf\n\np = smf.logit(\"d ~ x1 + x2 + x3\", df).fit(disp=False).predict(df)\ntreated = np.sum(df[\"d\"] * df[\"y\"] / p) / np.sum(df[\"d\"] / p)\ncontrol = np.sum((1 - df[\"d\"]) * df[\"y\"] / (1 - p)) / np.sum((1 - df[\"d\"]) / (1 - p))\nprint(\"ATE:\", treated - control)"
+    }
+  },
+  {
+    "id": "14-matching-weighting:Doubly robust (AIPW)",
+    "title": "Doubly robust (AIPW)",
+    "category": "Matching and Weighting",
+    "keywords": [
+      "augmented",
+      "ipw",
+      "regression",
+      "adjustment"
+    ],
+    "code": {
+      "stata": "teffects aipw (y x1 x2 x3) (d x1 x2 x3), ate\nteffects ipwra (y x1 x2 x3) (d x1 x2 x3), atet",
+      "r": "p <- fitted(glm(d ~ x1 + x2 + x3, data = df, family = binomial))\nmu1 <- predict(lm(y ~ x1 + x2 + x3, data = df, subset = d == 1), newdata = df)\nmu0 <- predict(lm(y ~ x1 + x2 + x3, data = df, subset = d == 0), newdata = df)\n\nscore <- mu1 - mu0 + df$d * (df$y - mu1) / p - (1 - df$d) * (df$y - mu0) / (1 - p)\nc(ate = mean(score), se = sd(score) / sqrt(length(score)))",
+      "python": "import numpy as np\nimport statsmodels.formula.api as smf\n\np = smf.logit(\"d ~ x1 + x2 + x3\", df).fit(disp=False).predict(df)\nmu1 = smf.ols(\"y ~ x1 + x2 + x3\", df[df[\"d\"] == 1]).fit().predict(df)\nmu0 = smf.ols(\"y ~ x1 + x2 + x3\", df[df[\"d\"] == 0]).fit().predict(df)\n\nscore = mu1 - mu0 + df[\"d\"] * (df[\"y\"] - mu1) / p - (1 - df[\"d\"]) * (df[\"y\"] - mu0) / (1 - p)\nprint(\"ATE:\", score.mean(), \"se:\", score.std() / np.sqrt(len(score)))"
+    }
+  },
+  {
+    "id": "14-matching-weighting:Balance after weighting",
+    "title": "Balance after weighting",
+    "category": "Matching and Weighting",
+    "keywords": [
+      "standardized",
+      "mean",
+      "difference",
+      "cobalt"
+    ],
+    "code": {
+      "stata": "teffects ipw (y) (d x1 x2 x3)\ntebalance summarize",
+      "r": "library(WeightIt)\nlibrary(cobalt)\n\nw_ate <- weightit(d ~ x1 + x2 + x3, data = df, method = \"glm\", estimand = \"ATE\")\nbal.tab(w_ate, un = TRUE, thresholds = c(m = 0.1))\nlove.plot(w_ate)",
+      "python": "import numpy as np\nimport statsmodels.formula.api as smf\n\np = smf.logit(\"d ~ x1 + x2 + x3\", df).fit(disp=False).predict(df)\nw = np.where(df[\"d\"] == 1, 1 / p, 1 / (1 - p))\nfor v in [\"x1\", \"x2\", \"x3\"]:\n    t, c = df[\"d\"] == 1, df[\"d\"] == 0\n    pooled = np.sqrt((df.loc[t, v].var() + df.loc[c, v].var()) / 2)\n    raw = (df.loc[t, v].mean() - df.loc[c, v].mean()) / pooled\n    weighted = (np.average(df.loc[t, v], weights=w[t]) - np.average(df.loc[c, v], weights=w[c])) / pooled\n    print(f\"{v}: raw {raw:.3f}, weighted {weighted:.3f}\")"
+    }
+  },
+  {
+    "id": "15-synthetic-control:Synthetic control",
+    "title": "Synthetic control",
+    "category": "Synthetic Control",
+    "keywords": [
+      "abadie",
+      "donor",
+      "pool",
+      "comparative",
+      "case",
+      "study"
+    ],
+    "code": {
+      "stata": "* ssc install synth\n* Unit 1 is treated from 2008. Needs a balanced panel.\ntsset id year\nsynth y x1 y(2001) y(2004) y(2007), trunit(1) trperiod(2008) figure",
+      "r": "library(Synth)\n\n# Unit 1 is treated from 2008. Needs a balanced panel and a numeric id.\nprep <- dataprep(\n  foo = as.data.frame(df), predictors = \"x1\",\n  special.predictors = list(list(\"y\", 2001, \"mean\"), list(\"y\", 2004, \"mean\"), list(\"y\", 2007, \"mean\")),\n  dependent = \"y\", unit.variable = \"id\", time.variable = \"year\",\n  treatment.identifier = 1, controls.identifier = setdiff(unique(df$id), 1),\n  time.predictors.prior = 2001:2007, time.optimize.ssr = 2001:2007, time.plot = sort(unique(df$year))\n)\nfit <- synth(prep)\npath.plot(fit, prep, tr.intake = 2008)\ngaps.plot(fit, prep, tr.intake = 2008)",
+      "python": "import numpy as np\nfrom scipy.optimize import minimize\n\n# Unit 1 is treated from 2008. Weights match pre-treatment outcomes only.\nwide = df.pivot(index=\"year\", columns=\"id\", values=\"y\")\npre = wide.index < 2008\ntarget, donors = wide[1], wide.drop(columns=1)\n\nn = donors.shape[1]\nresult = minimize(\n    lambda w: np.sum((target[pre] - donors[pre] @ w) ** 2),\n    x0=np.full(n, 1 / n),\n    bounds=[(0, 1)] * n,\n    constraints={\"type\": \"eq\", \"fun\": lambda w: w.sum() - 1},\n    method=\"SLSQP\",\n)\ngap = target - donors @ result.x\nprint(gap)"
+    }
+  },
+  {
+    "id": "15-synthetic-control:Synthetic difference-in-differences",
+    "title": "Synthetic difference-in-differences",
+    "category": "Synthetic Control",
+    "keywords": [
+      "sdid",
+      "arkhangelsky"
+    ],
+    "code": {
+      "stata": "* ssc install sdid\n* treated_sc: 1 for the treated unit in treated years. Needs a balanced panel and 2+ treated units for bootstrap.\nsdid y id year treated_sc, vce(placebo) reps(100) graph"
+    }
+  },
+  {
+    "id": "16-time-series:Declare a time series",
+    "title": "Declare a time series",
+    "category": "Time Series",
+    "keywords": [
+      "tsset",
+      "date",
+      "monthly",
+      "lags"
+    ],
+    "code": {
+      "stata": "* date: a daily date holding one observation per month\ngen ym = mofd(date)\nformat ym %tm\ntsset ym\n\ngen y_lag = L.y\ngen y_diff = D.y\ntsline y",
+      "r": "y_ts <- ts(df$y, start = c(2000, 1), frequency = 12)\ndf$y_lag <- c(NA, head(df$y, -1))\ndf$y_diff <- c(NA, diff(df$y))\nplot(y_ts)",
+      "python": "import matplotlib.pyplot as plt\nimport pandas as pd\n\ndf[\"date\"] = pd.to_datetime(df[\"date\"])\ndf = df.set_index(\"date\").asfreq(\"MS\")\ndf[\"y_lag\"] = df[\"y\"].shift(1)\ndf[\"y_diff\"] = df[\"y\"].diff()\ndf[\"y\"].plot()\nplt.show()"
+    }
+  },
+  {
+    "id": "16-time-series:Unit root tests",
+    "title": "Unit root tests",
+    "category": "Time Series",
+    "keywords": [
+      "adf",
+      "dickey",
+      "fuller",
+      "kpss",
+      "phillips",
+      "perron",
+      "stationarity"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\ndfuller y, lags(4) trend\npperron y\ndfgls y, maxlag(8)",
+      "r": "library(tseries)\n\nadf.test(df$y)\npp.test(df$y)\nkpss.test(df$y)",
+      "python": "from statsmodels.tsa.stattools import adfuller, kpss\n\nstat, p, *_ = adfuller(df[\"y\"], regression=\"ct\", autolag=\"AIC\")\nprint(\"ADF:\", stat, \"p:\", p)\nstat, p, *_ = kpss(df[\"y\"], regression=\"c\", nlags=\"auto\")\nprint(\"KPSS:\", stat, \"p:\", p)"
+    }
+  },
+  {
+    "id": "16-time-series:Autocorrelation",
+    "title": "Autocorrelation",
+    "category": "Time Series",
+    "keywords": [
+      "acf",
+      "pacf",
+      "correlogram",
+      "ljung",
+      "box"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\nac y\npac y\nwntestq y, lags(12)",
+      "r": "acf(df$y)\npacf(df$y)\nBox.test(df$y, lag = 12, type = \"Ljung-Box\")",
+      "python": "import matplotlib.pyplot as plt\nfrom statsmodels.graphics.tsaplots import plot_acf, plot_pacf\nfrom statsmodels.stats.diagnostic import acorr_ljungbox\n\nplot_acf(df[\"y\"])\nplot_pacf(df[\"y\"])\nplt.show()\nprint(acorr_ljungbox(df[\"y\"], lags=[12]))"
+    }
+  },
+  {
+    "id": "16-time-series:ARIMA and forecasts",
+    "title": "ARIMA and forecasts",
+    "category": "Time Series",
+    "keywords": [
+      "arma",
+      "box",
+      "jenkins",
+      "forecast"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\narima y, arima(1,0,1)\nestat ic\n\nlocal last = _N\ntsappend, add(12)\npredict y_fc, y dynamic(`=`last' + 1')",
+      "r": "library(forecast)\n\nm <- auto.arima(df$y)\nsummary(m)\nfc <- forecast(m, h = 12)\nplot(fc)",
+      "python": "from statsmodels.tsa.arima.model import ARIMA\n\nm = ARIMA(df[\"y\"], order=(1, 0, 1)).fit()\nprint(m.summary())\nprint(m.get_forecast(steps=12).summary_frame())"
+    }
+  },
+  {
+    "id": "16-time-series:Newey-West standard errors",
+    "title": "Newey-West standard errors",
+    "category": "Time Series",
+    "keywords": [
+      "hac",
+      "autocorrelation",
+      "heteroskedasticity"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\nnewey y x, lag(4)",
+      "r": "library(sandwich)\nlibrary(lmtest)\n\nm <- lm(y ~ x, df)\ncoeftest(m, vcov = NeweyWest(m, lag = 4, prewhite = FALSE))",
+      "python": "import statsmodels.formula.api as smf\n\nm = smf.ols(\"y ~ x\", df).fit(cov_type=\"HAC\", cov_kwds={\"maxlags\": 4})\nprint(m.summary())"
+    }
+  },
+  {
+    "id": "16-time-series:Vector autoregression",
+    "title": "Vector autoregression",
+    "category": "Time Series",
+    "keywords": [
+      "var",
+      "lag",
+      "selection",
+      "stability"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\nvarsoc y x z, maxlag(8)\nvar y x z, lags(1/2)\nvarstable",
+      "r": "library(vars)\n\ndata <- df[, c(\"y\", \"x\", \"z\")]\nVARselect(data, lag.max = 8)$selection\nm <- VAR(data, p = 2, type = \"const\")\nsummary(m)\nroots(m)",
+      "python": "from statsmodels.tsa.api import VAR\n\nmodel = VAR(df[[\"y\", \"x\", \"z\"]])\nprint(model.select_order(8).summary())\nm = model.fit(2)\nprint(m.summary())\nprint(m.is_stable())"
+    }
+  },
+  {
+    "id": "16-time-series:Granger causality",
+    "title": "Granger causality",
+    "category": "Time Series",
+    "keywords": [
+      "predictive",
+      "causality"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\nvar y x, lags(1/2)\nvargranger",
+      "r": "library(lmtest)\n\ngrangertest(y ~ x, order = 2, data = df)",
+      "python": "from statsmodels.tsa.api import VAR\n\nm = VAR(df[[\"y\", \"x\"]]).fit(2)\nprint(m.test_causality(\"y\", [\"x\"], kind=\"f\").summary())"
+    }
+  },
+  {
+    "id": "16-time-series:Impulse response functions",
+    "title": "Impulse response functions",
+    "category": "Time Series",
+    "keywords": [
+      "irf",
+      "orthogonalized",
+      "cholesky",
+      "shock"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\nvar y x z, lags(1/2)\nirf create model1, set(myirf, replace) step(12)\nirf graph oirf, impulse(x) response(y)",
+      "r": "library(vars)\n\nm <- VAR(df[, c(\"y\", \"x\", \"z\")], p = 2, type = \"const\")\nresponse <- irf(m, impulse = \"x\", response = \"y\", n.ahead = 12, ortho = TRUE, boot = TRUE, runs = 200)\nplot(response)",
+      "python": "import matplotlib.pyplot as plt\nfrom statsmodels.tsa.api import VAR\n\nm = VAR(df[[\"y\", \"x\", \"z\"]]).fit(2)\nm.irf(12).plot(orth=True, impulse=\"x\", response=\"y\")\nplt.show()"
+    }
+  },
+  {
+    "id": "16-time-series:Local projections",
+    "title": "Local projections",
+    "category": "Time Series",
+    "keywords": [
+      "jorda",
+      "impulse",
+      "response",
+      "horizon"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\ngen horizon = _n - 1 if _n <= 13\ngen beta = .\ngen se = .\n\nforvalues h = 0/12 {\n    quietly newey F`h'.y x L(1/2).y L(1/2).x, lag(`=`h' + 1')\n    replace beta = _b[x] if horizon == `h'\n    replace se = _se[x] if horizon == `h'\n}\n\ngen lo = beta - 1.96 * se\ngen hi = beta + 1.96 * se\ntwoway (rarea lo hi horizon, color(gs13)) (line beta horizon), yline(0) legend(off)",
+      "r": "library(sandwich)\n\nhorizons <- 0:12\nlag_k <- function(v, k) c(rep(NA, k), head(v, -k))\ndata <- data.frame(x = df$x, y1 = lag_k(df$y, 1), y2 = lag_k(df$y, 2),\n                   x1 = lag_k(df$x, 1), x2 = lag_k(df$x, 2))\n\nresults <- sapply(horizons, function(h) {\n  data$lead <- c(df$y[(1 + h):nrow(df)], rep(NA, h))\n  m <- lm(lead ~ x + y1 + y2 + x1 + x2, data)\n  c(beta = coef(m)[[\"x\"]], se = sqrt(NeweyWest(m, lag = h + 1, prewhite = FALSE)[\"x\", \"x\"]))\n})\n\nmatplot(horizons, cbind(results[\"beta\", ], results[\"beta\", ] - 1.96 * results[\"se\", ],\n        results[\"beta\", ] + 1.96 * results[\"se\", ]), type = \"l\", lty = c(1, 2, 2), col = 1,\n        xlab = \"Horizon\", ylab = \"Response\")\nabline(h = 0)",
+      "python": "import matplotlib.pyplot as plt\nimport numpy as np\nimport statsmodels.api as sm\n\nX = sm.add_constant(df[[\"x\"]].assign(\n    y1=df[\"y\"].shift(1), y2=df[\"y\"].shift(2), x1=df[\"x\"].shift(1), x2=df[\"x\"].shift(2)))\n\nbeta, se = [], []\nfor h in range(13):\n    data = X.assign(lead=df[\"y\"].shift(-h)).dropna()\n    m = sm.OLS(data[\"lead\"], data.drop(columns=\"lead\")).fit(cov_type=\"HAC\", cov_kwds={\"maxlags\": h + 1})\n    beta.append(m.params[\"x\"])\n    se.append(m.bse[\"x\"])\n\nbeta, se, horizon = np.array(beta), np.array(se), np.arange(13)\nplt.fill_between(horizon, beta - 1.96 * se, beta + 1.96 * se, alpha=0.3)\nplt.plot(horizon, beta)\nplt.axhline(0, color=\"black\")\nplt.show()"
+    }
+  },
+  {
+    "id": "16-time-series:Hodrick-Prescott filter",
+    "title": "Hodrick-Prescott filter",
+    "category": "Time Series",
+    "keywords": [
+      "detrend",
+      "cycle",
+      "trend",
+      "hp"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\ntsfilter hp y_cycle = y, smooth(129600) trend(y_trend)",
+      "r": "library(mFilter)\n\n# 129600 for monthly data, 1600 for quarterly, 6.25 for annual\nhp <- hpfilter(df$y, freq = 129600, type = \"lambda\")\ndf$y_trend <- as.numeric(hp$trend)\ndf$y_cycle <- as.numeric(hp$cycle)",
+      "python": "from statsmodels.tsa.filters.hp_filter import hpfilter\n\n# 129600 for monthly data, 1600 for quarterly, 6.25 for annual\ndf[\"y_cycle\"], df[\"y_trend\"] = hpfilter(df[\"y\"], lamb=129600)"
+    }
+  },
+  {
+    "id": "16-time-series:GARCH volatility",
+    "title": "GARCH volatility",
+    "category": "Time Series",
+    "keywords": [
+      "arch",
+      "conditional",
+      "variance",
+      "finance"
+    ],
+    "code": {
+      "stata": "gen t = _n\ntsset t\narch y, arch(1) garch(1)\npredict cond_var, variance",
+      "r": "library(rugarch)\n\nspec <- ugarchspec(variance.model = list(model = \"sGARCH\", garchOrder = c(1, 1)),\n                   mean.model = list(armaOrder = c(0, 0), include.mean = TRUE))\nm <- ugarchfit(spec, df$y)\nm\ndf$cond_vol <- as.numeric(sigma(m))",
+      "python": "from arch import arch_model\n\nm = arch_model(df[\"y\"], mean=\"Constant\", vol=\"GARCH\", p=1, q=1).fit(disp=\"off\")\nprint(m.summary())\ndf[\"cond_vol\"] = m.conditional_volatility"
+    }
+  },
+  {
+    "id": "17-machine-learning:Train and test split",
+    "title": "Train and test split",
+    "category": "Machine Learning",
+    "keywords": [
+      "holdout",
+      "sample",
+      "out-of-sample",
+      "rmse"
+    ],
+    "code": {
+      "stata": "set seed 12345\ngen train = runiform() < 0.8\n\nregress y x1 x2 x3 if train\npredict yhat\ngen sqerr = (y - yhat)^2\nquietly summarize sqerr if !train\ndisplay \"Test RMSE: \" sqrt(r(mean))",
+      "r": "set.seed(12345)\ntrain <- runif(nrow(df)) < 0.8\n\nm <- lm(y ~ x1 + x2 + x3, data = df[train, ])\npred <- predict(m, df[!train, ])\nsqrt(mean((df$y[!train] - pred)^2, na.rm = TRUE))",
+      "python": "from sklearn.linear_model import LinearRegression\nfrom sklearn.metrics import mean_squared_error\nfrom sklearn.model_selection import train_test_split\n\nX_train, X_test, y_train, y_test = train_test_split(df[[\"x1\", \"x2\", \"x3\"]], df[\"y\"], test_size=0.2, random_state=1)\nm = LinearRegression().fit(X_train, y_train)\nprint(\"Test RMSE:\", mean_squared_error(y_test, m.predict(X_test)) ** 0.5)"
+    }
+  },
+  {
+    "id": "17-machine-learning:Lasso with cross-validation",
+    "title": "Lasso with cross-validation",
+    "category": "Machine Learning",
+    "keywords": [
+      "regularization",
+      "variable",
+      "selection",
+      "penalty"
+    ],
+    "code": {
+      "stata": "lasso linear y x1 x2 x3 z z2, selection(cv) rseed(12345)\nlassocoef, display(coef, postselection)\ncvplot",
+      "r": "library(glmnet)\n\nset.seed(12345)\nX <- as.matrix(df[, c(\"x1\", \"x2\", \"x3\", \"z\", \"z2\")])\ncv <- cv.glmnet(X, df$y, alpha = 1, nfolds = 10)\nplot(cv)\ncoef(cv, s = \"lambda.min\")",
+      "python": "from sklearn.linear_model import LassoCV\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\n\ncols = [\"x1\", \"x2\", \"x3\", \"z\", \"z2\"]\nmodel = make_pipeline(StandardScaler(), LassoCV(cv=10, random_state=1)).fit(df[cols], df[\"y\"])\nprint(dict(zip(cols, model[-1].coef_.round(4))))"
+    }
+  },
+  {
+    "id": "17-machine-learning:Ridge and elastic net",
+    "title": "Ridge and elastic net",
+    "category": "Machine Learning",
+    "keywords": [
+      "regularization",
+      "shrinkage"
+    ],
+    "code": {
+      "stata": "elasticnet linear y x1 x2 x3 z z2, selection(cv) alphas(0 0.5 1) rseed(12345)\nlassoknots",
+      "r": "library(glmnet)\n\nset.seed(12345)\nX <- as.matrix(df[, c(\"x1\", \"x2\", \"x3\", \"z\", \"z2\")])\nridge <- cv.glmnet(X, df$y, alpha = 0)\nenet <- cv.glmnet(X, df$y, alpha = 0.5)\ncoef(ridge, s = \"lambda.min\")\ncoef(enet, s = \"lambda.min\")",
+      "python": "import numpy as np\nfrom sklearn.linear_model import ElasticNetCV, RidgeCV\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\n\nX, y = df[[\"x1\", \"x2\", \"x3\", \"z\", \"z2\"]], df[\"y\"]\nridge = make_pipeline(StandardScaler(), RidgeCV(alphas=np.logspace(-3, 3, 50))).fit(X, y)\nenet = make_pipeline(StandardScaler(), ElasticNetCV(l1_ratio=0.5, cv=10)).fit(X, y)\nprint(ridge[-1].coef_, enet[-1].coef_)"
+    }
+  },
+  {
+    "id": "17-machine-learning:Random forest",
+    "title": "Random forest",
+    "category": "Machine Learning",
+    "keywords": [
+      "trees",
+      "ensemble",
+      "importance"
+    ],
+    "code": {
+      "python": "from sklearn.ensemble import RandomForestRegressor\nfrom sklearn.model_selection import cross_val_score\n\ncols = [\"x1\", \"x2\", \"x3\", \"z\"]\nforest = RandomForestRegressor(n_estimators=500, min_samples_leaf=5, random_state=1)\nprint(cross_val_score(forest, df[cols], df[\"y\"], cv=5, scoring=\"r2\").mean())\nforest.fit(df[cols], df[\"y\"])\nprint(dict(zip(cols, forest.feature_importances_.round(3))))",
+      "r": "library(ranger)\n\nforest <- ranger(y ~ x1 + x2 + x3 + z, data = df, num.trees = 500, min.node.size = 5,\n                 importance = \"permutation\", seed = 1)\nforest$r.squared\nimportance(forest)"
+    }
+  },
+  {
+    "id": "17-machine-learning:k-fold cross-validation",
+    "title": "k-fold cross-validation",
+    "category": "Machine Learning",
+    "keywords": [
+      "cv",
+      "model",
+      "comparison",
+      "mse"
+    ],
+    "code": {
+      "stata": "set seed 12345\ngen u = runiform()\nsort u\ngen fold = mod(_n, 5) + 1\ngen sqerr = .\n\nforvalues k = 1/5 {\n    quietly regress y x1 x2 x3 if fold != `k'\n    quietly predict yhat if fold == `k'\n    quietly replace sqerr = (y - yhat)^2 if fold == `k'\n    drop yhat\n}\nsummarize sqerr\ndisplay \"CV RMSE: \" sqrt(r(mean))",
+      "r": "set.seed(12345)\nfold <- sample(rep(1:5, length.out = nrow(df)))\n\nerrors <- unlist(lapply(1:5, function(k) {\n  m <- lm(y ~ x1 + x2 + x3, data = df[fold != k, ])\n  df$y[fold == k] - predict(m, df[fold == k, ])\n}))\nsqrt(mean(errors^2, na.rm = TRUE))",
+      "python": "from sklearn.linear_model import LinearRegression\nfrom sklearn.model_selection import KFold, cross_val_score\n\nfolds = KFold(n_splits=5, shuffle=True, random_state=1)\nscores = cross_val_score(LinearRegression(), df[[\"x1\", \"x2\", \"x3\"]], df[\"y\"],\n                         cv=folds, scoring=\"neg_mean_squared_error\")\nprint(\"CV RMSE:\", (-scores.mean()) ** 0.5)"
+    }
+  },
+  {
+    "id": "17-machine-learning:Double machine learning",
+    "title": "Double machine learning",
+    "category": "Machine Learning",
+    "keywords": [
+      "dml",
+      "partially",
+      "linear",
+      "post-double",
+      "selection"
+    ],
+    "code": {
+      "stata": "* Lasso-based partialling-out for a partially linear model\nporegress y d, controls(x1 x2 x3 z2) selection(cv) rseed(12345)",
+      "r": "library(DoubleML)\nlibrary(mlr3)\nlibrary(mlr3learners)\n\nset.seed(12345)\ndata <- double_ml_data_from_data_frame(as.data.frame(df[, c(\"y\", \"d\", \"x1\", \"x2\", \"x3\")]),\n                                       y_col = \"y\", d_cols = \"d\")\nlearner <- lrn(\"regr.ranger\", num.trees = 200)\nm <- DoubleMLPLR$new(data, ml_l = learner$clone(), ml_m = learner$clone(), n_folds = 5)\nm$fit()\nm$summary()",
+      "python": "import doubleml as dml\nfrom sklearn.ensemble import RandomForestRegressor\n\ndata = dml.DoubleMLData(df[[\"y\", \"d\", \"x1\", \"x2\", \"x3\"]], y_col=\"y\", d_cols=\"d\")\nlearner = RandomForestRegressor(n_estimators=200, min_samples_leaf=5, random_state=1)\nm = dml.DoubleMLPLR(data, ml_l=learner, ml_m=learner, n_folds=5).fit()\nprint(m.summary)"
+    }
+  },
+  {
+    "id": "18-inference-simulation:Bootstrap a statistic",
+    "title": "Bootstrap a statistic",
+    "category": "Inference and Simulation",
+    "keywords": [
+      "resampling",
+      "standard",
+      "error",
+      "cluster"
+    ],
+    "code": {
+      "stata": "bootstrap _b[x1], reps(500) seed(12345): regress y x1 x2\n\n* Resample whole clusters\nbootstrap _b[x1], reps(500) seed(12345) cluster(g): regress y x1 x2",
+      "r": "library(boot)\n\nset.seed(12345)\ncoef_x1 <- function(data, i) coef(lm(y ~ x1 + x2, data = data[i, ]))[[\"x1\"]]\nb <- boot(df, coef_x1, R = 500)\nb\nboot.ci(b, type = \"perc\")",
+      "python": "import numpy as np\nimport statsmodels.formula.api as smf\n\nrng = np.random.default_rng(12345)\ndraws = [\n    smf.ols(\"y ~ x1 + x2\", df.sample(len(df), replace=True, random_state=rng)).fit().params[\"x1\"]\n    for _ in range(500)\n]\nprint(\"se:\", np.std(draws, ddof=1))\nprint(\"95% CI:\", np.percentile(draws, [2.5, 97.5]))"
+    }
+  },
+  {
+    "id": "18-inference-simulation:Wild cluster bootstrap",
+    "title": "Wild cluster bootstrap",
+    "category": "Inference and Simulation",
+    "keywords": [
+      "few",
+      "clusters",
+      "boottest"
+    ],
+    "code": {
+      "stata": "* ssc install boottest\n* If Stata says the library is too new for your version, update Stata.\nregress y x1 x2, vce(cluster g)\nboottest x1, reps(999) seed(12345)",
+      "python": "import pyfixest as pf\n\n# pip install wildboottest\nm = pf.feols(\"y ~ x1 + x2\", df, vcov={\"CRV1\": \"g\"})\nprint(m.wildboottest(param=\"x1\", reps=999, seed=12345))"
+    }
+  },
+  {
+    "id": "18-inference-simulation:Permutation (randomization inference) test",
+    "title": "Permutation (randomization inference) test",
+    "category": "Inference and Simulation",
+    "keywords": [
+      "exact",
+      "placebo",
+      "fisher"
+    ],
+    "code": {
+      "stata": "permute d diff = _b[d], reps(1000) seed(12345): regress y d",
+      "r": "set.seed(12345)\ndiff_means <- function(d) mean(df$y[d == 1]) - mean(df$y[d == 0])\n\nobserved <- diff_means(df$d)\ndraws <- replicate(1000, diff_means(sample(df$d)))\n(1 + sum(abs(draws) >= abs(observed))) / (1 + length(draws))",
+      "python": "import numpy as np\n\nrng = np.random.default_rng(12345)\ny, d = df[\"y\"].to_numpy(), df[\"d\"].to_numpy()\n\ndef diff_means(assignment):\n    return y[assignment == 1].mean() - y[assignment == 0].mean()\n\nobserved = diff_means(d)\ndraws = np.array([diff_means(rng.permutation(d)) for _ in range(1000)])\nprint(\"p:\", (1 + np.sum(np.abs(draws) >= abs(observed))) / (1 + len(draws)))"
+    }
+  },
+  {
+    "id": "18-inference-simulation:Monte Carlo simulation",
+    "title": "Monte Carlo simulation",
+    "category": "Inference and Simulation",
+    "keywords": [
+      "simulate",
+      "dgp",
+      "bias",
+      "coverage"
+    ],
+    "code": {
+      "stata": "capture program drop one_draw\nprogram define one_draw, rclass\n    clear\n    set obs 200\n    gen x = rnormal()\n    gen y = 1 + 0.5 * x + rnormal()\n    regress y x, vce(robust)\n    return scalar b = _b[x]\n    return scalar covered = abs(_b[x] - 0.5) <= invttail(e(df_r), 0.025) * _se[x]\nend\n\nsimulate b = r(b) covered = r(covered), reps(1000) seed(12345): one_draw\nsummarize b covered",
+      "r": "set.seed(12345)\none_draw <- function(n = 200) {\n  x <- rnorm(n)\n  y <- 1 + 0.5 * x + rnorm(n)\n  m <- lm(y ~ x)\n  ci <- confint(m)[\"x\", ]\n  c(b = coef(m)[[\"x\"]], covered = ci[[1]] <= 0.5 && 0.5 <= ci[[2]])\n}\n\nresults <- t(replicate(1000, one_draw()))\ncolMeans(results)",
+      "python": "import numpy as np\nimport statsmodels.api as sm\n\nrng = np.random.default_rng(12345)\n\ndef one_draw(n=200):\n    x = rng.normal(size=n)\n    y = 1 + 0.5 * x + rng.normal(size=n)\n    m = sm.OLS(y, sm.add_constant(x)).fit()\n    lo, hi = m.conf_int()[1]\n    return m.params[1], lo <= 0.5 <= hi\n\nresults = np.array([one_draw() for _ in range(1000)])\nprint(\"mean b:\", results[:, 0].mean(), \"coverage:\", results[:, 1].mean())"
+    }
+  },
+  {
+    "id": "18-inference-simulation:Multiple hypothesis corrections",
+    "title": "Multiple hypothesis corrections",
+    "category": "Inference and Simulation",
+    "keywords": [
+      "bonferroni",
+      "holm",
+      "benjamini",
+      "hochberg",
+      "fdr"
+    ],
+    "code": {
+      "stata": "local m = 3\nforeach v of varlist y x1 x2 {\n    quietly regress `v' d, vce(robust)\n    local p = 2 * ttail(e(df_r), abs(_b[d] / _se[d]))\n    display \"`v': p = \" %6.4f `p' \"   Bonferroni p = \" %6.4f min(1, `p' * `m')\n}",
+      "r": "p <- sapply(c(\"y\", \"x1\", \"x2\"), function(v) summary(lm(df[[v]] ~ df$d))$coefficients[2, 4])\ndata.frame(p = p, bonferroni = p.adjust(p, \"bonferroni\"), holm = p.adjust(p, \"holm\"), bh = p.adjust(p, \"BH\"))",
+      "python": "import pandas as pd\nimport statsmodels.formula.api as smf\nfrom statsmodels.stats.multitest import multipletests\n\noutcomes = [\"y\", \"x1\", \"x2\"]\np = [smf.ols(f\"{v} ~ d\", df).fit().pvalues[\"d\"] for v in outcomes]\ntable = pd.DataFrame({\"p\": p}, index=outcomes)\nfor method in [\"bonferroni\", \"holm\", \"fdr_bh\"]:\n    table[method] = multipletests(p, method=method)[1]\nprint(table)"
+    }
+  },
+  {
+    "id": "19-experiments:Sample size for a given effect",
+    "title": "Sample size for a given effect",
+    "category": "Experiments",
+    "keywords": [
+      "power",
+      "analysis",
+      "rct"
+    ],
+    "code": {
+      "stata": "power twomeans 0 0.2, sd(1) power(0.8) alpha(0.05)",
+      "r": "power.t.test(delta = 0.2, sd = 1, power = 0.8, sig.level = 0.05)",
+      "python": "from statsmodels.stats.power import TTestIndPower\n\nn = TTestIndPower().solve_power(effect_size=0.2, power=0.8, alpha=0.05)\nprint(\"per arm:\", n)"
+    }
+  },
+  {
+    "id": "19-experiments:Minimum detectable effect",
+    "title": "Minimum detectable effect",
+    "category": "Experiments",
+    "keywords": [
+      "mde",
+      "power"
+    ],
+    "code": {
+      "stata": "power twomeans 0, n(1000) sd(1) power(0.8)",
+      "r": "power.t.test(n = 500, sd = 1, power = 0.8, sig.level = 0.05)$delta",
+      "python": "from statsmodels.stats.power import TTestIndPower\n\nprint(TTestIndPower().solve_power(nobs1=500, power=0.8, alpha=0.05))"
+    }
+  },
+  {
+    "id": "19-experiments:Power with clustering",
+    "title": "Power with clustering",
+    "category": "Experiments",
+    "keywords": [
+      "design",
+      "effect",
+      "icc",
+      "cluster",
+      "randomized"
+    ],
+    "code": {
+      "stata": "power twomeans 0 0.2, sd(1) cluster m1(20) m2(20) rho(0.05)",
+      "r": "n_individual <- power.t.test(delta = 0.2, sd = 1, power = 0.8)$n\nm <- 20       # people per cluster\nicc <- 0.05\nceiling(n_individual * (1 + (m - 1) * icc) / m)   # clusters per arm",
+      "python": "import math\n\nfrom statsmodels.stats.power import TTestIndPower\n\nn_individual = TTestIndPower().solve_power(effect_size=0.2, power=0.8, alpha=0.05)\nm, icc = 20, 0.05   # people per cluster, intracluster correlation\nprint(\"clusters per arm:\", math.ceil(n_individual * (1 + (m - 1) * icc) / m))"
+    }
+  },
+  {
+    "id": "19-experiments:Simple randomization",
+    "title": "Simple randomization",
+    "category": "Experiments",
+    "keywords": [
+      "random",
+      "assignment",
+      "treatment"
+    ],
+    "code": {
+      "stata": "set seed 12345\nisid id year\nsort id year\ngen u = runiform()\nsort u\ngen assign = _n <= _N / 2",
+      "r": "set.seed(12345)\ndf$assign <- sample(rep(c(0, 1), length.out = nrow(df)))",
+      "python": "import numpy as np\n\nrng = np.random.default_rng(12345)\ndf[\"assign\"] = rng.permutation(np.arange(len(df)) % 2)"
+    }
+  },
+  {
+    "id": "19-experiments:Stratified randomization",
+    "title": "Stratified randomization",
+    "category": "Experiments",
+    "keywords": [
+      "block",
+      "strata"
+    ],
+    "code": {
+      "stata": "set seed 12345\nsort id year\ngen u = runiform()\nbysort g (u): gen assign = mod(_n + (runiform() < 0.5), 2) if _n == 1\nbysort g (u): replace assign = mod(assign[1] + _n - 1, 2)",
+      "r": "library(randomizr)\n\nset.seed(12345)\ndf$assign <- block_ra(blocks = df$g)",
+      "python": "import numpy as np\n\nrng = np.random.default_rng(12345)\n\ndef assign_block(block):\n    arms = (np.arange(len(block)) + rng.integers(2)) % 2\n    return block.assign(assign=rng.permutation(arms))\n\ndf = df.groupby(\"g\", group_keys=False)[df.columns].apply(assign_block)"
+    }
+  },
+  {
+    "id": "19-experiments:Cluster randomization",
+    "title": "Cluster randomization",
+    "category": "Experiments",
+    "keywords": [
+      "group",
+      "level",
+      "assignment"
+    ],
+    "code": {
+      "stata": "set seed 12345\npreserve\n    keep g\n    duplicates drop\n    sort g\n    gen u = runiform()\n    sort u\n    gen assign = _n <= _N / 2\n    keep g assign\n    tempfile arms\n    save `arms'\nrestore\nmerge m:1 g using `arms', nogenerate",
+      "r": "library(randomizr)\n\nset.seed(12345)\ndf$assign <- cluster_ra(clusters = df$g)",
+      "python": "import numpy as np\n\nrng = np.random.default_rng(12345)\nclusters = np.sort(df[\"g\"].unique())\narms = dict(zip(clusters, rng.permutation(np.arange(len(clusters)) % 2)))\ndf[\"assign\"] = df[\"g\"].map(arms)"
+    }
+  },
+  {
+    "id": "20-graphs:Scatter plot with fitted line",
+    "title": "Scatter plot with fitted line",
+    "category": "Graphs",
+    "keywords": [
+      "twoway",
+      "lfit",
+      "ggplot",
+      "regplot"
+    ],
+    "code": {
+      "stata": "twoway (scatter y x1, msize(small)) (lfitci y x1, fcolor(none)), legend(off)",
+      "r": "library(ggplot2)\n\nggplot(df, aes(x1, y)) +\n  geom_point(alpha = 0.4) +\n  geom_smooth(method = \"lm\") +\n  theme_minimal()",
+      "python": "import matplotlib.pyplot as plt\nimport seaborn as sns\n\nsns.regplot(data=df, x=\"x1\", y=\"y\", scatter_kws={\"alpha\": 0.4})\nplt.show()"
+    }
+  },
+  {
+    "id": "20-graphs:Line chart of group means over time",
+    "title": "Line chart of group means over time",
+    "category": "Graphs",
+    "keywords": [
+      "trends",
+      "time",
+      "series",
+      "plot",
+      "treated",
+      "control"
+    ],
+    "code": {
+      "stata": "preserve\n    collapse (mean) y, by(year treat)\n    twoway (connected y year if treat == 0) (connected y year if treat == 1), ///\n        legend(order(1 \"Control\" 2 \"Treated\"))\nrestore",
+      "r": "library(dplyr)\nlibrary(ggplot2)\n\ndf %>%\n  summarise(y = mean(y, na.rm = TRUE), .by = c(year, treat)) %>%\n  ggplot(aes(year, y, color = factor(treat))) +\n  geom_line() +\n  geom_point() +\n  theme_minimal()",
+      "python": "import matplotlib.pyplot as plt\n\ndf.groupby([\"year\", \"treat\"])[\"y\"].mean().unstack().plot(marker=\"o\")\nplt.ylabel(\"Mean of y\")\nplt.show()"
+    }
+  },
+  {
+    "id": "20-graphs:Bar chart of means with confidence intervals",
+    "title": "Bar chart of means with confidence intervals",
+    "category": "Graphs",
+    "keywords": [
+      "error",
+      "bars",
+      "groups"
+    ],
+    "code": {
+      "stata": "preserve\n    collapse (mean) mean=y (semean) se=y, by(cat)\n    gen lo = mean - 1.96 * se\n    gen hi = mean + 1.96 * se\n    twoway (bar mean cat, barwidth(0.6)) (rcap lo hi cat), legend(off) xlabel(1 2 3)\nrestore",
+      "r": "library(ggplot2)\n\nggplot(df, aes(factor(cat), y)) +\n  stat_summary(fun = mean, geom = \"col\") +\n  stat_summary(fun.data = mean_se, fun.args = list(mult = 1.96), geom = \"errorbar\", width = 0.2) +\n  theme_minimal()",
+      "python": "import matplotlib.pyplot as plt\n\nstats = df.groupby(\"cat\")[\"y\"].agg([\"mean\", \"sem\"])\nplt.bar(stats.index.astype(str), stats[\"mean\"], yerr=1.96 * stats[\"sem\"], capsize=4)\nplt.show()"
+    }
+  },
+  {
+    "id": "20-graphs:Histogram and density",
+    "title": "Histogram and density",
+    "category": "Graphs",
+    "keywords": [
+      "distribution",
+      "kdensity"
+    ],
+    "code": {
+      "stata": "histogram y, bin(30) kdensity\ntwoway (kdensity y if d == 1) (kdensity y if d == 0), legend(order(1 \"d = 1\" 2 \"d = 0\"))",
+      "r": "library(ggplot2)\n\nggplot(df, aes(y)) + geom_histogram(bins = 30)\nggplot(df, aes(y, fill = factor(d))) + geom_density(alpha = 0.4)",
+      "python": "import matplotlib.pyplot as plt\nimport seaborn as sns\n\nsns.histplot(data=df, x=\"y\", bins=30, kde=True)\nplt.figure()\nsns.kdeplot(data=df, x=\"y\", hue=\"d\", fill=True)\nplt.show()"
+    }
+  },
+  {
+    "id": "20-graphs:Box plot by group",
+    "title": "Box plot by group",
+    "category": "Graphs",
+    "keywords": [
+      "quartiles",
+      "outliers"
+    ],
+    "code": {
+      "stata": "graph box y, over(cat)",
+      "r": "library(ggplot2)\n\nggplot(df, aes(factor(cat), y)) + geom_boxplot()",
+      "python": "import matplotlib.pyplot as plt\nimport seaborn as sns\n\nsns.boxplot(data=df, x=\"cat\", y=\"y\")\nplt.show()"
+    }
+  },
+  {
+    "id": "20-graphs:Binned scatter plot",
+    "title": "Binned scatter plot",
+    "category": "Graphs",
+    "keywords": [
+      "binscatter",
+      "quantile",
+      "bins"
+    ],
+    "code": {
+      "stata": "* ssc install binscatter\nbinscatter y x1, nquantiles(20) controls(x2)",
+      "r": "library(dplyr)\nlibrary(ggplot2)\n\n# Residualize on controls, add the mean back, then average within quantile bins\ndf %>%\n  mutate(y_r = resid(lm(y ~ x2)) + mean(y), x_r = resid(lm(x1 ~ x2)) + mean(x1)) %>%\n  mutate(bin = ntile(x_r, 20)) %>%\n  summarise(x = mean(x_r), y = mean(y_r), .by = bin) %>%\n  ggplot(aes(x, y)) +\n  geom_point() +\n  geom_smooth(method = \"lm\", se = FALSE)",
+      "python": "import matplotlib.pyplot as plt\nimport pandas as pd\nimport statsmodels.formula.api as smf\n\n# Residualize on controls, add the mean back, then average within quantile bins\ny_r = smf.ols(\"y ~ x2\", df).fit().resid + df[\"y\"].mean()\nx_r = smf.ols(\"x1 ~ x2\", df).fit().resid + df[\"x1\"].mean()\nbins = pd.qcut(x_r, 20, labels=False)\nplt.scatter(x_r.groupby(bins).mean(), y_r.groupby(bins).mean())\nplt.show()"
+    }
+  },
+  {
+    "id": "20-graphs:Small multiples",
+    "title": "Small multiples",
+    "category": "Graphs",
+    "keywords": [
+      "facet",
+      "panels",
+      "by"
+    ],
+    "code": {
+      "stata": "twoway (scatter y x1, msize(tiny)), by(cat)",
+      "r": "library(ggplot2)\n\nggplot(df, aes(x1, y)) + geom_point(size = 0.5) + facet_wrap(~cat)",
+      "python": "import matplotlib.pyplot as plt\nimport seaborn as sns\n\nsns.relplot(data=df, x=\"x1\", y=\"y\", col=\"cat\", height=3)\nplt.show()"
+    }
+  },
+  {
+    "id": "20-graphs:Publication style and export",
+    "title": "Publication style and export",
+    "category": "Graphs",
+    "keywords": [
+      "save",
+      "pdf",
+      "png",
+      "labels",
+      "theme"
+    ],
+    "code": {
+      "stata": "scatter y x1, ///\n    title(\"Outcome and regressor\") ytitle(\"Outcome\") xtitle(\"Regressor\") ///\n    graphregion(color(white)) plotregion(color(white))\ngraph export \"figure.pdf\", replace\ngraph export \"figure.png\", width(2000) replace",
+      "r": "library(ggplot2)\n\np <- ggplot(df, aes(x1, y)) +\n  geom_point() +\n  labs(title = \"Outcome and regressor\", x = \"Regressor\", y = \"Outcome\") +\n  theme_classic(base_size = 12)\nggsave(\"figure.pdf\", p, width = 6, height = 4)\nggsave(\"figure.png\", p, width = 6, height = 4, dpi = 300)",
+      "python": "import matplotlib.pyplot as plt\n\nfig, ax = plt.subplots(figsize=(6, 4))\nax.scatter(df[\"x1\"], df[\"y\"], s=10)\nax.set(title=\"Outcome and regressor\", xlabel=\"Regressor\", ylabel=\"Outcome\")\nax.spines[[\"top\", \"right\"]].set_visible(False)\nfig.tight_layout()\nfig.savefig(\"figure.pdf\")\nfig.savefig(\"figure.png\", dpi=300)"
+    }
+  },
+  {
+    "id": "21-programming:Loop over variables",
+    "title": "Loop over variables",
+    "category": "Programming",
+    "keywords": [
+      "foreach",
+      "for",
+      "iterate"
+    ],
+    "code": {
+      "stata": "foreach v of varlist y x1 x2 {\n    quietly summarize `v'\n    display \"`v': mean = \" %6.3f r(mean)\n}",
+      "r": "for (v in c(\"y\", \"x1\", \"x2\")) {\n  cat(sprintf(\"%s: mean = %.3f\\n\", v, mean(df[[v]], na.rm = TRUE)))\n}",
+      "python": "for v in [\"y\", \"x1\", \"x2\"]:\n    print(f\"{v}: mean = {df[v].mean():.3f}\")"
+    }
+  },
+  {
+    "id": "21-programming:Write a function",
+    "title": "Write a function",
+    "category": "Programming",
+    "keywords": [
+      "program",
+      "define",
+      "reusable"
+    ],
+    "code": {
+      "stata": "capture program drop zscore\nprogram define zscore\n    syntax varlist(numeric)\n    foreach v of local varlist {\n        quietly summarize `v'\n        gen `v'_std = (`v' - r(mean)) / r(sd)\n    }\nend\n\nzscore y x1",
+      "r": "zscore <- function(data, vars) {\n  for (v in vars) data[[paste0(v, \"_std\")]] <- as.numeric(scale(data[[v]]))\n  data\n}\n\ndf <- zscore(df, c(\"y\", \"x1\"))",
+      "python": "def zscore(data, cols):\n    out = data.copy()\n    for c in cols:\n        out[f\"{c}_std\"] = (out[c] - out[c].mean()) / out[c].std()\n    return out\n\ndf = zscore(df, [\"y\", \"x1\"])"
+    }
+  },
+  {
+    "id": "21-programming:Collect results into a dataset",
+    "title": "Collect results into a dataset",
+    "category": "Programming",
+    "keywords": [
+      "postfile",
+      "store",
+      "estimates",
+      "table"
+    ],
+    "code": {
+      "stata": "tempname memory\ntempfile results\npostfile `memory' str32 outcome double(b se n) using `results'\n\nforeach v of varlist y x2 x3 {\n    quietly regress `v' d, vce(robust)\n    post `memory' (\"`v'\") (_b[d]) (_se[d]) (e(N))\n}\npostclose `memory'\n\npreserve\n    use `results', clear\n    list\nrestore",
+      "r": "results <- do.call(rbind, lapply(c(\"y\", \"x2\", \"x3\"), function(v) {\n  m <- lm(reformulate(\"d\", v), data = df)\n  data.frame(outcome = v, b = coef(m)[[\"d\"]], se = sqrt(vcov(m)[\"d\", \"d\"]), n = nobs(m))\n}))\nresults",
+      "python": "import pandas as pd\nimport statsmodels.formula.api as smf\n\nrows = []\nfor v in [\"y\", \"x2\", \"x3\"]:\n    m = smf.ols(f\"{v} ~ d\", df).fit(cov_type=\"HC1\")\n    rows.append({\"outcome\": v, \"b\": m.params[\"d\"], \"se\": m.bse[\"d\"], \"n\": int(m.nobs)})\nresults = pd.DataFrame(rows)\nprint(results)"
+    }
+  },
+  {
+    "id": "21-programming:Run a regression by group",
+    "title": "Run a regression by group",
+    "category": "Programming",
+    "keywords": [
+      "statsby",
+      "split",
+      "apply"
+    ],
+    "code": {
+      "stata": "statsby _b _se, by(g) clear: regress y x1\nlist in 1/10",
+      "r": "by_group <- do.call(rbind, lapply(split(df, df$g), function(d) coef(lm(y ~ x1, data = d))))\nhead(by_group)",
+      "python": "import statsmodels.formula.api as smf\n\nby_group = df.groupby(\"g\")[[\"y\", \"x1\"]].apply(lambda d: smf.ols(\"y ~ x1\", d).fit().params)\nprint(by_group.head())"
+    }
+  },
+  {
+    "id": "21-programming:Checks that stop the script",
+    "title": "Checks that stop the script",
+    "category": "Programming",
+    "keywords": [
+      "assert",
+      "validate",
+      "data",
+      "quality"
+    ],
+    "code": {
+      "stata": "assert !missing(id, year)\nassert inlist(d, 0, 1)\nassert year >= 1900 & year <= 2100\nisid id year",
+      "r": "stopifnot(\n  !anyNA(df[, c(\"id\", \"year\")]),\n  all(df$d %in% c(0, 1)),\n  all(df$year >= 1900 & df$year <= 2100),\n  !anyDuplicated(df[, c(\"id\", \"year\")])\n)",
+      "python": "assert df[[\"id\", \"year\"]].notna().all().all()\nassert df[\"d\"].isin([0, 1]).all()\nassert df[\"year\"].between(1900, 2100).all()\nassert not df.duplicated([\"id\", \"year\"]).any()"
+    }
+  },
+  {
+    "id": "21-programming:Time a block of code",
+    "title": "Time a block of code",
+    "category": "Programming",
+    "keywords": [
+      "timer",
+      "benchmark",
+      "speed"
+    ],
+    "code": {
+      "stata": "timer clear\ntimer on 1\nregress y x1 x2\ntimer off 1\ntimer list 1",
+      "r": "system.time({\n  m <- lm(y ~ x1 + x2, data = df)\n})",
+      "python": "import time\n\nimport statsmodels.formula.api as smf\n\nstart = time.perf_counter()\nm = smf.ols(\"y ~ x1 + x2\", df).fit()\nprint(f\"{time.perf_counter() - start:.3f} seconds\")"
+    }
+  }
+]
