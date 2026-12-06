@@ -78,7 +78,8 @@ The site is organized like a book, in eight parts plus appendices.
 Search the toolkit from anywhere on your Mac with [Raycast](https://raycast.com): Stata, R and Python code, a cheat
 sheet, package install commands, economics LaTeX and JEL codes.
 
-It is not in the Raycast Store yet. With Raycast and [Node.js](https://nodejs.org) 22.14 or later installed:
+You install it from this repository, not the Raycast Store. With Raycast and [Node.js](https://nodejs.org) 22.14 or
+later installed:
 
 ```bash
 git clone https://github.com/ethanbrownecon/econ-toolkit.git
@@ -87,7 +88,7 @@ npm install
 npm run dev
 ```
 
-See the [extension guide](raycast/README.md) for what each command does.
+**[Step-by-step instructions](raycast/README.md#add-it-to-raycast)**, including how to install without Git.
 
 ## Run the site locally
 

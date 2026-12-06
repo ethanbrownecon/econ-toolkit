@@ -3,22 +3,61 @@
 A Raycast extension for economics researchers and students, built from
 [The Econ Toolkit](https://ethanbrownecon.github.io/econ-toolkit/).
 
-## Install
+## Add it to Raycast
 
-The extension is not in the Raycast Store yet, so you run it from this repository. It is built for macOS and needs
-[Raycast](https://raycast.com) and [Node.js](https://nodejs.org) 22.14 or later.
+You install the extension from this GitHub page. It is not in the Raycast Store. It currently works on **macOS only**.
+You do not need to know how to code, and you do not need Stata, R or Python to use it.
 
-```sh
-git clone https://github.com/ethanbrownecon/econ-toolkit.git
-cd econ-toolkit/raycast
-npm install
-npm run dev
-```
+### Before you start
 
-Open Raycast and type "Search" to see the five commands. The extension stays installed after you stop the dev server
-with Ctrl C. To update, run `git pull`, then `npm install` and `npm run dev` again.
+1. Install [Raycast](https://raycast.com), open it and sign in.
+2. Install [Node.js](https://nodejs.org) (version 22.14 or later).
 
-You do not need Stata, R or Python to use the extension.
+### Install
+
+1. Get the code. Either download it ([ZIP file](https://github.com/ethanbrownecon/econ-toolkit/archive/refs/heads/main.zip),
+   then double-click to unzip) or, if you use Git, run:
+
+   ```sh
+   git clone https://github.com/ethanbrownecon/econ-toolkit.git
+   ```
+
+2. Open the **Terminal** app and go to the `raycast` folder. Type `cd `, with a space after it, drag the `raycast`
+   folder from Finder onto the Terminal window, and press Return.
+
+3. Install and add the extension:
+
+   ```sh
+   npm install
+   npm run dev
+   ```
+
+4. Wait for `built extension successfully`. Open Raycast and type `Search Code Snippets`.
+
+5. Go back to Terminal and press Control C. The extension stays in Raycast. Keep the folder on your computer.
+
+### Choose your settings
+
+In Raycast, open **Settings > Extensions > Econ Toolkit**:
+
+- **Main Language:** Stata, R or Python. It is shown first and copied when you press Enter.
+- **Default Format** (under Search Econ LaTeX): choose **equation environment** if you write `.tex` files.
+
+### Update
+
+If you used Git, run `git pull` in the folder. If you used the ZIP file, download it again. Then run `npm install` and
+`npm run dev` in the `raycast` folder, as above.
+
+### If something goes wrong
+
+| Problem | Fix |
+| --- | --- |
+| `command not found: npm` | Install Node.js, then close and reopen Terminal. |
+| Errors that mention the Node version | Run `node --version`. It must be 22.14 or later. |
+| `no such file or directory` or `Could not read package.json` | You are in the wrong folder. Repeat step 2. |
+| The commands do not appear | Check that Raycast is open, then run `npm run dev` again. |
+
+If you are still stuck, [open an issue](https://github.com/ethanbrownecon/econ-toolkit/issues).
 
 ## Commands
 
