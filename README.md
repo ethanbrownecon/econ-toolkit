@@ -73,6 +73,22 @@ The site is organized like a book, in eight parts plus appendices.
 - [x] Machine learning
 - [x] Reproducible research
 
+## Raycast extension
+
+Search the toolkit from anywhere on your Mac with [Raycast](https://raycast.com): Stata, R and Python code, a cheat
+sheet, package install commands, economics LaTeX and JEL codes.
+
+It is not in the Raycast Store yet. With Raycast and [Node.js](https://nodejs.org) 22.14 or later installed:
+
+```bash
+git clone https://github.com/ethanbrownecon/econ-toolkit.git
+cd econ-toolkit/raycast
+npm install
+npm run dev
+```
+
+See the [extension guide](raycast/README.md) for what each command does.
+
 ## Run the site locally
 
 ```bash
@@ -94,6 +110,7 @@ econ-toolkit/
 │   ├── assets/brand/     logo files
 │   ├── templates/files/  downloadable Stata, R and Python templates
 │   └── stylesheets/      site theme
+├── raycast/              the Raycast extension
 ├── mkdocs.yml            site settings and navigation
 └── .github/workflows/    builds and deploys the site on every push to main
 ```

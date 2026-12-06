@@ -1,0 +1,4062 @@
+[
+  {
+    "code": "A",
+    "name": "General Economics and Teaching"
+  },
+  {
+    "code": "A1",
+    "name": "General Economics"
+  },
+  {
+    "code": "A10",
+    "name": "General"
+  },
+  {
+    "code": "A11",
+    "name": "Role of Economics • Role of Economists • Market for Economists"
+  },
+  {
+    "code": "A12",
+    "name": "Relation of Economics to Other Disciplines"
+  },
+  {
+    "code": "A13",
+    "name": "Relation of Economics to Social Values"
+  },
+  {
+    "code": "A14",
+    "name": "Sociology of Economics"
+  },
+  {
+    "code": "A19",
+    "name": "Other"
+  },
+  {
+    "code": "A2",
+    "name": "Economic Education and Teaching of Economics"
+  },
+  {
+    "code": "A20",
+    "name": "General"
+  },
+  {
+    "code": "A21",
+    "name": "Pre-college"
+  },
+  {
+    "code": "A22",
+    "name": "Undergraduate"
+  },
+  {
+    "code": "A23",
+    "name": "Graduate"
+  },
+  {
+    "code": "A29",
+    "name": "Other"
+  },
+  {
+    "code": "A3",
+    "name": "Collective Works"
+  },
+  {
+    "code": "A30",
+    "name": "General"
+  },
+  {
+    "code": "A31",
+    "name": "Collected Writings of Individuals"
+  },
+  {
+    "code": "A32",
+    "name": "Collective Volumes"
+  },
+  {
+    "code": "A33",
+    "name": "Handbooks"
+  },
+  {
+    "code": "A39",
+    "name": "Other"
+  },
+  {
+    "code": "B",
+    "name": "History of Economic Thought, Methodology, and Heterodox Approaches"
+  },
+  {
+    "code": "B0",
+    "name": "General"
+  },
+  {
+    "code": "B00",
+    "name": "General"
+  },
+  {
+    "code": "B1",
+    "name": "History of Economic Thought through 1925"
+  },
+  {
+    "code": "B10",
+    "name": "General"
+  },
+  {
+    "code": "B11",
+    "name": "Preclassical (Ancient, Medieval, Mercantilist, Physiocratic)"
+  },
+  {
+    "code": "B12",
+    "name": "Classical (includes Adam Smith)"
+  },
+  {
+    "code": "B13",
+    "name": "Neoclassical through 1925 (Austrian, Marshallian, Walrasian, Wicksellian)"
+  },
+  {
+    "code": "B14",
+    "name": "Socialist • Marxist"
+  },
+  {
+    "code": "B15",
+    "name": "Historical • Institutional • Evolutionary"
+  },
+  {
+    "code": "B16",
+    "name": "Quantitative and Mathematical"
+  },
+  {
+    "code": "B17",
+    "name": "International Trade and Finance"
+  },
+  {
+    "code": "B19",
+    "name": "Other"
+  },
+  {
+    "code": "B2",
+    "name": "History of Economic Thought since 1925"
+  },
+  {
+    "code": "B20",
+    "name": "General"
+  },
+  {
+    "code": "B21",
+    "name": "Microeconomics"
+  },
+  {
+    "code": "B22",
+    "name": "Macroeconomics"
+  },
+  {
+    "code": "B23",
+    "name": "Econometrics • Quantitative and Mathematical Studies"
+  },
+  {
+    "code": "B24",
+    "name": "Socialist • Marxist • Sraffian"
+  },
+  {
+    "code": "B25",
+    "name": "Historical • Institutional • Evolutionary • Austrian • Stockholm School"
+  },
+  {
+    "code": "B26",
+    "name": "Financial Economics"
+  },
+  {
+    "code": "B27",
+    "name": "International Trade and Finance"
+  },
+  {
+    "code": "B29",
+    "name": "Other"
+  },
+  {
+    "code": "B3",
+    "name": "History of Economic Thought: Individuals"
+  },
+  {
+    "code": "B30",
+    "name": "General"
+  },
+  {
+    "code": "B31",
+    "name": "Individuals"
+  },
+  {
+    "code": "B32",
+    "name": "Obituaries"
+  },
+  {
+    "code": "B4",
+    "name": "Economic Methodology"
+  },
+  {
+    "code": "B40",
+    "name": "General"
+  },
+  {
+    "code": "B41",
+    "name": "Economic Methodology"
+  },
+  {
+    "code": "B49",
+    "name": "Other"
+  },
+  {
+    "code": "B5",
+    "name": "Current Heterodox Approaches"
+  },
+  {
+    "code": "B50",
+    "name": "General"
+  },
+  {
+    "code": "B51",
+    "name": "Socialist • Marxian • Sraffian"
+  },
+  {
+    "code": "B52",
+    "name": "Historical • Institutional • Evolutionary • Modern Monetary Theory"
+  },
+  {
+    "code": "B53",
+    "name": "Austrian"
+  },
+  {
+    "code": "B54",
+    "name": "Feminist Economics"
+  },
+  {
+    "code": "B55",
+    "name": "Social Economics"
+  },
+  {
+    "code": "B59",
+    "name": "Other"
+  },
+  {
+    "code": "C",
+    "name": "Mathematical and Quantitative Methods"
+  },
+  {
+    "code": "C0",
+    "name": "General"
+  },
+  {
+    "code": "C00",
+    "name": "General"
+  },
+  {
+    "code": "C01",
+    "name": "Econometrics"
+  },
+  {
+    "code": "C02",
+    "name": "Mathematical Methods"
+  },
+  {
+    "code": "C1",
+    "name": "Econometric and Statistical Methods and Methodology: General"
+  },
+  {
+    "code": "C10",
+    "name": "General"
+  },
+  {
+    "code": "C11",
+    "name": "Bayesian Analysis: General"
+  },
+  {
+    "code": "C12",
+    "name": "Hypothesis Testing: General"
+  },
+  {
+    "code": "C13",
+    "name": "Estimation: General"
+  },
+  {
+    "code": "C14",
+    "name": "Semiparametric and Nonparametric Methods: General"
+  },
+  {
+    "code": "C15",
+    "name": "Statistical Simulation Methods: General"
+  },
+  {
+    "code": "C18",
+    "name": "Methodological Issues: General"
+  },
+  {
+    "code": "C19",
+    "name": "Other"
+  },
+  {
+    "code": "C2",
+    "name": "Single Equation Models • Single Variables"
+  },
+  {
+    "code": "C20",
+    "name": "General"
+  },
+  {
+    "code": "C21",
+    "name": "Cross-Sectional Models • Spatial Models • Treatment Effect Models • Quantile Regressions"
+  },
+  {
+    "code": "C22",
+    "name": "Time-Series Models • Dynamic Quantile Regressions • Dynamic Treatment Effect Models • Diffusion Processes"
+  },
+  {
+    "code": "C23",
+    "name": "Panel Data Models • Spatio-temporal Models"
+  },
+  {
+    "code": "C24",
+    "name": "Truncated and Censored Models • Switching Regression Models • Threshold Regression Models"
+  },
+  {
+    "code": "C25",
+    "name": "Discrete Regression and Qualitative Choice Models • Discrete Regressors • Proportions • Probabilities"
+  },
+  {
+    "code": "C26",
+    "name": "Instrumental Variables (IV) Estimation"
+  },
+  {
+    "code": "C29",
+    "name": "Other"
+  },
+  {
+    "code": "C3",
+    "name": "Multiple or Simultaneous Equation Models • Multiple Variables"
+  },
+  {
+    "code": "C30",
+    "name": "General"
+  },
+  {
+    "code": "C31",
+    "name": "Cross-Sectional Models • Spatial Models • Treatment Effect Models • Quantile Regressions • Social Interaction Models"
+  },
+  {
+    "code": "C32",
+    "name": "Time-Series Models • Dynamic Quantile Regressions • Dynamic Treatment Effect Models • Diffusion Processes • State Space Models"
+  },
+  {
+    "code": "C33",
+    "name": "Panel Data Models • Spatio-temporal Models"
+  },
+  {
+    "code": "C34",
+    "name": "Truncated and Censored Models • Switching Regression Models"
+  },
+  {
+    "code": "C35",
+    "name": "Discrete Regression and Qualitative Choice Models • Discrete Regressors • Proportions"
+  },
+  {
+    "code": "C36",
+    "name": "Instrumental Variables (IV) Estimation"
+  },
+  {
+    "code": "C38",
+    "name": "Classification Methods • Cluster Analysis • Principal Components • Factor Models"
+  },
+  {
+    "code": "C39",
+    "name": "Other"
+  },
+  {
+    "code": "C4",
+    "name": "Econometric and Statistical Methods: Special Topics"
+  },
+  {
+    "code": "C40",
+    "name": "General"
+  },
+  {
+    "code": "C41",
+    "name": "Duration Analysis • Optimal Timing Strategies"
+  },
+  {
+    "code": "C43",
+    "name": "Index Numbers and Aggregation"
+  },
+  {
+    "code": "C44",
+    "name": "Operations Research • Statistical Decision Theory"
+  },
+  {
+    "code": "C45",
+    "name": "Neural Networks and Related Topics"
+  },
+  {
+    "code": "C46",
+    "name": "Specific Distributions • Specific Statistics"
+  },
+  {
+    "code": "C49",
+    "name": "Other"
+  },
+  {
+    "code": "C5",
+    "name": "Econometric Modeling"
+  },
+  {
+    "code": "C50",
+    "name": "General"
+  },
+  {
+    "code": "C51",
+    "name": "Model Construction and Estimation"
+  },
+  {
+    "code": "C52",
+    "name": "Model Evaluation, Validation, and Selection"
+  },
+  {
+    "code": "C53",
+    "name": "Forecasting and Prediction Methods • Simulation Methods"
+  },
+  {
+    "code": "C54",
+    "name": "Quantitative Policy Modeling"
+  },
+  {
+    "code": "C55",
+    "name": "Large Data Sets: Modeling and Analysis"
+  },
+  {
+    "code": "C57",
+    "name": "Econometrics of Games and Auctions"
+  },
+  {
+    "code": "C58",
+    "name": "Financial Econometrics"
+  },
+  {
+    "code": "C59",
+    "name": "Other"
+  },
+  {
+    "code": "C6",
+    "name": "Mathematical Methods • Programming Models • Mathematical and Simulation Modeling"
+  },
+  {
+    "code": "C60",
+    "name": "General"
+  },
+  {
+    "code": "C61",
+    "name": "Optimization Techniques • Programming Models • Dynamic Analysis"
+  },
+  {
+    "code": "C62",
+    "name": "Existence and Stability Conditions of Equilibrium"
+  },
+  {
+    "code": "C63",
+    "name": "Computational Techniques • Simulation Modeling"
+  },
+  {
+    "code": "C65",
+    "name": "Miscellaneous Mathematical Tools"
+  },
+  {
+    "code": "C67",
+    "name": "Input–Output Models"
+  },
+  {
+    "code": "C68",
+    "name": "Computable General Equilibrium Models"
+  },
+  {
+    "code": "C69",
+    "name": "Other"
+  },
+  {
+    "code": "C7",
+    "name": "Game Theory and Bargaining Theory"
+  },
+  {
+    "code": "C70",
+    "name": "General"
+  },
+  {
+    "code": "C71",
+    "name": "Cooperative Games"
+  },
+  {
+    "code": "C72",
+    "name": "Noncooperative Games"
+  },
+  {
+    "code": "C73",
+    "name": "Stochastic and Dynamic Games • Evolutionary Games • Repeated Games"
+  },
+  {
+    "code": "C78",
+    "name": "Bargaining Theory • Matching Theory"
+  },
+  {
+    "code": "C79",
+    "name": "Other"
+  },
+  {
+    "code": "C8",
+    "name": "Data Collection and Data Estimation Methodology • Computer Programs"
+  },
+  {
+    "code": "C80",
+    "name": "General"
+  },
+  {
+    "code": "C81",
+    "name": "Methodology for Collecting, Estimating, and Organizing Microeconomic Data • Data Access"
+  },
+  {
+    "code": "C82",
+    "name": "Methodology for Collecting, Estimating, and Organizing Macroeconomic Data • Data Access"
+  },
+  {
+    "code": "C83",
+    "name": "Survey Methods • Sampling Methods"
+  },
+  {
+    "code": "C87",
+    "name": "Econometric Software"
+  },
+  {
+    "code": "C88",
+    "name": "Other Computer Software"
+  },
+  {
+    "code": "C89",
+    "name": "Other"
+  },
+  {
+    "code": "C9",
+    "name": "Design of Experiments"
+  },
+  {
+    "code": "C90",
+    "name": "General"
+  },
+  {
+    "code": "C91",
+    "name": "Laboratory, Individual Behavior"
+  },
+  {
+    "code": "C92",
+    "name": "Laboratory, Group Behavior"
+  },
+  {
+    "code": "C93",
+    "name": "Field Experiments"
+  },
+  {
+    "code": "C99",
+    "name": "Other"
+  },
+  {
+    "code": "D",
+    "name": "Microeconomics"
+  },
+  {
+    "code": "D0",
+    "name": "General"
+  },
+  {
+    "code": "D00",
+    "name": "General"
+  },
+  {
+    "code": "D01",
+    "name": "Microeconomic Behavior: Underlying Principles"
+  },
+  {
+    "code": "D02",
+    "name": "Institutions: Design, Formation, Operations, and Impact"
+  },
+  {
+    "code": "D04",
+    "name": "Microeconomic Policy: Formulation, Implementation, and Evaluation"
+  },
+  {
+    "code": "D1",
+    "name": "Household Behavior and Family Economics"
+  },
+  {
+    "code": "D10",
+    "name": "General"
+  },
+  {
+    "code": "D11",
+    "name": "Consumer Economics: Theory"
+  },
+  {
+    "code": "D12",
+    "name": "Consumer Economics: Empirical Analysis"
+  },
+  {
+    "code": "D13",
+    "name": "Household Production and Intrahousehold Allocation"
+  },
+  {
+    "code": "D14",
+    "name": "Household Saving • Personal Finance"
+  },
+  {
+    "code": "D15",
+    "name": "Intertemporal Household Choice • Life Cycle Models and Saving"
+  },
+  {
+    "code": "D16",
+    "name": "Collaborative Consumption"
+  },
+  {
+    "code": "D18",
+    "name": "Consumer Protection"
+  },
+  {
+    "code": "D19",
+    "name": "Other"
+  },
+  {
+    "code": "D2",
+    "name": "Production and Organizations"
+  },
+  {
+    "code": "D20",
+    "name": "General"
+  },
+  {
+    "code": "D21",
+    "name": "Firm Behavior: Theory"
+  },
+  {
+    "code": "D22",
+    "name": "Firm Behavior: Empirical Analysis"
+  },
+  {
+    "code": "D23",
+    "name": "Organizational Behavior • Transaction Costs • Property Rights"
+  },
+  {
+    "code": "D24",
+    "name": "Production • Cost • Capital • Capital, Total Factor, and Multifactor Productivity • Capacity"
+  },
+  {
+    "code": "D25",
+    "name": "Intertemporal Firm Choice: Investment, Capacity, and Financing"
+  },
+  {
+    "code": "D26",
+    "name": "Crowd-Based Firms"
+  },
+  {
+    "code": "D29",
+    "name": "Other"
+  },
+  {
+    "code": "D3",
+    "name": "Distribution"
+  },
+  {
+    "code": "D30",
+    "name": "General"
+  },
+  {
+    "code": "D31",
+    "name": "Personal Income, Wealth, and Their Distributions"
+  },
+  {
+    "code": "D33",
+    "name": "Factor Income Distribution"
+  },
+  {
+    "code": "D39",
+    "name": "Other"
+  },
+  {
+    "code": "D4",
+    "name": "Market Structure, Pricing, and Design"
+  },
+  {
+    "code": "D40",
+    "name": "General"
+  },
+  {
+    "code": "D41",
+    "name": "Perfect Competition"
+  },
+  {
+    "code": "D42",
+    "name": "Monopoly"
+  },
+  {
+    "code": "D43",
+    "name": "Oligopoly and Other Forms of Market Imperfection"
+  },
+  {
+    "code": "D44",
+    "name": "Auctions"
+  },
+  {
+    "code": "D45",
+    "name": "Rationing • Licensing"
+  },
+  {
+    "code": "D46",
+    "name": "Value Theory"
+  },
+  {
+    "code": "D47",
+    "name": "Market Design"
+  },
+  {
+    "code": "D49",
+    "name": "Other"
+  },
+  {
+    "code": "D5",
+    "name": "General Equilibrium and Disequilibrium"
+  },
+  {
+    "code": "D50",
+    "name": "General"
+  },
+  {
+    "code": "D51",
+    "name": "Exchange and Production Economies"
+  },
+  {
+    "code": "D52",
+    "name": "Incomplete Markets"
+  },
+  {
+    "code": "D53",
+    "name": "Financial Markets"
+  },
+  {
+    "code": "D57",
+    "name": "Input–Output Tables and Analysis"
+  },
+  {
+    "code": "D58",
+    "name": "Computable and Other Applied General Equilibrium Models"
+  },
+  {
+    "code": "D59",
+    "name": "Other"
+  },
+  {
+    "code": "D6",
+    "name": "Welfare Economics"
+  },
+  {
+    "code": "D60",
+    "name": "General"
+  },
+  {
+    "code": "D61",
+    "name": "Allocative Efficiency • Cost–Benefit Analysis"
+  },
+  {
+    "code": "D62",
+    "name": "Externalities"
+  },
+  {
+    "code": "D63",
+    "name": "Equity, Justice, Inequality, and Other Normative Criteria and Measurement"
+  },
+  {
+    "code": "D64",
+    "name": "Altruism • Philanthropy • Intergenerational Transfers"
+  },
+  {
+    "code": "D69",
+    "name": "Other"
+  },
+  {
+    "code": "D7",
+    "name": "Analysis of Collective Decision-Making"
+  },
+  {
+    "code": "D70",
+    "name": "General"
+  },
+  {
+    "code": "D71",
+    "name": "Social Choice • Clubs • Committees • Associations"
+  },
+  {
+    "code": "D72",
+    "name": "Political Processes: Rent-Seeking, Lobbying, Elections, Legislatures, and Voting Behavior"
+  },
+  {
+    "code": "D73",
+    "name": "Bureaucracy • Administrative Processes in Public Organizations • Corruption"
+  },
+  {
+    "code": "D74",
+    "name": "Conflict • Conflict Resolution • Alliances • Revolutions"
+  },
+  {
+    "code": "D78",
+    "name": "Positive Analysis of Policy Formulation and Implementation"
+  },
+  {
+    "code": "D79",
+    "name": "Other"
+  },
+  {
+    "code": "D8",
+    "name": "Information, Knowledge, and Uncertainty"
+  },
+  {
+    "code": "D80",
+    "name": "General"
+  },
+  {
+    "code": "D81",
+    "name": "Criteria for Decision-Making under Risk and Uncertainty"
+  },
+  {
+    "code": "D82",
+    "name": "Asymmetric and Private Information • Mechanism Design"
+  },
+  {
+    "code": "D83",
+    "name": "Search • Learning • Information and Knowledge • Communication • Belief • Unawareness"
+  },
+  {
+    "code": "D84",
+    "name": "Expectations • Speculations"
+  },
+  {
+    "code": "D85",
+    "name": "Network Formation and Analysis: Theory"
+  },
+  {
+    "code": "D86",
+    "name": "Economics of Contract: Theory"
+  },
+  {
+    "code": "D87",
+    "name": "Neuroeconomics"
+  },
+  {
+    "code": "D89",
+    "name": "Other"
+  },
+  {
+    "code": "D9",
+    "name": "Micro-Based Behavioral Economics"
+  },
+  {
+    "code": "D90",
+    "name": "General"
+  },
+  {
+    "code": "D91",
+    "name": "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on Decision Making"
+  },
+  {
+    "code": "E",
+    "name": "Macroeconomics and Monetary Economics"
+  },
+  {
+    "code": "E0",
+    "name": "General"
+  },
+  {
+    "code": "E00",
+    "name": "General"
+  },
+  {
+    "code": "E01",
+    "name": "Measurement and Data on National Income and Product Accounts and Wealth • Environmental Accounts"
+  },
+  {
+    "code": "E02",
+    "name": "Institutions and the Macroeconomy"
+  },
+  {
+    "code": "E1",
+    "name": "General Aggregative Models"
+  },
+  {
+    "code": "E10",
+    "name": "General"
+  },
+  {
+    "code": "E11",
+    "name": "Marxian • Sraffian • Kaleckian"
+  },
+  {
+    "code": "E12",
+    "name": "Keynes • Keynesian • Post-Keynesian • Modern Monetary Theory"
+  },
+  {
+    "code": "E14",
+    "name": "Austrian • Evolutionary • Institutional"
+  },
+  {
+    "code": "E13",
+    "name": "Neoclassical"
+  },
+  {
+    "code": "E16",
+    "name": "Social Accounting Matrix"
+  },
+  {
+    "code": "E17",
+    "name": "Forecasting and Simulation: Models and Applications"
+  },
+  {
+    "code": "E19",
+    "name": "Other"
+  },
+  {
+    "code": "E2",
+    "name": "Consumption, Saving, Production, Investment, Labor Markets, and Informal Economy"
+  },
+  {
+    "code": "E20",
+    "name": "General"
+  },
+  {
+    "code": "E21",
+    "name": "Consumption • Saving • Wealth"
+  },
+  {
+    "code": "E22",
+    "name": "Investment • Capital • Intangible Capital • Capacity"
+  },
+  {
+    "code": "E23",
+    "name": "Production"
+  },
+  {
+    "code": "E24",
+    "name": "Employment • Unemployment • Wages • Intergenerational Income Distribution • Aggregate Human Capital • Aggregate Labor Productivity"
+  },
+  {
+    "code": "E25",
+    "name": "Aggregate Factor Income Distribution"
+  },
+  {
+    "code": "E26",
+    "name": "Informal Economy • Underground Economy"
+  },
+  {
+    "code": "E27",
+    "name": "Forecasting and Simulation: Models and Applications"
+  },
+  {
+    "code": "E29",
+    "name": "Other"
+  },
+  {
+    "code": "E3",
+    "name": "Prices, Business Fluctuations, and Cycles"
+  },
+  {
+    "code": "E30",
+    "name": "General"
+  },
+  {
+    "code": "E31",
+    "name": "Price Level • Inflation • Deflation"
+  },
+  {
+    "code": "E32",
+    "name": "Business Fluctuations • Cycles"
+  },
+  {
+    "code": "E37",
+    "name": "Forecasting and Simulation: Models and Applications"
+  },
+  {
+    "code": "E39",
+    "name": "Other"
+  },
+  {
+    "code": "E4",
+    "name": "Money and Interest Rates"
+  },
+  {
+    "code": "E40",
+    "name": "General"
+  },
+  {
+    "code": "E41",
+    "name": "Demand for Money"
+  },
+  {
+    "code": "E42",
+    "name": "Monetary Systems • Standards • Regimes • Government and the Monetary System • Payment Systems"
+  },
+  {
+    "code": "E43",
+    "name": "Interest Rates: Determination, Term Structure, and Effects"
+  },
+  {
+    "code": "E44",
+    "name": "Financial Markets and the Macroeconomy"
+  },
+  {
+    "code": "E47",
+    "name": "Forecasting and Simulation: Models and Applications"
+  },
+  {
+    "code": "E49",
+    "name": "Other"
+  },
+  {
+    "code": "E5",
+    "name": "Monetary Policy, Central Banking, and the Supply of Money and Credit"
+  },
+  {
+    "code": "E50",
+    "name": "General"
+  },
+  {
+    "code": "E51",
+    "name": "Money Supply • Credit • Money Multipliers"
+  },
+  {
+    "code": "E52",
+    "name": "Monetary Policy"
+  },
+  {
+    "code": "E58",
+    "name": "Central Banks and Their Policies"
+  },
+  {
+    "code": "E59",
+    "name": "Other"
+  },
+  {
+    "code": "E6",
+    "name": "Macroeconomic Policy, Macroeconomic Aspects of Public Finance, and General Outlook"
+  },
+  {
+    "code": "E60",
+    "name": "General"
+  },
+  {
+    "code": "E61",
+    "name": "Policy Objectives • Policy Designs and Consistency • Policy Coordination"
+  },
+  {
+    "code": "E62",
+    "name": "Fiscal Policy • Modern Monetary Theory"
+  },
+  {
+    "code": "E63",
+    "name": "Comparative or Joint Analysis of Fiscal and Monetary Policy • Stabilization • Treasury Policy"
+  },
+  {
+    "code": "E64",
+    "name": "Incomes Policy • Price Policy"
+  },
+  {
+    "code": "E65",
+    "name": "Studies of Particular Policy Episodes"
+  },
+  {
+    "code": "E66",
+    "name": "General Outlook and Conditions"
+  },
+  {
+    "code": "E69",
+    "name": "Other"
+  },
+  {
+    "code": "E7",
+    "name": "Macro-Based Behavioral Economics"
+  },
+  {
+    "code": "E70",
+    "name": "General"
+  },
+  {
+    "code": "E71",
+    "name": "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on the Macro Economy"
+  },
+  {
+    "code": "F",
+    "name": "International Economics"
+  },
+  {
+    "code": "F0",
+    "name": "General"
+  },
+  {
+    "code": "F00",
+    "name": "General"
+  },
+  {
+    "code": "F01",
+    "name": "Global Outlook"
+  },
+  {
+    "code": "F02",
+    "name": "International Economic Order and Integration"
+  },
+  {
+    "code": "F1",
+    "name": "Trade"
+  },
+  {
+    "code": "F10",
+    "name": "General"
+  },
+  {
+    "code": "F11",
+    "name": "Neoclassical Models of Trade"
+  },
+  {
+    "code": "F12",
+    "name": "Models of Trade with Imperfect Competition and Scale Economies • Fragmentation"
+  },
+  {
+    "code": "F13",
+    "name": "Trade Policy • International Trade Organizations"
+  },
+  {
+    "code": "F14",
+    "name": "Empirical Studies of Trade"
+  },
+  {
+    "code": "F15",
+    "name": "Economic Integration"
+  },
+  {
+    "code": "F16",
+    "name": "Trade and Labor Market Interactions"
+  },
+  {
+    "code": "F17",
+    "name": "Trade Forecasting and Simulation"
+  },
+  {
+    "code": "F18",
+    "name": "Trade and Environment"
+  },
+  {
+    "code": "F19",
+    "name": "Other"
+  },
+  {
+    "code": "F2",
+    "name": "International Factor Movements and International Business"
+  },
+  {
+    "code": "F20",
+    "name": "General"
+  },
+  {
+    "code": "F21",
+    "name": "International Investment • Long-Term Capital Movements"
+  },
+  {
+    "code": "F22",
+    "name": "International Migration"
+  },
+  {
+    "code": "F23",
+    "name": "Multinational Firms • International Business"
+  },
+  {
+    "code": "F24",
+    "name": "Remittances"
+  },
+  {
+    "code": "F29",
+    "name": "Other"
+  },
+  {
+    "code": "F3",
+    "name": "International Finance"
+  },
+  {
+    "code": "F30",
+    "name": "General"
+  },
+  {
+    "code": "F31",
+    "name": "Foreign Exchange"
+  },
+  {
+    "code": "F32",
+    "name": "Current Account Adjustment • Short-Term Capital Movements"
+  },
+  {
+    "code": "F33",
+    "name": "International Monetary Arrangements and Institutions"
+  },
+  {
+    "code": "F34",
+    "name": "International Lending and Debt Problems"
+  },
+  {
+    "code": "F35",
+    "name": "Foreign Aid"
+  },
+  {
+    "code": "F36",
+    "name": "Financial Aspects of Economic Integration"
+  },
+  {
+    "code": "F37",
+    "name": "International Finance Forecasting and Simulation: Models and Applications"
+  },
+  {
+    "code": "F38",
+    "name": "International Financial Policy: Financial Transactions Tax; Capital Controls"
+  },
+  {
+    "code": "F39",
+    "name": "Other"
+  },
+  {
+    "code": "F4",
+    "name": "Macroeconomic Aspects of International Trade and Finance"
+  },
+  {
+    "code": "F40",
+    "name": "General"
+  },
+  {
+    "code": "F41",
+    "name": "Open Economy Macroeconomics"
+  },
+  {
+    "code": "F42",
+    "name": "International Policy Coordination and Transmission"
+  },
+  {
+    "code": "F43",
+    "name": "Economic Growth of Open Economies"
+  },
+  {
+    "code": "F44",
+    "name": "International Business Cycles"
+  },
+  {
+    "code": "F45",
+    "name": "Macroeconomic Issues of Monetary Unions"
+  },
+  {
+    "code": "F47",
+    "name": "Forecasting and Simulation: Models and Applications"
+  },
+  {
+    "code": "F49",
+    "name": "Other"
+  },
+  {
+    "code": "F5",
+    "name": "International Relations, National Security, and International Political Economy"
+  },
+  {
+    "code": "F50",
+    "name": "General"
+  },
+  {
+    "code": "F51",
+    "name": "International Conflicts • Negotiations • Sanctions"
+  },
+  {
+    "code": "F52",
+    "name": "National Security • Economic Nationalism"
+  },
+  {
+    "code": "F53",
+    "name": "International Agreements and Observance • International Organizations"
+  },
+  {
+    "code": "F54",
+    "name": "Colonialism • Imperialism • Postcolonialism"
+  },
+  {
+    "code": "F55",
+    "name": "International Institutional Arrangements"
+  },
+  {
+    "code": "F59",
+    "name": "Other"
+  },
+  {
+    "code": "F6",
+    "name": "Economic Impacts of Globalization"
+  },
+  {
+    "code": "F60",
+    "name": "General"
+  },
+  {
+    "code": "F61",
+    "name": "Microeconomic Impacts"
+  },
+  {
+    "code": "F62",
+    "name": "Macroeconomic Impacts"
+  },
+  {
+    "code": "F63",
+    "name": "Economic Development"
+  },
+  {
+    "code": "F64",
+    "name": "Environment"
+  },
+  {
+    "code": "F65",
+    "name": "Finance"
+  },
+  {
+    "code": "F66",
+    "name": "Labor"
+  },
+  {
+    "code": "F68",
+    "name": "Policy"
+  },
+  {
+    "code": "F69",
+    "name": "Other"
+  },
+  {
+    "code": "G",
+    "name": "Financial Economics"
+  },
+  {
+    "code": "G0",
+    "name": "General"
+  },
+  {
+    "code": "G00",
+    "name": "General"
+  },
+  {
+    "code": "G01",
+    "name": "Financial Crises"
+  },
+  {
+    "code": "G1",
+    "name": "General Financial Markets"
+  },
+  {
+    "code": "G10",
+    "name": "General"
+  },
+  {
+    "code": "G11",
+    "name": "Portfolio Choice • Investment Decisions"
+  },
+  {
+    "code": "G12",
+    "name": "Asset Pricing • Trading Volume • Bond Interest Rates"
+  },
+  {
+    "code": "G13",
+    "name": "Contingent Pricing • Futures Pricing"
+  },
+  {
+    "code": "G14",
+    "name": "Information and Market Efficiency • Event Studies • Insider Trading"
+  },
+  {
+    "code": "G15",
+    "name": "International Financial Markets"
+  },
+  {
+    "code": "G17",
+    "name": "Financial Forecasting and Simulation"
+  },
+  {
+    "code": "G18",
+    "name": "Government Policy and Regulation"
+  },
+  {
+    "code": "G19",
+    "name": "Other"
+  },
+  {
+    "code": "G2",
+    "name": "Financial Institutions and Services"
+  },
+  {
+    "code": "G20",
+    "name": "General"
+  },
+  {
+    "code": "G21",
+    "name": "Banks • Depository Institutions • Micro Finance Institutions • Mortgages"
+  },
+  {
+    "code": "G22",
+    "name": "Insurance • Insurance Companies • Actuarial Studies"
+  },
+  {
+    "code": "G23",
+    "name": "Non-bank Financial Institutions • Financial Instruments • Institutional Investors"
+  },
+  {
+    "code": "G24",
+    "name": "Investment Banking • Venture Capital • Brokerage • Ratings and Ratings Agencies"
+  },
+  {
+    "code": "G28",
+    "name": "Government Policy and Regulation"
+  },
+  {
+    "code": "G29",
+    "name": "Other"
+  },
+  {
+    "code": "G3",
+    "name": "Corporate Finance and Governance"
+  },
+  {
+    "code": "G30",
+    "name": "General"
+  },
+  {
+    "code": "G31",
+    "name": "Capital Budgeting • Fixed Investment and Inventory Studies • Capacity"
+  },
+  {
+    "code": "G32",
+    "name": "Financing Policy • Financial Risk and Risk Management • Capital and Ownership Structure • Value of Firms • Goodwill"
+  },
+  {
+    "code": "G33",
+    "name": "Bankruptcy • Liquidation"
+  },
+  {
+    "code": "G34",
+    "name": "Mergers • Acquisitions • Restructuring • Corporate Governance"
+  },
+  {
+    "code": "G35",
+    "name": "Payout Policy"
+  },
+  {
+    "code": "G38",
+    "name": "Government Policy and Regulation"
+  },
+  {
+    "code": "G39",
+    "name": "Other"
+  },
+  {
+    "code": "G4",
+    "name": "Behavioral Finance"
+  },
+  {
+    "code": "G40",
+    "name": "General"
+  },
+  {
+    "code": "G41",
+    "name": "Role and Effects of Psychological, Emotional, Social, and Cognitive Factors on Decision Making in Financial Markets"
+  },
+  {
+    "code": "G5",
+    "name": "Household Finance"
+  },
+  {
+    "code": "G50",
+    "name": "General"
+  },
+  {
+    "code": "G51",
+    "name": "Household Saving, Borrowing, Debt, and Wealth"
+  },
+  {
+    "code": "G52",
+    "name": "Insurance"
+  },
+  {
+    "code": "G53",
+    "name": "Financial Literacy"
+  },
+  {
+    "code": "G59",
+    "name": "Other"
+  },
+  {
+    "code": "H",
+    "name": "Public Economics"
+  },
+  {
+    "code": "H0",
+    "name": "General"
+  },
+  {
+    "code": "H00",
+    "name": "General"
+  },
+  {
+    "code": "H1",
+    "name": "Structure and Scope of Government"
+  },
+  {
+    "code": "H10",
+    "name": "General"
+  },
+  {
+    "code": "H11",
+    "name": "Structure, Scope, and Performance of Government"
+  },
+  {
+    "code": "H12",
+    "name": "Crisis Management"
+  },
+  {
+    "code": "H13",
+    "name": "Economics of Eminent Domain • Expropriation • Nationalization"
+  },
+  {
+    "code": "H19",
+    "name": "Other"
+  },
+  {
+    "code": "H2",
+    "name": "Taxation, Subsidies, and Revenue"
+  },
+  {
+    "code": "H20",
+    "name": "General"
+  },
+  {
+    "code": "H21",
+    "name": "Efficiency • Optimal Taxation"
+  },
+  {
+    "code": "H22",
+    "name": "Incidence"
+  },
+  {
+    "code": "H23",
+    "name": "Externalities • Redistributive Effects • Environmental Taxes and Subsidies"
+  },
+  {
+    "code": "H24",
+    "name": "Personal Income and Other Nonbusiness Taxes and Subsidies"
+  },
+  {
+    "code": "H25",
+    "name": "Business Taxes and Subsidies"
+  },
+  {
+    "code": "H26",
+    "name": "Tax Evasion and Avoidance"
+  },
+  {
+    "code": "H27",
+    "name": "Other Sources of Revenue"
+  },
+  {
+    "code": "H29",
+    "name": "Other"
+  },
+  {
+    "code": "H3",
+    "name": "Fiscal Policies and Behavior of Economic Agents"
+  },
+  {
+    "code": "H30",
+    "name": "General"
+  },
+  {
+    "code": "H31",
+    "name": "Household"
+  },
+  {
+    "code": "H32",
+    "name": "Firm"
+  },
+  {
+    "code": "H39",
+    "name": "Other"
+  },
+  {
+    "code": "H4",
+    "name": "Publicly Provided Goods"
+  },
+  {
+    "code": "H40",
+    "name": "General"
+  },
+  {
+    "code": "H41",
+    "name": "Public Goods"
+  },
+  {
+    "code": "H42",
+    "name": "Publicly Provided Private Goods"
+  },
+  {
+    "code": "H43",
+    "name": "Project Evaluation • Social Discount Rate"
+  },
+  {
+    "code": "H44",
+    "name": "Publicly Provided Goods: Mixed Markets"
+  },
+  {
+    "code": "H49",
+    "name": "Other"
+  },
+  {
+    "code": "H5",
+    "name": "National Government Expenditures and Related Policies"
+  },
+  {
+    "code": "H50",
+    "name": "General"
+  },
+  {
+    "code": "H51",
+    "name": "Government Expenditures and Health"
+  },
+  {
+    "code": "H52",
+    "name": "Government Expenditures and Education"
+  },
+  {
+    "code": "H53",
+    "name": "Government Expenditures and Welfare Programs"
+  },
+  {
+    "code": "H54",
+    "name": "Infrastructures • Other Public Investment and Capital Stock"
+  },
+  {
+    "code": "H55",
+    "name": "Social Security and Public Pensions"
+  },
+  {
+    "code": "H56",
+    "name": "National Security and War"
+  },
+  {
+    "code": "H57",
+    "name": "Procurement"
+  },
+  {
+    "code": "H59",
+    "name": "Other"
+  },
+  {
+    "code": "H6",
+    "name": "National Budget, Deficit, and Debt"
+  },
+  {
+    "code": "H60",
+    "name": "General"
+  },
+  {
+    "code": "H61",
+    "name": "Budget • Budget Systems"
+  },
+  {
+    "code": "H62",
+    "name": "Deficit • Surplus"
+  },
+  {
+    "code": "H63",
+    "name": "Debt • Debt Management • Sovereign Debt"
+  },
+  {
+    "code": "H68",
+    "name": "Forecasts of Budgets, Deficits, and Debt"
+  },
+  {
+    "code": "H69",
+    "name": "Other"
+  },
+  {
+    "code": "H7",
+    "name": "State and Local Government • Intergovernmental Relations"
+  },
+  {
+    "code": "H70",
+    "name": "General"
+  },
+  {
+    "code": "H71",
+    "name": "State and Local Taxation, Subsidies, and Revenue"
+  },
+  {
+    "code": "H72",
+    "name": "State and Local Budget and Expenditures"
+  },
+  {
+    "code": "H73",
+    "name": "Interjurisdictional Differentials and Their Effects"
+  },
+  {
+    "code": "H74",
+    "name": "State and Local Borrowing"
+  },
+  {
+    "code": "H75",
+    "name": "State and Local Government: Health • Education • Welfare • Public Pensions"
+  },
+  {
+    "code": "H76",
+    "name": "State and Local Government: Other Expenditure Categories"
+  },
+  {
+    "code": "H77",
+    "name": "Intergovernmental Relations • Federalism • Secession"
+  },
+  {
+    "code": "H79",
+    "name": "Other"
+  },
+  {
+    "code": "H8",
+    "name": "Miscellaneous Issues"
+  },
+  {
+    "code": "H80",
+    "name": "General"
+  },
+  {
+    "code": "H81",
+    "name": "Governmental Loans • Loan Guarantees • Credits • Grants • Bailouts"
+  },
+  {
+    "code": "H82",
+    "name": "Governmental Property"
+  },
+  {
+    "code": "H83",
+    "name": "Public Administration • Public Sector Accounting and Audits"
+  },
+  {
+    "code": "H84",
+    "name": "Disaster Aid"
+  },
+  {
+    "code": "H87",
+    "name": "International Fiscal Issues • International Public Goods"
+  },
+  {
+    "code": "H89",
+    "name": "Other"
+  },
+  {
+    "code": "I",
+    "name": "Health, Education, and Welfare"
+  },
+  {
+    "code": "I0",
+    "name": "General"
+  },
+  {
+    "code": "I00",
+    "name": "General"
+  },
+  {
+    "code": "I1",
+    "name": "Health"
+  },
+  {
+    "code": "I10",
+    "name": "General"
+  },
+  {
+    "code": "I11",
+    "name": "Analysis of Health Care Markets"
+  },
+  {
+    "code": "I12",
+    "name": "Health Behavior"
+  },
+  {
+    "code": "I13",
+    "name": "Health Insurance, Public and Private"
+  },
+  {
+    "code": "I14",
+    "name": "Health and Inequality"
+  },
+  {
+    "code": "I15",
+    "name": "Health and Economic Development"
+  },
+  {
+    "code": "I18",
+    "name": "Government Policy • Regulation • Public Health"
+  },
+  {
+    "code": "I19",
+    "name": "Other"
+  },
+  {
+    "code": "I2",
+    "name": "Education and Research Institutions"
+  },
+  {
+    "code": "I20",
+    "name": "General"
+  },
+  {
+    "code": "I21",
+    "name": "Analysis of Education"
+  },
+  {
+    "code": "I22",
+    "name": "Educational Finance • Financial Aid"
+  },
+  {
+    "code": "I23",
+    "name": "Higher Education • Research Institutions"
+  },
+  {
+    "code": "I24",
+    "name": "Education and Inequality"
+  },
+  {
+    "code": "I25",
+    "name": "Education and Economic Development"
+  },
+  {
+    "code": "I26",
+    "name": "Returns to Education"
+  },
+  {
+    "code": "I28",
+    "name": "Government Policy"
+  },
+  {
+    "code": "I29",
+    "name": "Other"
+  },
+  {
+    "code": "I3",
+    "name": "Welfare, Well-Being, and Poverty"
+  },
+  {
+    "code": "I30",
+    "name": "General"
+  },
+  {
+    "code": "I31",
+    "name": "General Welfare, Well-Being"
+  },
+  {
+    "code": "I32",
+    "name": "Measurement and Analysis of Poverty"
+  },
+  {
+    "code": "I38",
+    "name": "Government Policy • Provision and Effects of Welfare Programs"
+  },
+  {
+    "code": "I39",
+    "name": "Other"
+  },
+  {
+    "code": "J",
+    "name": "Labor and Demographic Economics"
+  },
+  {
+    "code": "J0",
+    "name": "General"
+  },
+  {
+    "code": "J00",
+    "name": "General"
+  },
+  {
+    "code": "J01",
+    "name": "Labor Economics: General"
+  },
+  {
+    "code": "J08",
+    "name": "Labor Economics Policies"
+  },
+  {
+    "code": "J1",
+    "name": "Demographic Economics"
+  },
+  {
+    "code": "J10",
+    "name": "General"
+  },
+  {
+    "code": "J11",
+    "name": "Demographic Trends, Macroeconomic Effects, and Forecasts"
+  },
+  {
+    "code": "J12",
+    "name": "Marriage • Marital Dissolution • Family Structure • Domestic Abuse"
+  },
+  {
+    "code": "J13",
+    "name": "Fertility • Family Planning • Child Care • Children • Youth"
+  },
+  {
+    "code": "J14",
+    "name": "Economics of the Elderly • Economics of Disability • Non-Labor Market Discrimination"
+  },
+  {
+    "code": "J15",
+    "name": "Economics of Minorities, Races, Indigenous Peoples, and Immigrants • Non-labor Discrimination"
+  },
+  {
+    "code": "J16",
+    "name": "Economics of Gender • Non-labor Discrimination"
+  },
+  {
+    "code": "J17",
+    "name": "Value of Life • Forgone Income"
+  },
+  {
+    "code": "J18",
+    "name": "Public Policy"
+  },
+  {
+    "code": "J19",
+    "name": "Other"
+  },
+  {
+    "code": "J2",
+    "name": "Demand and Supply of Labor"
+  },
+  {
+    "code": "J20",
+    "name": "General"
+  },
+  {
+    "code": "J21",
+    "name": "Labor Force and Employment, Size, and Structure"
+  },
+  {
+    "code": "J22",
+    "name": "Time Allocation and Labor Supply"
+  },
+  {
+    "code": "J23",
+    "name": "Labor Demand"
+  },
+  {
+    "code": "J24",
+    "name": "Human Capital • Skills • Occupational Choice • Labor Productivity"
+  },
+  {
+    "code": "J26",
+    "name": "Retirement • Retirement Policies"
+  },
+  {
+    "code": "J28",
+    "name": "Safety • Job Satisfaction • Related Public Policy"
+  },
+  {
+    "code": "J29",
+    "name": "Other"
+  },
+  {
+    "code": "J3",
+    "name": "Wages, Compensation, and Labor Costs"
+  },
+  {
+    "code": "J30",
+    "name": "General"
+  },
+  {
+    "code": "J31",
+    "name": "Wage Level and Structure • Wage Differentials"
+  },
+  {
+    "code": "J32",
+    "name": "Nonwage Labor Costs and Benefits • Retirement Plans • Private Pensions"
+  },
+  {
+    "code": "J33",
+    "name": "Compensation Packages • Payment Methods"
+  },
+  {
+    "code": "J38",
+    "name": "Public Policy"
+  },
+  {
+    "code": "J39",
+    "name": "Other"
+  },
+  {
+    "code": "J4",
+    "name": "Particular Labor Markets"
+  },
+  {
+    "code": "J40",
+    "name": "General"
+  },
+  {
+    "code": "J41",
+    "name": "Labor Contracts"
+  },
+  {
+    "code": "J42",
+    "name": "Monopsony • Segmented Labor Markets"
+  },
+  {
+    "code": "J43",
+    "name": "Agricultural Labor Markets"
+  },
+  {
+    "code": "J44",
+    "name": "Professional Labor Markets • Occupational Licensing"
+  },
+  {
+    "code": "J45",
+    "name": "Public Sector Labor Markets"
+  },
+  {
+    "code": "J46",
+    "name": "Informal Labor Markets"
+  },
+  {
+    "code": "J47",
+    "name": "Coercive Labor Markets"
+  },
+  {
+    "code": "J48",
+    "name": "Public Policy"
+  },
+  {
+    "code": "J49",
+    "name": "Other"
+  },
+  {
+    "code": "J5",
+    "name": "Labor–Management Relations, Trade Unions, and Collective Bargaining"
+  },
+  {
+    "code": "J50",
+    "name": "General"
+  },
+  {
+    "code": "J51",
+    "name": "Trade Unions: Objectives, Structure, and Effects"
+  },
+  {
+    "code": "J52",
+    "name": "Dispute Resolution: Strikes, Arbitration, and Mediation • Collective Bargaining"
+  },
+  {
+    "code": "J53",
+    "name": "Labor–Management Relations • Industrial Jurisprudence"
+  },
+  {
+    "code": "J54",
+    "name": "Producer Cooperatives • Labor Managed Firms • Employee Ownership"
+  },
+  {
+    "code": "J58",
+    "name": "Public Policy"
+  },
+  {
+    "code": "J59",
+    "name": "Other"
+  },
+  {
+    "code": "J6",
+    "name": "Mobility, Unemployment, Vacancies, and Immigrant Workers"
+  },
+  {
+    "code": "J60",
+    "name": "General"
+  },
+  {
+    "code": "J61",
+    "name": "Geographic Labor Mobility • Immigrant Workers"
+  },
+  {
+    "code": "J62",
+    "name": "Job, Occupational, and Intergenerational Mobility"
+  },
+  {
+    "code": "J63",
+    "name": "Turnover • Vacancies • Layoffs"
+  },
+  {
+    "code": "J64",
+    "name": "Unemployment: Models, Duration, Incidence, and Job Search"
+  },
+  {
+    "code": "J65",
+    "name": "Unemployment Insurance • Severance Pay • Plant Closings"
+  },
+  {
+    "code": "J68",
+    "name": "Public Policy"
+  },
+  {
+    "code": "J69",
+    "name": "Other"
+  },
+  {
+    "code": "J7",
+    "name": "Labor Discrimination"
+  },
+  {
+    "code": "J70",
+    "name": "General"
+  },
+  {
+    "code": "J71",
+    "name": "Discrimination"
+  },
+  {
+    "code": "J78",
+    "name": "Public Policy"
+  },
+  {
+    "code": "J79",
+    "name": "Other"
+  },
+  {
+    "code": "J8",
+    "name": "Labor Standards: National and International"
+  },
+  {
+    "code": "J80",
+    "name": "General"
+  },
+  {
+    "code": "J81",
+    "name": "Working Conditions"
+  },
+  {
+    "code": "J82",
+    "name": "Labor Force Composition"
+  },
+  {
+    "code": "J83",
+    "name": "Workers' Rights"
+  },
+  {
+    "code": "J88",
+    "name": "Public Policy"
+  },
+  {
+    "code": "J89",
+    "name": "Other"
+  },
+  {
+    "code": "K",
+    "name": "Law and Economics"
+  },
+  {
+    "code": "K0",
+    "name": "General"
+  },
+  {
+    "code": "K00",
+    "name": "General"
+  },
+  {
+    "code": "K1",
+    "name": "Basic Areas of Law"
+  },
+  {
+    "code": "K10",
+    "name": "General"
+  },
+  {
+    "code": "K11",
+    "name": "Property Law"
+  },
+  {
+    "code": "K12",
+    "name": "Contract Law"
+  },
+  {
+    "code": "K13",
+    "name": "Tort Law and Product Liability • Forensic Economics"
+  },
+  {
+    "code": "K14",
+    "name": "Criminal Law"
+  },
+  {
+    "code": "K15",
+    "name": "Civil Law • Common Law"
+  },
+  {
+    "code": "K16",
+    "name": "Election Law"
+  },
+  {
+    "code": "K19",
+    "name": "Other"
+  },
+  {
+    "code": "K2",
+    "name": "Regulation and Business Law"
+  },
+  {
+    "code": "K20",
+    "name": "General"
+  },
+  {
+    "code": "K21",
+    "name": "Antitrust Law"
+  },
+  {
+    "code": "K22",
+    "name": "Business and Securities Law"
+  },
+  {
+    "code": "K23",
+    "name": "Regulated Industries and Administrative Law"
+  },
+  {
+    "code": "K24",
+    "name": "Cyber Law"
+  },
+  {
+    "code": "K25",
+    "name": "Real Estate Law"
+  },
+  {
+    "code": "K29",
+    "name": "Other"
+  },
+  {
+    "code": "K3",
+    "name": "Other Substantive Areas of Law"
+  },
+  {
+    "code": "K30",
+    "name": "General"
+  },
+  {
+    "code": "K31",
+    "name": "Labor Law"
+  },
+  {
+    "code": "K32",
+    "name": "Energy, Environmental, Health, and Safety Law"
+  },
+  {
+    "code": "K33",
+    "name": "International Law"
+  },
+  {
+    "code": "K34",
+    "name": "Tax Law"
+  },
+  {
+    "code": "K35",
+    "name": "Personal Bankruptcy Law"
+  },
+  {
+    "code": "K36",
+    "name": "Family and Personal Law"
+  },
+  {
+    "code": "K37",
+    "name": "Immigration Law"
+  },
+  {
+    "code": "K38",
+    "name": "Human Rights Law • Gender Law • Animal Rights Law"
+  },
+  {
+    "code": "K39",
+    "name": "Other"
+  },
+  {
+    "code": "K4",
+    "name": "Legal Procedure, the Legal System, and Illegal Behavior"
+  },
+  {
+    "code": "K40",
+    "name": "General"
+  },
+  {
+    "code": "K41",
+    "name": "Litigation Process"
+  },
+  {
+    "code": "K42",
+    "name": "Illegal Behavior and the Enforcement of Law"
+  },
+  {
+    "code": "K49",
+    "name": "Other"
+  },
+  {
+    "code": "L",
+    "name": "Industrial Organization"
+  },
+  {
+    "code": "L0",
+    "name": "General"
+  },
+  {
+    "code": "L00",
+    "name": "General"
+  },
+  {
+    "code": "L1",
+    "name": "Market Structure, Firm Strategy, and Market Performance"
+  },
+  {
+    "code": "L10",
+    "name": "General"
+  },
+  {
+    "code": "L11",
+    "name": "Production, Pricing, and Market Structure • Size Distribution of Firms"
+  },
+  {
+    "code": "L12",
+    "name": "Monopoly • Monopolization Strategies"
+  },
+  {
+    "code": "L13",
+    "name": "Oligopoly and Other Imperfect Markets"
+  },
+  {
+    "code": "L14",
+    "name": "Transactional Relationships • Contracts and Reputation • Networks"
+  },
+  {
+    "code": "L15",
+    "name": "Information and Product Quality • Standardization and Compatibility"
+  },
+  {
+    "code": "L16",
+    "name": "Industrial Organization and Macroeconomics: Industrial Structure and Structural Change • Industrial Price Indices"
+  },
+  {
+    "code": "L17",
+    "name": "Open Source Products and Markets"
+  },
+  {
+    "code": "L19",
+    "name": "Other"
+  },
+  {
+    "code": "L2",
+    "name": "Firm Objectives, Organization, and Behavior"
+  },
+  {
+    "code": "L20",
+    "name": "General"
+  },
+  {
+    "code": "L21",
+    "name": "Business Objectives of the Firm"
+  },
+  {
+    "code": "L22",
+    "name": "Firm Organization and Market Structure"
+  },
+  {
+    "code": "L23",
+    "name": "Organization of Production"
+  },
+  {
+    "code": "L24",
+    "name": "Contracting Out • Joint Ventures • Technology Licensing"
+  },
+  {
+    "code": "L25",
+    "name": "Firm Performance: Size, Diversification, and Scope"
+  },
+  {
+    "code": "L26",
+    "name": "Entrepreneurship"
+  },
+  {
+    "code": "L29",
+    "name": "Other"
+  },
+  {
+    "code": "L3",
+    "name": "Nonprofit Organizations and Public Enterprise"
+  },
+  {
+    "code": "L30",
+    "name": "General"
+  },
+  {
+    "code": "L31",
+    "name": "Nonprofit Institutions • NGOs • Social Entrepreneurship"
+  },
+  {
+    "code": "L32",
+    "name": "Public Enterprises • Public-Private Enterprises"
+  },
+  {
+    "code": "L33",
+    "name": "Comparison of Public and Private Enterprises and Nonprofit Institutions • Privatization • Contracting Out"
+  },
+  {
+    "code": "L38",
+    "name": "Public Policy"
+  },
+  {
+    "code": "L39",
+    "name": "Other"
+  },
+  {
+    "code": "L4",
+    "name": "Antitrust Issues and Policies"
+  },
+  {
+    "code": "L40",
+    "name": "General"
+  },
+  {
+    "code": "L41",
+    "name": "Monopolization • Horizontal Anticompetitive Practices"
+  },
+  {
+    "code": "L42",
+    "name": "Vertical Restraints • Resale Price Maintenance • Quantity Discounts"
+  },
+  {
+    "code": "L43",
+    "name": "Legal Monopolies and Regulation or Deregulation"
+  },
+  {
+    "code": "L44",
+    "name": "Antitrust Policy and Public Enterprises, Nonprofit Institutions, and Professional Organizations"
+  },
+  {
+    "code": "L49",
+    "name": "Other"
+  },
+  {
+    "code": "L5",
+    "name": "Regulation and Industrial Policy"
+  },
+  {
+    "code": "L50",
+    "name": "General"
+  },
+  {
+    "code": "L51",
+    "name": "Economics of Regulation"
+  },
+  {
+    "code": "L52",
+    "name": "Industrial Policy • Sectoral Planning Methods"
+  },
+  {
+    "code": "L53",
+    "name": "Enterprise Policy"
+  },
+  {
+    "code": "L59",
+    "name": "Other"
+  },
+  {
+    "code": "L6",
+    "name": "Industry Studies: Manufacturing"
+  },
+  {
+    "code": "L60",
+    "name": "General"
+  },
+  {
+    "code": "L61",
+    "name": "Metals and Metal Products • Cement • Glass • Ceramics"
+  },
+  {
+    "code": "L62",
+    "name": "Automobiles • Other Transportation Equipment • Related Parts and Equipment"
+  },
+  {
+    "code": "L63",
+    "name": "Microelectronics • Computers • Communications Equipment"
+  },
+  {
+    "code": "L64",
+    "name": "Other Machinery • Business Equipment • Armaments"
+  },
+  {
+    "code": "L65",
+    "name": "Chemicals • Rubber • Drugs • Biotechnology • Plastics"
+  },
+  {
+    "code": "L66",
+    "name": "Food • Beverages • Cosmetics • Tobacco • Wine and Spirits"
+  },
+  {
+    "code": "L67",
+    "name": "Other Consumer Nondurables: Clothing, Textiles, Shoes, and Leather Goods; Household Goods; Sports Equipment"
+  },
+  {
+    "code": "L68",
+    "name": "Appliances • Furniture • Other Consumer Durables"
+  },
+  {
+    "code": "L69",
+    "name": "Other"
+  },
+  {
+    "code": "L7",
+    "name": "Industry Studies: Primary Products and Construction"
+  },
+  {
+    "code": "L70",
+    "name": "General"
+  },
+  {
+    "code": "L71",
+    "name": "Mining, Extraction, and Refining: Hydrocarbon Fuels"
+  },
+  {
+    "code": "L72",
+    "name": "Mining, Extraction, and Refining: Other Nonrenewable Resources"
+  },
+  {
+    "code": "L73",
+    "name": "Forest Products"
+  },
+  {
+    "code": "L74",
+    "name": "Construction"
+  },
+  {
+    "code": "L78",
+    "name": "Government Policy"
+  },
+  {
+    "code": "L79",
+    "name": "Other"
+  },
+  {
+    "code": "L8",
+    "name": "Industry Studies: Services"
+  },
+  {
+    "code": "L80",
+    "name": "General"
+  },
+  {
+    "code": "L81",
+    "name": "Retail and Wholesale Trade • e-Commerce"
+  },
+  {
+    "code": "L82",
+    "name": "Entertainment • Media"
+  },
+  {
+    "code": "L83",
+    "name": "Sports • Gambling • Restaurants • Recreation • Tourism"
+  },
+  {
+    "code": "L84",
+    "name": "Personal, Professional, and Business Services"
+  },
+  {
+    "code": "L85",
+    "name": "Real Estate Services"
+  },
+  {
+    "code": "L86",
+    "name": "Information and Internet Services • Computer Software"
+  },
+  {
+    "code": "L87",
+    "name": "Postal and Delivery Services"
+  },
+  {
+    "code": "L88",
+    "name": "Government Policy"
+  },
+  {
+    "code": "L89",
+    "name": "Other"
+  },
+  {
+    "code": "L9",
+    "name": "Industry Studies: Transportation and Utilities"
+  },
+  {
+    "code": "L90",
+    "name": "General"
+  },
+  {
+    "code": "L91",
+    "name": "Transportation: General"
+  },
+  {
+    "code": "L92",
+    "name": "Railroads and Other Surface Transportation"
+  },
+  {
+    "code": "L93",
+    "name": "Air Transportation"
+  },
+  {
+    "code": "L94",
+    "name": "Electric Utilities"
+  },
+  {
+    "code": "L95",
+    "name": "Gas Utilities • Pipelines • Water Utilities"
+  },
+  {
+    "code": "L96",
+    "name": "Telecommunications"
+  },
+  {
+    "code": "L97",
+    "name": "Utilities: General"
+  },
+  {
+    "code": "L98",
+    "name": "Government Policy"
+  },
+  {
+    "code": "L99",
+    "name": "Other"
+  },
+  {
+    "code": "M",
+    "name": "Business Administration and Business Economics • Marketing • Accounting • Personnel Economics"
+  },
+  {
+    "code": "M0",
+    "name": "General"
+  },
+  {
+    "code": "M00",
+    "name": "General"
+  },
+  {
+    "code": "M1",
+    "name": "Business Administration"
+  },
+  {
+    "code": "M10",
+    "name": "General"
+  },
+  {
+    "code": "M11",
+    "name": "Production Management"
+  },
+  {
+    "code": "M12",
+    "name": "Personnel Management • Executives; Executive Compensation"
+  },
+  {
+    "code": "M13",
+    "name": "New Firms • Startups"
+  },
+  {
+    "code": "M14",
+    "name": "Corporate Culture • Diversity • Social Responsibility"
+  },
+  {
+    "code": "M15",
+    "name": "IT Management"
+  },
+  {
+    "code": "M16",
+    "name": "International Business Administration"
+  },
+  {
+    "code": "M19",
+    "name": "Other"
+  },
+  {
+    "code": "M2",
+    "name": "Business Economics"
+  },
+  {
+    "code": "M20",
+    "name": "General"
+  },
+  {
+    "code": "M21",
+    "name": "Business Economics"
+  },
+  {
+    "code": "M29",
+    "name": "Other"
+  },
+  {
+    "code": "M3",
+    "name": "Marketing and Advertising"
+  },
+  {
+    "code": "M30",
+    "name": "General"
+  },
+  {
+    "code": "M31",
+    "name": "Marketing"
+  },
+  {
+    "code": "M37",
+    "name": "Advertising"
+  },
+  {
+    "code": "M38",
+    "name": "Government Policy and Regulation"
+  },
+  {
+    "code": "M39",
+    "name": "Other"
+  },
+  {
+    "code": "M4",
+    "name": "Accounting and Auditing"
+  },
+  {
+    "code": "M40",
+    "name": "General"
+  },
+  {
+    "code": "M41",
+    "name": "Accounting"
+  },
+  {
+    "code": "M42",
+    "name": "Auditing"
+  },
+  {
+    "code": "M48",
+    "name": "Government Policy and Regulation"
+  },
+  {
+    "code": "M49",
+    "name": "Other"
+  },
+  {
+    "code": "M5",
+    "name": "Personnel Economics"
+  },
+  {
+    "code": "M50",
+    "name": "General"
+  },
+  {
+    "code": "M51",
+    "name": "Firm Employment Decisions • Promotions"
+  },
+  {
+    "code": "M52",
+    "name": "Compensation and Compensation Methods and Their Effects"
+  },
+  {
+    "code": "M53",
+    "name": "Training"
+  },
+  {
+    "code": "M54",
+    "name": "Labor Management"
+  },
+  {
+    "code": "M55",
+    "name": "Labor Contracting Devices"
+  },
+  {
+    "code": "M59",
+    "name": "Other"
+  },
+  {
+    "code": "N",
+    "name": "Economic History"
+  },
+  {
+    "code": "N0",
+    "name": "General"
+  },
+  {
+    "code": "N00",
+    "name": "General"
+  },
+  {
+    "code": "N01",
+    "name": "Development of the Discipline: Historiographical; Sources and Methods"
+  },
+  {
+    "code": "N1",
+    "name": "Macroeconomics and Monetary Economics • Industrial Structure • Growth • Fluctuations"
+  },
+  {
+    "code": "N10",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N11",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N12",
+    "name": "U.S. • Canada: 1913–"
+  },
+  {
+    "code": "N13",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N14",
+    "name": "Europe: 1913–"
+  },
+  {
+    "code": "N15",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N16",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N17",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "N2",
+    "name": "Financial Markets and Institutions"
+  },
+  {
+    "code": "N20",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N21",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N22",
+    "name": "U.S. • Canada: 1913–"
+  },
+  {
+    "code": "N23",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N24",
+    "name": "Europe: 1913–"
+  },
+  {
+    "code": "N25",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N26",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N27",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "N3",
+    "name": "Labor and Consumers, Demography, Education, Health, Welfare, Income, Wealth, Religion, and Philanthropy"
+  },
+  {
+    "code": "N30",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N31",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N32",
+    "name": "U.S. • Canada: 1913-"
+  },
+  {
+    "code": "N33",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N34",
+    "name": "Europe: 1913-"
+  },
+  {
+    "code": "N35",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N36",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N37",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "N4",
+    "name": "Government, War, Law, International Relations, and Regulation"
+  },
+  {
+    "code": "N40",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N41",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N42",
+    "name": "U.S. • Canada: 1913–"
+  },
+  {
+    "code": "N43",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N44",
+    "name": "Europe: 1913–"
+  },
+  {
+    "code": "N45",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N46",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N47",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "N5",
+    "name": "Agriculture, Natural Resources, Environment, and Extractive Industries"
+  },
+  {
+    "code": "N50",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N51",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N52",
+    "name": "U.S. • Canada: 1913–"
+  },
+  {
+    "code": "N53",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N54",
+    "name": "Europe: 1913–"
+  },
+  {
+    "code": "N55",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N56",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N57",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "N6",
+    "name": "Manufacturing and Construction"
+  },
+  {
+    "code": "N60",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N61",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N62",
+    "name": "U.S. • Canada: 1913–"
+  },
+  {
+    "code": "N63",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N64",
+    "name": "Europe: 1913–"
+  },
+  {
+    "code": "N65",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N66",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N67",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "N7",
+    "name": "Transport, Trade, Energy, Technology, and Other Services"
+  },
+  {
+    "code": "N70",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N71",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N72",
+    "name": "U.S. • Canada: 1913–"
+  },
+  {
+    "code": "N73",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N74",
+    "name": "Europe: 1913–"
+  },
+  {
+    "code": "N75",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N76",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N77",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "N8",
+    "name": "Micro-Business History"
+  },
+  {
+    "code": "N80",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N81",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N82",
+    "name": "U.S. • Canada: 1913–"
+  },
+  {
+    "code": "N83",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N84",
+    "name": "Europe: 1913–"
+  },
+  {
+    "code": "N85",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N86",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N87",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "N9",
+    "name": "Regional and Urban History"
+  },
+  {
+    "code": "N90",
+    "name": "General, International, or Comparative"
+  },
+  {
+    "code": "N91",
+    "name": "U.S. • Canada: Pre-1913"
+  },
+  {
+    "code": "N92",
+    "name": "U.S. • Canada: 1913–"
+  },
+  {
+    "code": "N93",
+    "name": "Europe: Pre-1913"
+  },
+  {
+    "code": "N94",
+    "name": "Europe: 1913–"
+  },
+  {
+    "code": "N95",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "N96",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "N97",
+    "name": "Africa • Oceania"
+  },
+  {
+    "code": "O",
+    "name": "Economic Development, Innovation, Technological Change, and Growth"
+  },
+  {
+    "code": "O1",
+    "name": "Economic Development"
+  },
+  {
+    "code": "O10",
+    "name": "General"
+  },
+  {
+    "code": "O11",
+    "name": "Macroeconomic Analyses of Economic Development"
+  },
+  {
+    "code": "O12",
+    "name": "Microeconomic Analyses of Economic Development"
+  },
+  {
+    "code": "O13",
+    "name": "Agriculture • Natural Resources • Energy • Environment • Other Primary Products"
+  },
+  {
+    "code": "O14",
+    "name": "Industrialization • Manufacturing and Service Industries • Choice of Technology"
+  },
+  {
+    "code": "O15",
+    "name": "Human Resources • Human Development • Income Distribution • Migration"
+  },
+  {
+    "code": "O16",
+    "name": "Financial Markets • Saving and Capital Investment • Corporate Finance and Governance"
+  },
+  {
+    "code": "O17",
+    "name": "Formal and Informal Sectors • Shadow Economy • Institutional Arrangements"
+  },
+  {
+    "code": "O18",
+    "name": "Urban, Rural, Regional, and Transportation Analysis • Housing • Infrastructure"
+  },
+  {
+    "code": "O19",
+    "name": "International Linkages to Development • Role of International Organizations"
+  },
+  {
+    "code": "O2",
+    "name": "Development Planning and Policy"
+  },
+  {
+    "code": "O20",
+    "name": "General"
+  },
+  {
+    "code": "O21",
+    "name": "Planning Models • Planning Policy"
+  },
+  {
+    "code": "O22",
+    "name": "Project Analysis"
+  },
+  {
+    "code": "O23",
+    "name": "Fiscal and Monetary Policy in Development"
+  },
+  {
+    "code": "O24",
+    "name": "Trade Policy • Factor Movement Policy • Foreign Exchange Policy"
+  },
+  {
+    "code": "O25",
+    "name": "Industrial Policy"
+  },
+  {
+    "code": "O29",
+    "name": "Other"
+  },
+  {
+    "code": "O3",
+    "name": "Innovation • Research and Development • Technological Change • Intellectual Property Rights"
+  },
+  {
+    "code": "O30",
+    "name": "General"
+  },
+  {
+    "code": "O31",
+    "name": "Innovation and Invention: Processes and Incentives"
+  },
+  {
+    "code": "O32",
+    "name": "Management of Technological Innovation and R&D"
+  },
+  {
+    "code": "O33",
+    "name": "Technological Change: Choices and Consequences • Diffusion Processes"
+  },
+  {
+    "code": "O34",
+    "name": "Intellectual Property and Intellectual Capital"
+  },
+  {
+    "code": "O35",
+    "name": "Social Innovation"
+  },
+  {
+    "code": "O36",
+    "name": "Open Innovation"
+  },
+  {
+    "code": "O38",
+    "name": "Government Policy"
+  },
+  {
+    "code": "O39",
+    "name": "Other"
+  },
+  {
+    "code": "O4",
+    "name": "Economic Growth and Aggregate Productivity"
+  },
+  {
+    "code": "O40",
+    "name": "General"
+  },
+  {
+    "code": "O41",
+    "name": "One, Two, and Multisector Growth Models"
+  },
+  {
+    "code": "O42",
+    "name": "Monetary Growth Models"
+  },
+  {
+    "code": "O43",
+    "name": "Institutions and Growth"
+  },
+  {
+    "code": "O44",
+    "name": "Environment and Growth"
+  },
+  {
+    "code": "O47",
+    "name": "Empirical Studies of Economic Growth • Aggregate Productivity • Cross-Country Output Convergence"
+  },
+  {
+    "code": "O49",
+    "name": "Other"
+  },
+  {
+    "code": "O5",
+    "name": "Economywide Country Studies"
+  },
+  {
+    "code": "O50",
+    "name": "General"
+  },
+  {
+    "code": "O51",
+    "name": "U.S. • Canada"
+  },
+  {
+    "code": "O52",
+    "name": "Europe"
+  },
+  {
+    "code": "O53",
+    "name": "Asia including Middle East"
+  },
+  {
+    "code": "O54",
+    "name": "Latin America • Caribbean"
+  },
+  {
+    "code": "O55",
+    "name": "Africa"
+  },
+  {
+    "code": "O56",
+    "name": "Oceania"
+  },
+  {
+    "code": "O57",
+    "name": "Comparative Studies of Countries"
+  },
+  {
+    "code": "P",
+    "name": "Political Economy and Comparative Economic Systems"
+  },
+  {
+    "code": "P0",
+    "name": "General"
+  },
+  {
+    "code": "P00",
+    "name": "General"
+  },
+  {
+    "code": "P1",
+    "name": "Capitalist Economies"
+  },
+  {
+    "code": "P10",
+    "name": "General"
+  },
+  {
+    "code": "P11",
+    "name": "Planning, Coordination, and Reform"
+  },
+  {
+    "code": "P12",
+    "name": "Capitalist Enterprises"
+  },
+  {
+    "code": "P13",
+    "name": "Cooperative Enterprises"
+  },
+  {
+    "code": "P14",
+    "name": "Property Rights"
+  },
+  {
+    "code": "P16",
+    "name": "Capitalist Institutions • Welfare State"
+  },
+  {
+    "code": "P17",
+    "name": "Performance and Prospects"
+  },
+  {
+    "code": "P18",
+    "name": "Energy • Environment"
+  },
+  {
+    "code": "P19",
+    "name": "Other"
+  },
+  {
+    "code": "P2",
+    "name": "Socialist and Transition Economies"
+  },
+  {
+    "code": "P20",
+    "name": "General"
+  },
+  {
+    "code": "P21",
+    "name": "Planning, Coordination, and Reform"
+  },
+  {
+    "code": "P22",
+    "name": "Prices"
+  },
+  {
+    "code": "P23",
+    "name": "Factor and Product Markets • Industry Studies • Population"
+  },
+  {
+    "code": "P24",
+    "name": "National Income, Product, and Expenditure • Money • Inflation"
+  },
+  {
+    "code": "P25",
+    "name": "Urban, Rural, and Regional Economics"
+  },
+  {
+    "code": "P26",
+    "name": "Property Rights"
+  },
+  {
+    "code": "P27",
+    "name": "Performance and Prospects"
+  },
+  {
+    "code": "P28",
+    "name": "Natural Resources • Energy • Environment"
+  },
+  {
+    "code": "P29",
+    "name": "Other"
+  },
+  {
+    "code": "P3",
+    "name": "Socialist Institutions and Their Transitions"
+  },
+  {
+    "code": "P30",
+    "name": "General"
+  },
+  {
+    "code": "P31",
+    "name": "Socialist Enterprises and Their Transitions"
+  },
+  {
+    "code": "P32",
+    "name": "Collectives • Communes • Agriculture"
+  },
+  {
+    "code": "P33",
+    "name": "International Trade, Finance, Investment, Relations, and Aid"
+  },
+  {
+    "code": "P34",
+    "name": "Financial Economics"
+  },
+  {
+    "code": "P35",
+    "name": "Public Economics"
+  },
+  {
+    "code": "P36",
+    "name": "Consumer Economics • Health • Education and Training • Welfare, Income, Wealth, and Poverty"
+  },
+  {
+    "code": "P37",
+    "name": "Legal Institutions • Illegal Behavior"
+  },
+  {
+    "code": "P39",
+    "name": "Other"
+  },
+  {
+    "code": "P4",
+    "name": "Other Economic Systems"
+  },
+  {
+    "code": "P40",
+    "name": "General"
+  },
+  {
+    "code": "P41",
+    "name": "Planning, Coordination, and Reform"
+  },
+  {
+    "code": "P42",
+    "name": "Productive Enterprises • Factor and Product Markets • Prices • Population"
+  },
+  {
+    "code": "P43",
+    "name": "Public Economics • Financial Economics"
+  },
+  {
+    "code": "P44",
+    "name": "National Income, Product, and Expenditure • Money • Inflation"
+  },
+  {
+    "code": "P45",
+    "name": "International Trade, Finance, Investment, and Aid"
+  },
+  {
+    "code": "P46",
+    "name": "Consumer Economics • Health • Education and Training • Welfare, Income, Wealth, and Poverty"
+  },
+  {
+    "code": "P47",
+    "name": "Performance and Prospects"
+  },
+  {
+    "code": "P48",
+    "name": "Legal Institutions • Property Rights • Natural Resources • Energy • Environment • Regional Studies"
+  },
+  {
+    "code": "P49",
+    "name": "Other"
+  },
+  {
+    "code": "P5",
+    "name": "Comparative Economic Systems"
+  },
+  {
+    "code": "P50",
+    "name": "General"
+  },
+  {
+    "code": "P51",
+    "name": "Comparative Analysis of Economic Systems"
+  },
+  {
+    "code": "P52",
+    "name": "Comparative Studies of Particular Economies"
+  },
+  {
+    "code": "P59",
+    "name": "Other"
+  },
+  {
+    "code": "Q",
+    "name": "Agricultural and Natural Resource Economics • Environmental and Ecological Economics"
+  },
+  {
+    "code": "Q0",
+    "name": "General"
+  },
+  {
+    "code": "Q00",
+    "name": "General"
+  },
+  {
+    "code": "Q01",
+    "name": "Sustainable Development"
+  },
+  {
+    "code": "Q02",
+    "name": "Commodity Markets"
+  },
+  {
+    "code": "Q1",
+    "name": "Agriculture"
+  },
+  {
+    "code": "Q10",
+    "name": "General"
+  },
+  {
+    "code": "Q11",
+    "name": "Aggregate Supply and Demand Analysis • Prices"
+  },
+  {
+    "code": "Q12",
+    "name": "Micro Analysis of Farm Firms, Farm Households, and Farm Input Markets"
+  },
+  {
+    "code": "Q13",
+    "name": "Agricultural Markets and Marketing • Cooperatives • Agribusiness"
+  },
+  {
+    "code": "Q14",
+    "name": "Agricultural Finance"
+  },
+  {
+    "code": "Q15",
+    "name": "Land Ownership and Tenure • Land Reform • Land Use • Irrigation • Agriculture and Environment"
+  },
+  {
+    "code": "Q16",
+    "name": "R&D • Agricultural Technology • Biofuels • Agricultural Extension Services"
+  },
+  {
+    "code": "Q17",
+    "name": "Agriculture in International Trade"
+  },
+  {
+    "code": "Q18",
+    "name": "Agricultural Policy • Food Policy • Animal Welfare Policy"
+  },
+  {
+    "code": "Q19",
+    "name": "Other"
+  },
+  {
+    "code": "Q2",
+    "name": "Renewable Resources and Conservation"
+  },
+  {
+    "code": "Q20",
+    "name": "General"
+  },
+  {
+    "code": "Q21",
+    "name": "Demand and Supply • Prices"
+  },
+  {
+    "code": "Q22",
+    "name": "Fishery • Aquaculture"
+  },
+  {
+    "code": "Q23",
+    "name": "Forestry"
+  },
+  {
+    "code": "Q24",
+    "name": "Land"
+  },
+  {
+    "code": "Q25",
+    "name": "Water"
+  },
+  {
+    "code": "Q26",
+    "name": "Recreational Aspects of Natural Resources"
+  },
+  {
+    "code": "Q27",
+    "name": "Issues in International Trade"
+  },
+  {
+    "code": "Q28",
+    "name": "Government Policy"
+  },
+  {
+    "code": "Q29",
+    "name": "Other"
+  },
+  {
+    "code": "Q3",
+    "name": "Nonrenewable Resources and Conservation"
+  },
+  {
+    "code": "Q30",
+    "name": "General"
+  },
+  {
+    "code": "Q31",
+    "name": "Demand and Supply • Prices"
+  },
+  {
+    "code": "Q32",
+    "name": "Exhaustible Resources and Economic Development"
+  },
+  {
+    "code": "Q33",
+    "name": "Resource Booms"
+  },
+  {
+    "code": "Q34",
+    "name": "Natural Resources and Domestic and International Conflicts"
+  },
+  {
+    "code": "Q35",
+    "name": "Hydrocarbon Resources"
+  },
+  {
+    "code": "Q37",
+    "name": "Issues in International Trade"
+  },
+  {
+    "code": "Q38",
+    "name": "Government Policy"
+  },
+  {
+    "code": "Q39",
+    "name": "Other"
+  },
+  {
+    "code": "Q4",
+    "name": "Energy"
+  },
+  {
+    "code": "Q40",
+    "name": "General"
+  },
+  {
+    "code": "Q41",
+    "name": "Demand and Supply • Prices"
+  },
+  {
+    "code": "Q42",
+    "name": "Alternative Energy Sources"
+  },
+  {
+    "code": "Q43",
+    "name": "Energy and the Macroeconomy"
+  },
+  {
+    "code": "Q47",
+    "name": "Energy Forecasting"
+  },
+  {
+    "code": "Q48",
+    "name": "Government Policy"
+  },
+  {
+    "code": "Q49",
+    "name": "Other"
+  },
+  {
+    "code": "Q5",
+    "name": "Environmental Economics"
+  },
+  {
+    "code": "Q50",
+    "name": "General"
+  },
+  {
+    "code": "Q51",
+    "name": "Valuation of Environmental Effects"
+  },
+  {
+    "code": "Q52",
+    "name": "Pollution Control Adoption and Costs • Distributional Effects • Employment Effects"
+  },
+  {
+    "code": "Q53",
+    "name": "Air Pollution • Water Pollution • Noise • Hazardous Waste • Solid Waste • Recycling"
+  },
+  {
+    "code": "Q54",
+    "name": "Climate • Natural Disasters and Their Management • Global Warming"
+  },
+  {
+    "code": "Q55",
+    "name": "Technological Innovation"
+  },
+  {
+    "code": "Q56",
+    "name": "Environment and Development • Environment and Trade • Sustainability • Environmental Accounts and Accounting • Environmental Equity • Population Growth"
+  },
+  {
+    "code": "Q57",
+    "name": "Ecological Economics: Ecosystem Services • Biodiversity Conservation • Bioeconomics • Industrial Ecology"
+  },
+  {
+    "code": "Q58",
+    "name": "Government Policy"
+  },
+  {
+    "code": "Q59",
+    "name": "Other"
+  },
+  {
+    "code": "R",
+    "name": "Urban, Rural, Regional, Real Estate, and Transportation Economics"
+  },
+  {
+    "code": "R0",
+    "name": "General"
+  },
+  {
+    "code": "R00",
+    "name": "General"
+  },
+  {
+    "code": "R1",
+    "name": "General Regional Economics"
+  },
+  {
+    "code": "R10",
+    "name": "General"
+  },
+  {
+    "code": "R11",
+    "name": "Regional Economic Activity: Growth, Development, Environmental Issues, and Changes"
+  },
+  {
+    "code": "R12",
+    "name": "Size and Spatial Distributions of Regional Economic Activity"
+  },
+  {
+    "code": "R13",
+    "name": "General Equilibrium and Welfare Economic Analysis of Regional Economies"
+  },
+  {
+    "code": "R14",
+    "name": "Land Use Patterns"
+  },
+  {
+    "code": "R15",
+    "name": "Econometric and Input–Output Models • Other Models"
+  },
+  {
+    "code": "R19",
+    "name": "Other"
+  },
+  {
+    "code": "R2",
+    "name": "Household Analysis"
+  },
+  {
+    "code": "R20",
+    "name": "General"
+  },
+  {
+    "code": "R21",
+    "name": "Housing Demand"
+  },
+  {
+    "code": "R22",
+    "name": "Other Demand"
+  },
+  {
+    "code": "R23",
+    "name": "Regional Migration • Regional Labor Markets • Population • Neighborhood Characteristics"
+  },
+  {
+    "code": "R28",
+    "name": "Government Policy"
+  },
+  {
+    "code": "R29",
+    "name": "Other"
+  },
+  {
+    "code": "R3",
+    "name": "Real Estate Markets, Spatial Production Analysis, and Firm Location"
+  },
+  {
+    "code": "R30",
+    "name": "General"
+  },
+  {
+    "code": "R31",
+    "name": "Housing Supply and Markets"
+  },
+  {
+    "code": "R32",
+    "name": "Other Spatial Production and Pricing Analysis"
+  },
+  {
+    "code": "R33",
+    "name": "Nonagricultural and Nonresidential Real Estate Markets"
+  },
+  {
+    "code": "R38",
+    "name": "Government Policy"
+  },
+  {
+    "code": "R39",
+    "name": "Other"
+  },
+  {
+    "code": "R4",
+    "name": "Transportation Economics"
+  },
+  {
+    "code": "R40",
+    "name": "General"
+  },
+  {
+    "code": "R41",
+    "name": "Transportation: Demand, Supply, and Congestion • Travel Time • Safety and Accidents • Transportation Noise"
+  },
+  {
+    "code": "R42",
+    "name": "Government and Private Investment Analysis • Road Maintenance • Transportation Planning"
+  },
+  {
+    "code": "R48",
+    "name": "Government Pricing and Policy"
+  },
+  {
+    "code": "R49",
+    "name": "Other"
+  },
+  {
+    "code": "R5",
+    "name": "Regional Government Analysis"
+  },
+  {
+    "code": "R50",
+    "name": "General"
+  },
+  {
+    "code": "R51",
+    "name": "Finance in Urban and Rural Economies"
+  },
+  {
+    "code": "R52",
+    "name": "Land Use and Other Regulations"
+  },
+  {
+    "code": "R53",
+    "name": "Public Facility Location Analysis • Public Investment and Capital Stock"
+  },
+  {
+    "code": "R58",
+    "name": "Regional Development Planning and Policy"
+  },
+  {
+    "code": "R59",
+    "name": "Other"
+  },
+  {
+    "code": "Y",
+    "name": "Miscellaneous Categories"
+  },
+  {
+    "code": "Y1",
+    "name": "Data: Tables and Charts"
+  },
+  {
+    "code": "Y10",
+    "name": "Data: Tables and Charts"
+  },
+  {
+    "code": "Y2",
+    "name": "Introductory Material"
+  },
+  {
+    "code": "Y20",
+    "name": "Introductory Material"
+  },
+  {
+    "code": "Y3",
+    "name": "Book Reviews (unclassified)"
+  },
+  {
+    "code": "Y30",
+    "name": "Book Reviews (unclassified)"
+  },
+  {
+    "code": "Y4",
+    "name": "Dissertations (unclassified)"
+  },
+  {
+    "code": "Y40",
+    "name": "Dissertations (unclassified)"
+  },
+  {
+    "code": "Y5",
+    "name": "Further Reading (unclassified)"
+  },
+  {
+    "code": "Y50",
+    "name": "Further Reading (unclassified)"
+  },
+  {
+    "code": "Y6",
+    "name": "Excerpts"
+  },
+  {
+    "code": "Y60",
+    "name": "Excerpts"
+  },
+  {
+    "code": "Y7",
+    "name": "No Author General Discussions"
+  },
+  {
+    "code": "Y70",
+    "name": "No Author General Discussions"
+  },
+  {
+    "code": "Y8",
+    "name": "Related Disciplines"
+  },
+  {
+    "code": "Y80",
+    "name": "Related Disciplines"
+  },
+  {
+    "code": "Y9",
+    "name": "Other"
+  },
+  {
+    "code": "Y90",
+    "name": "Other"
+  },
+  {
+    "code": "Y91",
+    "name": "Pictures and Maps"
+  },
+  {
+    "code": "Y92",
+    "name": "Novels, Self-Help Books, etc."
+  },
+  {
+    "code": "Z",
+    "name": "Other Special Topics"
+  },
+  {
+    "code": "Z0",
+    "name": "General"
+  },
+  {
+    "code": "Z00",
+    "name": "General"
+  },
+  {
+    "code": "Z1",
+    "name": "Cultural Economics • Economic Sociology • Economic Anthropology"
+  },
+  {
+    "code": "Z10",
+    "name": "General"
+  },
+  {
+    "code": "Z11",
+    "name": "Economics of the Arts and Literature"
+  },
+  {
+    "code": "Z12",
+    "name": "Religion"
+  },
+  {
+    "code": "Z13",
+    "name": "Economic Sociology • Economic Anthropology • Language • Social and Economic Stratification"
+  },
+  {
+    "code": "Z18",
+    "name": "Public Policy"
+  },
+  {
+    "code": "Z19",
+    "name": "Other"
+  },
+  {
+    "code": "Z2",
+    "name": "Sports Economics"
+  },
+  {
+    "code": "Z20",
+    "name": "General"
+  },
+  {
+    "code": "Z21",
+    "name": "Industry Studies"
+  },
+  {
+    "code": "Z22",
+    "name": "Labor Issues"
+  },
+  {
+    "code": "Z23",
+    "name": "Finance"
+  },
+  {
+    "code": "Z28",
+    "name": "Policy"
+  },
+  {
+    "code": "Z29",
+    "name": "Other"
+  },
+  {
+    "code": "Z3",
+    "name": "Tourism Economics"
+  },
+  {
+    "code": "Z30",
+    "name": "General"
+  },
+  {
+    "code": "Z31",
+    "name": "Industry Studies"
+  },
+  {
+    "code": "Z32",
+    "name": "Tourism and Development"
+  },
+  {
+    "code": "Z33",
+    "name": "Marketing and Finance"
+  },
+  {
+    "code": "Z38",
+    "name": "Policy"
+  },
+  {
+    "code": "Z39",
+    "name": "Other"
+  }
+]

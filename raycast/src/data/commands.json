@@ -1,0 +1,716 @@
+[
+  {
+    "task": "Open a CSV",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`import delimited \"f.csv\", clear`",
+      "copy": "import delimited \"f.csv\", clear"
+    },
+    "r": {
+      "text": "`df <- read_csv(\"f.csv\")`",
+      "copy": "df <- read_csv(\"f.csv\")"
+    },
+    "python": {
+      "text": "`df = pd.read_csv(\"f.csv\")`",
+      "copy": "df = pd.read_csv(\"f.csv\")"
+    }
+  },
+  {
+    "task": "Open a Stata file",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`use \"f.dta\", clear`",
+      "copy": "use \"f.dta\", clear"
+    },
+    "r": {
+      "text": "`df <- haven::read_dta(\"f.dta\")`",
+      "copy": "df <- haven::read_dta(\"f.dta\")"
+    },
+    "python": {
+      "text": "`df = pd.read_stata(\"f.dta\")`",
+      "copy": "df = pd.read_stata(\"f.dta\")"
+    }
+  },
+  {
+    "task": "Open an Excel file",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`import excel \"f.xlsx\", firstrow clear`",
+      "copy": "import excel \"f.xlsx\", firstrow clear"
+    },
+    "r": {
+      "text": "`df <- readxl::read_excel(\"f.xlsx\")`",
+      "copy": "df <- readxl::read_excel(\"f.xlsx\")"
+    },
+    "python": {
+      "text": "`df = pd.read_excel(\"f.xlsx\")`",
+      "copy": "df = pd.read_excel(\"f.xlsx\")"
+    }
+  },
+  {
+    "task": "Variables and types",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`describe`",
+      "copy": "describe"
+    },
+    "r": {
+      "text": "`glimpse(df)`",
+      "copy": "glimpse(df)"
+    },
+    "python": {
+      "text": "`df.info()`",
+      "copy": "df.info()"
+    }
+  },
+  {
+    "task": "First rows",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`list in 1/5`",
+      "copy": "list in 1/5"
+    },
+    "r": {
+      "text": "`head(df)`",
+      "copy": "head(df)"
+    },
+    "python": {
+      "text": "`df.head()`",
+      "copy": "df.head()"
+    }
+  },
+  {
+    "task": "Summary statistics",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`summarize`",
+      "copy": "summarize"
+    },
+    "r": {
+      "text": "`summary(df)`",
+      "copy": "summary(df)"
+    },
+    "python": {
+      "text": "`df.describe()`",
+      "copy": "df.describe()"
+    }
+  },
+  {
+    "task": "Frequency table",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`tabulate x`",
+      "copy": "tabulate x"
+    },
+    "r": {
+      "text": "`count(df, x)`",
+      "copy": "count(df, x)"
+    },
+    "python": {
+      "text": "`df[\"x\"].value_counts()`",
+      "copy": "df[\"x\"].value_counts()"
+    }
+  },
+  {
+    "task": "Count missing",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`misstable summarize`",
+      "copy": "misstable summarize"
+    },
+    "r": {
+      "text": "`colSums(is.na(df))`",
+      "copy": "colSums(is.na(df))"
+    },
+    "python": {
+      "text": "`df.isna().sum()`",
+      "copy": "df.isna().sum()"
+    }
+  },
+  {
+    "task": "Save CSV",
+    "section": "Load, look and save",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#load-look-and-save",
+    "stata": {
+      "text": "`export delimited \"f.csv\", replace`",
+      "copy": "export delimited \"f.csv\", replace"
+    },
+    "r": {
+      "text": "`write_csv(df, \"f.csv\")`",
+      "copy": "write_csv(df, \"f.csv\")"
+    },
+    "python": {
+      "text": "`df.to_csv(\"f.csv\", index=False)`",
+      "copy": "df.to_csv(\"f.csv\", index=False)"
+    }
+  },
+  {
+    "task": "Keep rows",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`keep if x > 0`",
+      "copy": "keep if x > 0"
+    },
+    "r": {
+      "text": "`df <- filter(df, x > 0)`",
+      "copy": "df <- filter(df, x > 0)"
+    },
+    "python": {
+      "text": "`df = df[df[\"x\"] > 0]`",
+      "copy": "df = df[df[\"x\"] > 0]"
+    }
+  },
+  {
+    "task": "Drop missing",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`drop if missing(x)`",
+      "copy": "drop if missing(x)"
+    },
+    "r": {
+      "text": "`df <- filter(df, !is.na(x))`",
+      "copy": "df <- filter(df, !is.na(x))"
+    },
+    "python": {
+      "text": "`df = df.dropna(subset=[\"x\"])`",
+      "copy": "df = df.dropna(subset=[\"x\"])"
+    }
+  },
+  {
+    "task": "Keep columns",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`keep id x y`",
+      "copy": "keep id x y"
+    },
+    "r": {
+      "text": "`df <- select(df, id, x, y)`",
+      "copy": "df <- select(df, id, x, y)"
+    },
+    "python": {
+      "text": "`df = df[[\"id\", \"x\", \"y\"]]`",
+      "copy": "df = df[[\"id\", \"x\", \"y\"]]"
+    }
+  },
+  {
+    "task": "Remove duplicates",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`duplicates drop`",
+      "copy": "duplicates drop"
+    },
+    "r": {
+      "text": "`df <- distinct(df)`",
+      "copy": "df <- distinct(df)"
+    },
+    "python": {
+      "text": "`df = df.drop_duplicates()`",
+      "copy": "df = df.drop_duplicates()"
+    }
+  },
+  {
+    "task": "New variable",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`gen y = ln(x)`",
+      "copy": "gen y = ln(x)"
+    },
+    "r": {
+      "text": "`df <- mutate(df, y = log(x))`",
+      "copy": "df <- mutate(df, y = log(x))"
+    },
+    "python": {
+      "text": "`df[\"y\"] = np.log(df[\"x\"])`",
+      "copy": "df[\"y\"] = np.log(df[\"x\"])"
+    }
+  },
+  {
+    "task": "Dummy variable",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`gen d = (x > 10) if !missing(x)`",
+      "copy": "gen d = (x > 10) if !missing(x)"
+    },
+    "r": {
+      "text": "`mutate(df, d = as.integer(x > 10))`",
+      "copy": "mutate(df, d = as.integer(x > 10))"
+    },
+    "python": {
+      "text": "`df[\"d\"] = (df[\"x\"] > 10).astype(int)`",
+      "copy": "df[\"d\"] = (df[\"x\"] > 10).astype(int)"
+    }
+  },
+  {
+    "task": "Change values",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`replace y = 0 if x < 0`",
+      "copy": "replace y = 0 if x < 0"
+    },
+    "r": {
+      "text": "`mutate(df, y = if_else(x < 0, 0, y))`",
+      "copy": "mutate(df, y = if_else(x < 0, 0, y))"
+    },
+    "python": {
+      "text": "`df.loc[df[\"x\"] < 0, \"y\"] = 0`",
+      "copy": "df.loc[df[\"x\"] < 0, \"y\"] = 0"
+    }
+  },
+  {
+    "task": "Rename",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`rename old new`",
+      "copy": "rename old new"
+    },
+    "r": {
+      "text": "`rename(df, new = old)`",
+      "copy": "rename(df, new = old)"
+    },
+    "python": {
+      "text": "`df.rename(columns={\"old\": \"new\"})`",
+      "copy": "df.rename(columns={\"old\": \"new\"})"
+    }
+  },
+  {
+    "task": "Sort",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`sort id year`",
+      "copy": "sort id year"
+    },
+    "r": {
+      "text": "`arrange(df, id, year)`",
+      "copy": "arrange(df, id, year)"
+    },
+    "python": {
+      "text": "`df.sort_values([\"id\", \"year\"])`",
+      "copy": "df.sort_values([\"id\", \"year\"])"
+    }
+  },
+  {
+    "task": "Text to number",
+    "section": "Clean and transform",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#clean-and-transform",
+    "stata": {
+      "text": "`destring x, replace`",
+      "copy": "destring x, replace"
+    },
+    "r": {
+      "text": "`mutate(df, x = as.numeric(x))`",
+      "copy": "mutate(df, x = as.numeric(x))"
+    },
+    "python": {
+      "text": "`pd.to_numeric(df[\"x\"], errors=\"coerce\")`",
+      "copy": "pd.to_numeric(df[\"x\"], errors=\"coerce\")"
+    }
+  },
+  {
+    "task": "Group mean on every row",
+    "section": "Groups, merges and reshaping",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#groups-merges-and-reshaping",
+    "stata": {
+      "text": "`bysort g: egen m = mean(x)`",
+      "copy": "bysort g: egen m = mean(x)"
+    },
+    "r": {
+      "text": "`mutate(df, m = mean(x), .by = g)`",
+      "copy": "mutate(df, m = mean(x), .by = g)"
+    },
+    "python": {
+      "text": "`df.groupby(\"g\")[\"x\"].transform(\"mean\")`",
+      "copy": "df.groupby(\"g\")[\"x\"].transform(\"mean\")"
+    }
+  },
+  {
+    "task": "One row per group",
+    "section": "Groups, merges and reshaping",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#groups-merges-and-reshaping",
+    "stata": {
+      "text": "`collapse (mean) x, by(g)`",
+      "copy": "collapse (mean) x, by(g)"
+    },
+    "r": {
+      "text": "`summarise(df, x = mean(x), .by = g)`",
+      "copy": "summarise(df, x = mean(x), .by = g)"
+    },
+    "python": {
+      "text": "`df.groupby(\"g\", as_index=False)[\"x\"].mean()`",
+      "copy": "df.groupby(\"g\", as_index=False)[\"x\"].mean()"
+    }
+  },
+  {
+    "task": "Lag within a group",
+    "section": "Groups, merges and reshaping",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#groups-merges-and-reshaping",
+    "stata": {
+      "text": "`bysort id (year): gen l = x[_n-1]`",
+      "copy": "bysort id (year): gen l = x[_n-1]"
+    },
+    "r": {
+      "text": "`mutate(df, l = lag(x), .by = id)`",
+      "copy": "mutate(df, l = lag(x), .by = id)"
+    },
+    "python": {
+      "text": "`df.groupby(\"id\")[\"x\"].shift(1)`",
+      "copy": "df.groupby(\"id\")[\"x\"].shift(1)"
+    }
+  },
+  {
+    "task": "Merge, keep all of df",
+    "section": "Groups, merges and reshaping",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#groups-merges-and-reshaping",
+    "stata": {
+      "text": "`merge m:1 id using \"o.dta\", keep(master match)`",
+      "copy": "merge m:1 id using \"o.dta\", keep(master match)"
+    },
+    "r": {
+      "text": "`left_join(df, o, by = \"id\")`",
+      "copy": "left_join(df, o, by = \"id\")"
+    },
+    "python": {
+      "text": "`df.merge(o, on=\"id\", how=\"left\")`",
+      "copy": "df.merge(o, on=\"id\", how=\"left\")"
+    }
+  },
+  {
+    "task": "Stack datasets",
+    "section": "Groups, merges and reshaping",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#groups-merges-and-reshaping",
+    "stata": {
+      "text": "`append using \"o.dta\"`",
+      "copy": "append using \"o.dta\""
+    },
+    "r": {
+      "text": "`bind_rows(df, o)`",
+      "copy": "bind_rows(df, o)"
+    },
+    "python": {
+      "text": "`pd.concat([df, o])`",
+      "copy": "pd.concat([df, o])"
+    }
+  },
+  {
+    "task": "Wide to long",
+    "section": "Groups, merges and reshaping",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#groups-merges-and-reshaping",
+    "stata": {
+      "text": "`reshape long inc, i(id) j(year)`",
+      "copy": "reshape long inc, i(id) j(year)"
+    },
+    "r": {
+      "text": "`pivot_longer(df, starts_with(\"inc\"))`",
+      "copy": "pivot_longer(df, starts_with(\"inc\"))"
+    },
+    "python": {
+      "text": "`df.melt(id_vars=\"id\")`",
+      "copy": "df.melt(id_vars=\"id\")"
+    }
+  },
+  {
+    "task": "OLS, robust SE",
+    "section": "Regressions",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#regressions",
+    "stata": {
+      "text": "`regress y x, vce(robust)`",
+      "copy": "regress y x, vce(robust)"
+    },
+    "r": {
+      "text": "`feols(y ~ x, df, vcov = \"hetero\")`",
+      "copy": "feols(y ~ x, df, vcov = \"hetero\")"
+    },
+    "python": {
+      "text": "`pf.feols(\"y ~ x\", df, vcov=\"hetero\")`",
+      "copy": "pf.feols(\"y ~ x\", df, vcov=\"hetero\")"
+    }
+  },
+  {
+    "task": "Clustered SE",
+    "section": "Regressions",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#regressions",
+    "stata": {
+      "text": "`regress y x, vce(cluster g)`",
+      "copy": "regress y x, vce(cluster g)"
+    },
+    "r": {
+      "text": "`feols(y ~ x, df, cluster = ~g)`",
+      "copy": "feols(y ~ x, df, cluster = ~g)"
+    },
+    "python": {
+      "text": "`pf.feols(\"y ~ x\", df, vcov={\"CRV1\": \"g\"})`",
+      "copy": "pf.feols(\"y ~ x\", df, vcov={\"CRV1\": \"g\"})"
+    }
+  },
+  {
+    "task": "Category dummies",
+    "section": "Regressions",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#regressions",
+    "stata": {
+      "text": "`regress y x i.g`",
+      "copy": "regress y x i.g"
+    },
+    "r": {
+      "text": "`feols(y ~ x + i(g), df)`",
+      "copy": "feols(y ~ x + i(g), df)"
+    },
+    "python": {
+      "text": "`pf.feols(\"y ~ x + C(g)\", df)`",
+      "copy": "pf.feols(\"y ~ x + C(g)\", df)"
+    }
+  },
+  {
+    "task": "Fixed effects",
+    "section": "Regressions",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#regressions",
+    "stata": {
+      "text": "`reghdfe y x, absorb(id year)`",
+      "copy": "reghdfe y x, absorb(id year)"
+    },
+    "r": {
+      "text": "`feols(y ~ x | id + year, df)`",
+      "copy": "feols(y ~ x | id + year, df)"
+    },
+    "python": {
+      "text": "`pf.feols(\"y ~ x | id + year\", df)`",
+      "copy": "pf.feols(\"y ~ x | id + year\", df)"
+    }
+  },
+  {
+    "task": "Instrumental variables",
+    "section": "Regressions",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#regressions",
+    "stata": {
+      "text": "`ivregress 2sls y (x = z)`",
+      "copy": "ivregress 2sls y (x = z)"
+    },
+    "r": {
+      "text": "`feols(y ~ 1 | x ~ z, df)`",
+      "copy": "feols(y ~ 1 | x ~ z, df)"
+    },
+    "python": {
+      "text": "`pf.feols(\"y ~ 1 + [x ~ z]\", df)`",
+      "copy": "pf.feols(\"y ~ 1 + [x ~ z]\", df)"
+    }
+  },
+  {
+    "task": "Logit",
+    "section": "Regressions",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#regressions",
+    "stata": {
+      "text": "`logit d x` then `margins, dydx(*)`",
+      "copy": "logit d x\nmargins, dydx(*)"
+    },
+    "r": {
+      "text": "`glm(d ~ x, data = df, family = binomial)`",
+      "copy": "glm(d ~ x, data = df, family = binomial)"
+    },
+    "python": {
+      "text": "`smf.logit(\"d ~ x\", df).fit()`",
+      "copy": "smf.logit(\"d ~ x\", df).fit()"
+    }
+  },
+  {
+    "task": "Table of models",
+    "section": "Regressions",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#regressions",
+    "stata": {
+      "text": "`esttab m1 m2`",
+      "copy": "esttab m1 m2"
+    },
+    "r": {
+      "text": "`etable(m1, m2)`",
+      "copy": "etable(m1, m2)"
+    },
+    "python": {
+      "text": "`pf.etable([m1, m2])`",
+      "copy": "pf.etable([m1, m2])"
+    }
+  },
+  {
+    "task": "Table to LaTeX",
+    "section": "Regressions",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#regressions",
+    "stata": {
+      "text": "`esttab using \"t.tex\", booktabs label`",
+      "copy": "esttab using \"t.tex\", booktabs label"
+    },
+    "r": {
+      "text": "`etable(m1, tex = TRUE, file = \"t.tex\")`",
+      "copy": "etable(m1, tex = TRUE, file = \"t.tex\")"
+    },
+    "python": {
+      "text": "`pf.etable([m1], type=\"tex\")`",
+      "copy": "pf.etable([m1], type=\"tex\")"
+    }
+  },
+  {
+    "task": "Scatter with fit",
+    "section": "Charts",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#charts",
+    "stata": {
+      "text": "`twoway (scatter y x) (lfit y x)`",
+      "copy": "twoway (scatter y x) (lfit y x)"
+    },
+    "r": {
+      "text": "`ggplot(df, aes(x, y)) + geom_point() + geom_smooth(method = \"lm\")`",
+      "copy": "ggplot(df, aes(x, y)) + geom_point() + geom_smooth(method = \"lm\")"
+    },
+    "python": {
+      "text": "`sns.regplot(data=df, x=\"x\", y=\"y\")`",
+      "copy": "sns.regplot(data=df, x=\"x\", y=\"y\")"
+    }
+  },
+  {
+    "task": "Histogram",
+    "section": "Charts",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#charts",
+    "stata": {
+      "text": "`histogram x`",
+      "copy": "histogram x"
+    },
+    "r": {
+      "text": "`ggplot(df, aes(x)) + geom_histogram()`",
+      "copy": "ggplot(df, aes(x)) + geom_histogram()"
+    },
+    "python": {
+      "text": "`sns.histplot(data=df, x=\"x\")`",
+      "copy": "sns.histplot(data=df, x=\"x\")"
+    }
+  },
+  {
+    "task": "Line over time",
+    "section": "Charts",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#charts",
+    "stata": {
+      "text": "`line y year`",
+      "copy": "line y year"
+    },
+    "r": {
+      "text": "`ggplot(df, aes(year, y)) + geom_line()`",
+      "copy": "ggplot(df, aes(year, y)) + geom_line()"
+    },
+    "python": {
+      "text": "`df.plot(x=\"year\", y=\"y\")`",
+      "copy": "df.plot(x=\"year\", y=\"y\")"
+    }
+  },
+  {
+    "task": "Save",
+    "section": "Charts",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#charts",
+    "stata": {
+      "text": "`graph export \"f.pdf\"`",
+      "copy": "graph export \"f.pdf\""
+    },
+    "r": {
+      "text": "`ggsave(\"f.pdf\")`",
+      "copy": "ggsave(\"f.pdf\")"
+    },
+    "python": {
+      "text": "`fig.savefig(\"f.pdf\")`",
+      "copy": "fig.savefig(\"f.pdf\")"
+    }
+  },
+  {
+    "task": "Help",
+    "section": "Help and basics",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#help-and-basics",
+    "stata": {
+      "text": "`help regress`",
+      "copy": "help regress"
+    },
+    "r": {
+      "text": "`?feols`",
+      "copy": "?feols"
+    },
+    "python": {
+      "text": "`help(pf.feols)`",
+      "copy": "help(pf.feols)"
+    }
+  },
+  {
+    "task": "Install a package",
+    "section": "Help and basics",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#help-and-basics",
+    "stata": {
+      "text": "`ssc install reghdfe`",
+      "copy": "ssc install reghdfe"
+    },
+    "r": {
+      "text": "`install.packages(\"fixest\")`",
+      "copy": "install.packages(\"fixest\")"
+    },
+    "python": {
+      "text": "`pip install pyfixest`",
+      "copy": "pip install pyfixest"
+    }
+  },
+  {
+    "task": "Comment",
+    "section": "Help and basics",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#help-and-basics",
+    "stata": {
+      "text": "`* comment` or `// comment`",
+      "copy": "* comment"
+    },
+    "r": {
+      "text": "`# comment`",
+      "copy": "# comment"
+    },
+    "python": {
+      "text": "`# comment`",
+      "copy": "# comment"
+    }
+  },
+  {
+    "task": "Random seed",
+    "section": "Help and basics",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#help-and-basics",
+    "stata": {
+      "text": "`set seed 42`",
+      "copy": "set seed 42"
+    },
+    "r": {
+      "text": "`set.seed(42)`",
+      "copy": "set.seed(42)"
+    },
+    "python": {
+      "text": "`rng = np.random.default_rng(42)`",
+      "copy": "rng = np.random.default_rng(42)"
+    }
+  },
+  {
+    "task": "Loop",
+    "section": "Help and basics",
+    "url": "https://ethanbrownecon.github.io/econ-toolkit/reference/cheatsheet/#help-and-basics",
+    "stata": {
+      "text": "`foreach v of varlist x y { ... }`",
+      "copy": "foreach v of varlist x y { ... }"
+    },
+    "r": {
+      "text": "`for (v in c(\"x\", \"y\")) { ... }`",
+      "copy": "for (v in c(\"x\", \"y\")) { ... }"
+    },
+    "python": {
+      "text": "`for v in [\"x\", \"y\"]: ...`",
+      "copy": "for v in [\"x\", \"y\"]: ..."
+    }
+  }
+]
