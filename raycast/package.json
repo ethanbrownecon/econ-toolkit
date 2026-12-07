@@ -41,7 +41,7 @@
           "description": "Wrapper used when you press Enter to copy",
           "type": "dropdown",
           "required": false,
-          "default": "raw",
+          "default": "equation",
           "data": [
             {
               "title": "Raw (no delimiters)",

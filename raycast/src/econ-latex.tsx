@@ -19,7 +19,7 @@ function preview(snippet: Snippet): string {
 }
 
 export default function Command() {
-  const { format = "raw" } = getPreferenceValues<{ format?: Format }>();
+  const { format = "equation" } = getPreferenceValues<{ format?: Format }>();
   const [category, setCategory] = useState("all");
   const [selected, setSelected] = useState<string | null>(null);
   const ordered = [format, ...formats.filter((other) => other !== format)];
