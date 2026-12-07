@@ -38,7 +38,7 @@ export default function Command() {
     <List
       filtering={false}
       onSearchTextChange={setSearch}
-      searchBarPlaceholder="Search by name or task, e.g. fixed effects, synthetic control"
+      searchBarPlaceholder="Name or task, e.g. fixed effects"
       searchBarAccessory={
         <List.Dropdown tooltip="Language" onChange={(value) => setLanguage(value as PackageLanguage | "all")}>
           <List.Dropdown.Item title="All Languages" value="all" />

@@ -3,7 +3,7 @@
   "name": "econ-toolkit",
   "title": "Econ Toolkit",
   "description": "Stata, R and Python code, cheat sheets and packages, economics LaTeX and JEL codes from The Econ Toolkit",
-  "icon": "icon.png",
+  "icon": "extension-icon.png",
   "author": "ethanbrown",
   "categories": [
     "Developer Tools",
