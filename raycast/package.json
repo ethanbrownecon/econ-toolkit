@@ -32,7 +32,7 @@
     {
       "name": "econ-latex",
       "title": "Search Econ LaTeX",
-      "description": "Find economics and econometrics expressions and paste them as LaTeX",
+      "description": "Find math symbols and economics expressions and paste them as LaTeX",
       "mode": "view",
       "preferences": [
         {

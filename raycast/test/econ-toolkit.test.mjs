@@ -10,6 +10,7 @@ import { buildCommands, copyText, splitRow } from "../scripts/site.mjs";
 import { layouts } from "../src/data/documents.ts";
 import { packages } from "../src/data/packages.ts";
 import { snippets } from "../src/data/snippets.ts";
+import { symbolCategories, symbols } from "../src/data/symbols.ts";
 import { wrap } from "../src/lib/format.ts";
 import { installCommand, isPackageName, loadCommand } from "../src/lib/install.ts";
 import { fence, readSaved, shareIssue, storagePrefix } from "../src/lib/mine.ts";
@@ -22,10 +23,18 @@ test("snippet ids are unique", () => {
   assert.equal(new Set(snippets.map((s) => s.id)).size, snippets.length);
 });
 
-test("every snippet renders in the preview engine", () => {
-  const failures = snippets.flatMap((s) => {
+const formulas = [...snippets, ...symbols];
+
+test("symbols stay apart from the expressions", () => {
+  assert.equal(new Set(formulas.map((s) => s.id)).size, formulas.length);
+  const shared = symbolCategories.filter((name) => snippets.some((s) => s.category === name));
+  assert.deepEqual(shared, []);
+});
+
+test("every snippet and symbol renders in the preview engine", () => {
+  const failures = formulas.flatMap((s) => {
     try {
-      renderSvg(s.tex, "#000000");
+      renderSvg(s.preview ?? s.tex, "#000000");
       return [];
     } catch (error) {
       return [`${s.id}: ${error.message}`];
@@ -40,23 +49,27 @@ test("bad TeX throws instead of rendering an error box", () => {
 
 const pdflatex = ["/Library/TeX/texbin/pdflatex", "/usr/local/bin/pdflatex", "/usr/bin/pdflatex"].find(existsSync);
 
-test("every snippet compiles with pdflatex in each format", { skip: !pdflatex && "pdflatex not installed" }, () => {
-  const body = snippets
-    .flatMap((s) => ["equation", "inline"].map((format) => `% ${s.id}\n${wrap(s.tex, format)}\n\n`))
-    .join("");
-  const dir = mkdtempSync(join(tmpdir(), "econ-toolkit-"));
-  try {
-    writeFileSync(
-      join(dir, "all.tex"),
-      `\\documentclass{article}\n\\usepackage{amsmath,amssymb}\n\\begin{document}\n${body}\\end{document}\n`,
-    );
-    execFileSync(pdflatex, ["-halt-on-error", "-interaction=nonstopmode", "all.tex"], { cwd: dir, stdio: "pipe" });
-  } catch (error) {
-    assert.fail(error.stdout?.toString().split("\n").slice(-30).join("\n") ?? error.message);
-  } finally {
-    rmSync(dir, { recursive: true, force: true });
-  }
-});
+test(
+  "every snippet and symbol compiles with pdflatex in each format",
+  { skip: !pdflatex && "pdflatex not installed" },
+  () => {
+    const body = formulas
+      .flatMap((s) => ["equation", "inline"].map((format) => `% ${s.id}\n${wrap(s.tex, format)}\n\n`))
+      .join("");
+    const dir = mkdtempSync(join(tmpdir(), "econ-toolkit-"));
+    try {
+      writeFileSync(
+        join(dir, "all.tex"),
+        `\\documentclass{article}\n\\usepackage{amsmath,amssymb}\n\\begin{document}\n${body}\\end{document}\n`,
+      );
+      execFileSync(pdflatex, ["-halt-on-error", "-interaction=nonstopmode", "all.tex"], { cwd: dir, stdio: "pipe" });
+    } catch (error) {
+      assert.fail(error.stdout?.toString().split("\n").slice(-30).join("\n") ?? error.message);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  },
+);
 
 test("raw and display formats", () => {
   assert.equal(wrap("x", "raw"), "x");

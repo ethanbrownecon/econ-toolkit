@@ -79,9 +79,16 @@ to its documentation (⌘O opens the first). Type any other package name to get 
 languages. To keep a package that is not listed, press ⌘N (**Add to My Packages**): give its name, and optionally its
 commands and a documentation link. ⌘E edits it and Control X deletes it.
 
-**Search Econ LaTeX.** Paper and slide layouts to start a document, plus 120 complete expressions, not single symbols: Bellman and Euler equations, 2SLS, GMM,
+**Search Econ LaTeX.** Paper and slide layouts to start a document, plus 120 complete expressions: Bellman and Euler equations, 2SLS, GMM,
 event studies, RDD, Nash equilibrium and more. Each has a rendered preview. Search by name or keyword and filter by
-field. Paste as:
+field.
+
+It also holds 279 pieces of everyday math notation: Greek letters, operators, preference and set relations, arrows,
+calculus, linear algebra, probability, accents, brackets, fonts, matrices and spacing. Search by name (`weakly
+preferred`) or by command (`succsim`). Enter copies a symbol as raw LaTeX, ready to drop into math you are already
+typing; the formats below are under ⌘K.
+
+For expressions, paste as:
 
 | Format | Use in |
 | --- | --- |
@@ -153,7 +160,8 @@ A new file must start with a `# Topic Name` line. After editing, run `npm run sy
 
 ### Add a LaTeX expression
 
-LaTeX expressions are separate. Add a line to [`src/data/snippets.ts`](src/data/snippets.ts):
+LaTeX expressions are separate. Single symbols are in [`src/data/symbols.ts`](src/data/symbols.ts). For an expression, add
+a line to [`src/data/snippets.ts`](src/data/snippets.ts):
 
 ```ts
 ["id", "Title", "search keywords", r`LaTeX`],

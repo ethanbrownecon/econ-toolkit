@@ -7,6 +7,8 @@ export type Snippet = {
   category: string;
   keywords: string[];
   tex: string;
+  /** What to render when `tex` shows nothing on its own, such as a space. */
+  preview?: string;
 };
 
 type Entry = [id: string, title: string, keywords: string, tex: string];
