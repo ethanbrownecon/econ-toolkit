@@ -1,0 +1,3393 @@
+{
+  "python:arch": {
+    "description": "ARCH for Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://bashtage.github.io/arch/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/arch/"
+      }
+    ]
+  },
+  "python:beautifulsoup4": {
+    "description": "Screen-scraping library",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://www.crummy.com/software/BeautifulSoup/bs4/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/beautifulsoup4/"
+      }
+    ]
+  },
+  "python:binsreg": {
+    "description": "Implements binscatter methods, including partition selection, point estimation, pointwise and uniform inference methods, and graphical procedures.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://nppackages.github.io/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/binsreg/"
+      }
+    ]
+  },
+  "python:causalml": {
+    "description": "Python Package for Uplift Modeling and Causal Inference with Machine Learning Algorithms",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/uber/causalml"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/causalml/"
+      }
+    ]
+  },
+  "python:country_converter": {
+    "description": "The country converter (coco) - a Python package for converting country names between different classifications schemes",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/IndEcol/country_converter"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/country_converter/"
+      }
+    ]
+  },
+  "python:csdid": {
+    "description": "Difference in Difference in Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/d2cml-ai/csdid"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/csdid/"
+      }
+    ]
+  },
+  "python:differences": {
+    "description": "difference-in-differences estimation and inference in Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://bernardodionisi.github.io/differences/latest/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/differences/"
+      }
+    ]
+  },
+  "python:DoubleML": {
+    "description": "Double Machine Learning in Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://docs.doubleml.org"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/DoubleML/"
+      }
+    ]
+  },
+  "python:dowhy": {
+    "description": "DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://py-why.github.io/dowhy"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/dowhy/"
+      }
+    ]
+  },
+  "python:duckdb": {
+    "description": "DuckDB in-process database",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://duckdb.org/docs/stable/clients/python/overview"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/duckdb/"
+      }
+    ]
+  },
+  "python:econml": {
+    "description": "This package contains several methods for calculating Conditional Average Treatment Effects",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://www.pywhy.org/EconML/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/econml/"
+      }
+    ]
+  },
+  "python:folium": {
+    "description": "Make beautiful maps with Leaflet.js & Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/python-visualization/folium"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/folium/"
+      }
+    ]
+  },
+  "python:fredapi": {
+    "description": "Python API for Federal Reserve Economic Data (FRED) from St. Louis Fed",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/mortada/fredapi"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/fredapi/"
+      }
+    ]
+  },
+  "python:geopandas": {
+    "description": "Geographic pandas extensions",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://geopandas.org"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/geopandas/"
+      }
+    ]
+  },
+  "python:joblib": {
+    "description": "Lightweight pipelining with Python functions",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://joblib.readthedocs.io"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/joblib/"
+      }
+    ]
+  },
+  "python:jupyterlab": {
+    "description": "JupyterLab computational environment",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://jupyterlab.readthedocs.io"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/jupyterlab/"
+      }
+    ]
+  },
+  "python:lifelines": {
+    "description": "Survival analysis in Python, including Kaplan Meier, Nelson Aalen and regression",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/CamDavidsonPilon/lifelines"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/lifelines/"
+      }
+    ]
+  },
+  "python:lightgbm": {
+    "description": "LightGBM Python-package",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://lightgbm.readthedocs.io/en/latest/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/lightgbm/"
+      }
+    ]
+  },
+  "python:linearmodels": {
+    "description": "Linear Panel, Instrumental Variable, Asset Pricing, and System Regression models for Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://bashtage.github.io/linearmodels/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/linearmodels/"
+      }
+    ]
+  },
+  "python:marginaleffects": {
+    "description": "Predictions, counterfactual comparisons, slopes, and hypothesis tests for statistical models.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://marginaleffects.com"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/marginaleffects/"
+      }
+    ]
+  },
+  "python:matplotlib": {
+    "description": "Python plotting package",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://matplotlib.org"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/matplotlib/"
+      }
+    ]
+  },
+  "python:nltk": {
+    "description": "Natural Language Toolkit",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://www.nltk.org/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/nltk/"
+      }
+    ]
+  },
+  "python:numpy": {
+    "description": "Fundamental package for array computing in Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://numpy.org/doc/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/numpy/"
+      }
+    ]
+  },
+  "python:openpyxl": {
+    "description": "A Python library to read/write Excel 2010 xlsx/xlsm files",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://openpyxl.readthedocs.io/en/stable/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/openpyxl/"
+      }
+    ]
+  },
+  "python:otree": {
+    "description": "Framework for multiplayer strategy games and complex surveys.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "http://otree.org/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/otree/"
+      }
+    ]
+  },
+  "python:pandas": {
+    "description": "Powerful data structures for data analysis, time series, and statistics",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://pandas.pydata.org/docs/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/pandas/"
+      }
+    ]
+  },
+  "python:pandas-datareader": {
+    "description": "Pandas-compatible data readers. Formerly a component of pandas.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://pandas-datareader.readthedocs.io/en/latest/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/pandas-datareader/"
+      }
+    ]
+  },
+  "python:plotly": {
+    "description": "An open-source interactive data visualization library for Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://plotly.com/python/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/plotly/"
+      }
+    ]
+  },
+  "python:plotnine": {
+    "description": "A Grammar of Graphics for Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://plotnine.readthedocs.io/en/stable"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/plotnine/"
+      }
+    ]
+  },
+  "python:pmdarima": {
+    "description": "Python's forecast::auto.arima equivalent",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "http://alkaline-ml.com/pmdarima"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/pmdarima/"
+      }
+    ]
+  },
+  "python:polars": {
+    "description": "Blazingly fast DataFrame library",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://docs.pola.rs/api/python/stable/reference/index.html"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/polars/"
+      }
+    ]
+  },
+  "python:prophet": {
+    "description": "Automatic Forecasting Procedure",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://facebook.github.io/prophet/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/prophet/"
+      }
+    ]
+  },
+  "python:pyarrow": {
+    "description": "Python library for Apache Arrow",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://arrow.apache.org/docs/python"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/pyarrow/"
+      }
+    ]
+  },
+  "python:pyfixest": {
+    "description": "Fast high dimensional fixed effect estimation following syntax of the fixest R package.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://pyfixest.org"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/pyfixest/"
+      }
+    ]
+  },
+  "python:pymc": {
+    "description": "Probabilistic Programming in Python: Bayesian Modeling and Probabilistic Machine Learning with PyTensor",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "http://github.com/pymc-devs/pymc"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/pymc/"
+      }
+    ]
+  },
+  "python:pyreadstat": {
+    "description": "Reads and Writes SAS, SPSS and Stata files into/from pandas and polars data frames.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/Roche/pyreadstat"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/pyreadstat/"
+      }
+    ]
+  },
+  "python:pysyncon": {
+    "description": "",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/sdfordham/pysyncon/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/pysyncon/"
+      }
+    ]
+  },
+  "python:rapidfuzz": {
+    "description": "rapid fuzzy string matching",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://rapidfuzz.github.io/RapidFuzz/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/rapidfuzz/"
+      }
+    ]
+  },
+  "python:rddensity": {
+    "description": "Manipulation testing based on density discontinuity.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://rdpackages.github.io/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/rddensity/"
+      }
+    ]
+  },
+  "python:rdrobust": {
+    "description": "Implements local polynomial Regression Discontinuity (RD) point estimators with robust bias-corrected confidence intervals and inference procedures.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/rdpackages/rdrobust"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/rdrobust/"
+      }
+    ]
+  },
+  "python:requests": {
+    "description": "Python HTTP for Humans.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://requests.readthedocs.io"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/requests/"
+      }
+    ]
+  },
+  "python:scikit-learn": {
+    "description": "A set of python modules for machine learning and data mining",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://scikit-learn.org"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/scikit-learn/"
+      }
+    ]
+  },
+  "python:scipy": {
+    "description": "Fundamental algorithms for scientific computing in Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://docs.scipy.org/doc/scipy/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/scipy/"
+      }
+    ]
+  },
+  "python:seaborn": {
+    "description": "Statistical data visualization",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "http://seaborn.pydata.org"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/seaborn/"
+      }
+    ]
+  },
+  "python:selenium": {
+    "description": "Official Python bindings for Selenium WebDriver",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://www.selenium.dev"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/selenium/"
+      }
+    ]
+  },
+  "python:spacy": {
+    "description": "Industrial-strength Natural Language Processing (NLP) in Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://spacy.io"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/spacy/"
+      }
+    ]
+  },
+  "python:sqlalchemy": {
+    "description": "Database Abstraction Library",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://docs.sqlalchemy.org"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/sqlalchemy/"
+      }
+    ]
+  },
+  "python:stargazer": {
+    "description": "Nicely formatted regression reporting",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/StatsReporting/stargazer"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/stargazer/"
+      }
+    ]
+  },
+  "python:statsmodels": {
+    "description": "Statistical computations and models for Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://www.statsmodels.org/stable/index.html"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/statsmodels/"
+      }
+    ]
+  },
+  "python:sympy": {
+    "description": "Computer algebra system (CAS) in Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://pythonhosted.org/sympy/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/sympy/"
+      }
+    ]
+  },
+  "python:torch": {
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://pytorch.org/docs"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/torch/"
+      }
+    ]
+  },
+  "python:tqdm": {
+    "description": "Fast, Extensible Progress Meter",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://tqdm.github.io"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/tqdm/"
+      }
+    ]
+  },
+  "python:transformers": {
+    "description": "Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/huggingface/transformers"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/transformers/"
+      }
+    ]
+  },
+  "python:wbgapi": {
+    "description": "wbgapi provides a comprehensive interface to the World Bank's data and metadata APIs",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/tgherzog/wbgapi"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/wbgapi/"
+      }
+    ]
+  },
+  "python:wildboottest": {
+    "description": "Wild Cluster Bootstrap Inference for Linear Models in Python",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://github.com/s3alfisc/wildboottest"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/wildboottest/"
+      }
+    ]
+  },
+  "python:xgboost": {
+    "description": "XGBoost Python Package",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://xgboost.readthedocs.io/en/stable/"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/xgboost/"
+      }
+    ]
+  },
+  "python:yfinance": {
+    "description": "Download market data from Yahoo! Finance API",
+    "links": [
+      {
+        "title": "Documentation",
+        "url": "https://ranaroussi.github.io/yfinance"
+      },
+      {
+        "title": "PyPI Page",
+        "url": "https://pypi.org/project/yfinance/"
+      }
+    ]
+  },
+  "r:AER": {
+    "description": "Applied Econometrics with R. Functions, data sets, examples, demos, and vignettes for the book Christian Kleiber and Achim Zeileis (2008), Applied Econometrics with R, Springer-Verlag, New York. ISBN 978-0-387-77316-2. (See the vignette \"AER\" for a package overview.)",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/AER/AER.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=AER"
+      }
+    ]
+  },
+  "r:arrow": {
+    "description": "Integration to 'Apache' 'Arrow'. 'Apache' 'Arrow' is a cross-language development platform for in-memory data. It specifies a standardized language-independent columnar memory format for flat and hierarchical data, organized for efficient analytic operations on modern hardware. This package provides an interface to the 'Arrow C++' library.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://arrow.apache.org/docs/r/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/arrow/arrow.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=arrow"
+      }
+    ]
+  },
+  "r:bacondecomp": {
+    "description": "Goodman-Bacon Decomposition. Decomposition for differences-in-differences with variation in treatment timing from Goodman-Bacon (2018).",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/bacondecomp/bacondecomp.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=bacondecomp"
+      }
+    ]
+  },
+  "r:binsreg": {
+    "description": "Binscatter Estimation and Inference. Provides tools for statistical analysis using the binscatter methods developed by Cattaneo, Crump, Farrell and Feng (2024), Cattaneo, Crump, Farrell and Feng (2025) and Cattaneo, Crump, Farrell and Feng (2026). Binscatter provides a flexible way of describing the relationship between two variables based on partitioning/binning of the independent variable of interest.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://nppackages.github.io/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/binsreg/binsreg.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=binsreg"
+      }
+    ]
+  },
+  "r:car": {
+    "description": "Companion to Applied Regression. Functions to Accompany J. Fox and S. Weisberg, An R Companion to Applied Regression, Third Edition, Sage, 2019.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://CRAN.R-project.org/package=car"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/car/car.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=car"
+      }
+    ]
+  },
+  "r:clubSandwich": {
+    "description": "Cluster-Robust (Sandwich) Variance Estimators with Small-Sample Corrections. Provides several cluster-robust variance estimators (i.e., sandwich estimators) for ordinary and weighted least squares linear regression models, including the bias-reduced linearization estimator introduced by Bell and McCaffrey (2002) and developed further by Pustejovsky and Tipton (2017).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "http://jepusto.github.io/clubSandwich/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/clubSandwich/clubSandwich.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=clubSandwich"
+      }
+    ]
+  },
+  "r:cobalt": {
+    "description": "Covariate Balance Tables and Plots. Generate balance tables and plots for covariates of groups preprocessed through matching, weighting or subclassification, for example, using propensity scores. Includes integration with 'MatchIt', 'WeightIt', 'MatchThem', 'twang', 'Matching', 'optmatch', 'CBPS', 'ebal', 'cem', 'sbw', and 'designmatch' for assessing balance on the output of their preprocessing functions.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://ngreifer.github.io/cobalt/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/cobalt/cobalt.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=cobalt"
+      }
+    ]
+  },
+  "r:countrycode": {
+    "description": "Convert Country Names and Country Codes. Standardize country names, convert them into one of 40 different coding schemes, convert between coding schemes, and assign region descriptors.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://vincentarelbundock.github.io/countrycode/"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=countrycode"
+      }
+    ]
+  },
+  "r:data.table": {
+    "description": "Extension of `data.frame`. Fast aggregation of large data (e.g. 100GB in RAM), fast ordered joins, fast add/modify/delete of columns by group using no copies at all, list columns, friendly and fast character-separated-value read/write. Offers a natural and flexible syntax, for faster development.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://r-datatable.com"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/data.table/data.table.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=data.table"
+      }
+    ]
+  },
+  "r:DBI": {
+    "description": "R Database Interface. A database interface definition for communication between R and relational database management systems. The base classes for drivers, connections and results in this package are virtual and need to be extended by the various R/DBMS implementations.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://dbi.r-dbi.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/DBI/DBI.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=DBI"
+      }
+    ]
+  },
+  "r:DeclareDesign": {
+    "description": "A Tidyverse-First Research Design Declaration and Diagnosis Tool. Declares, simulates, diagnoses and redesigns research designs. A design is declared as a model, an inquiry, a data strategy and an answer strategy, then simulated with 'purrr' and diagnosed with 'dplyr'. Version 2.0 is a ground-up rewrite of the package on tidyverse conventions.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://declaredesign.org/r/declaredesign/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/DeclareDesign/DeclareDesign.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=DeclareDesign"
+      }
+    ]
+  },
+  "r:did": {
+    "description": "Treatment Effects with Multiple Periods and Groups. The standard Difference-in-Differences (DID) setup involves two periods and two groups -- a treated group and untreated group. Many applications of DID methods involve more than two periods and have individuals that are treated at different points in time.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://bcallaway11.github.io/did/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/did/did.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=did"
+      }
+    ]
+  },
+  "r:did2s": {
+    "description": "Two-Stage Difference-in-Differences Following Gardner (2021). Estimates Two-way Fixed Effects difference-in-differences/event-study models using the approach proposed by Gardner (2021). To avoid the problems caused by OLS estimation of the Two-way Fixed Effects model, this function first estimates the fixed effects and covariates using untreated observations and then in a second stage, estimates the treatment effects.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://kylebutts.github.io/did2s/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/did2s/did2s.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=did2s"
+      }
+    ]
+  },
+  "r:didimputation": {
+    "description": "Imputation Estimator from Borusyak, Jaravel, and Spiess (2021). Estimates Two-way Fixed Effects difference-in-differences/event-study models using the imputation-based approach proposed by Borusyak, Jaravel, and Spiess (2021).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/kylebutts/didimputation"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/didimputation/didimputation.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=didimputation"
+      }
+    ]
+  },
+  "r:DoubleML": {
+    "description": "Double Machine Learning in R. Implementation of the double/debiased machine learning framework of Chernozhukov et al. (2018) for partially linear regression models, partially linear instrumental variable regression models, interactive regression models and interactive instrumental variable regression models.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://docs.doubleml.org/stable/index.html"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/DoubleML/DoubleML.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=DoubleML"
+      }
+    ]
+  },
+  "r:dplyr": {
+    "description": "A Grammar of Data Manipulation. A fast, consistent tool for working with data frame like objects, both in memory and out of memory.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://dplyr.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/dplyr/dplyr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=dplyr"
+      }
+    ]
+  },
+  "r:duckdb": {
+    "description": "DBI Package for the DuckDB Database Management System. The DuckDB project is an embedded analytical data management system with support for the Structured Query Language (SQL). This package includes all of DuckDB and an R Database Interface (DBI) connector.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://r.duckdb.org/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/duckdb/duckdb.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=duckdb"
+      }
+    ]
+  },
+  "r:dynlm": {
+    "description": "Dynamic Linear Regression. Dynamic linear models and time series regression.",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/dynlm/dynlm.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=dynlm"
+      }
+    ]
+  },
+  "r:estimatr": {
+    "description": "Fast Estimators for Design-Based Inference. Fast procedures for a small set of commonly-used, design-appropriate estimators with robust standard errors and confidence intervals.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://declaredesign.org/r/estimatr/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/estimatr/estimatr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=estimatr"
+      }
+    ]
+  },
+  "r:eurostat": {
+    "description": "Tools for Eurostat Open Data. Tools to download data from the Eurostat database together with search and manipulation utilities.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://ropengov.github.io/eurostat/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/eurostat/eurostat.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=eurostat"
+      }
+    ]
+  },
+  "r:fable": {
+    "description": "Forecasting Models for Tidy Time Series. Provides a collection of commonly used univariate and multivariate time series forecasting models including automatically selected exponential smoothing (ETS) and autoregressive integrated moving average (ARIMA) models.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://fable.tidyverts.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/fable/fable.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=fable"
+      }
+    ]
+  },
+  "r:fixest": {
+    "description": "Fast Fixed-Effects Estimations. Fast and user-friendly estimation of econometric models with multiple fixed-effects. Includes ordinary least squares (OLS), instrumental variables (IV), generalized linear models (GLM), maximum likelihood estimation (ML), and the negative binomial. The core of the package is based on optimized parallel C++ code, scaling especially well for large data sets.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://lrberge.github.io/fixest/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/fixest/fixest.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=fixest"
+      }
+    ]
+  },
+  "r:forecast": {
+    "description": "Forecasting Functions for Time Series and Linear Models. Methods and tools for displaying and analysing univariate time series forecasts including exponential smoothing via state space models and automatic ARIMA modelling.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://pkg.robjhyndman.com/forecast/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/forecast/forecast.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=forecast"
+      }
+    ]
+  },
+  "r:fredr": {
+    "description": "An R Client for the 'FRED' API. An R client for the 'Federal Reserve Economic Data' ('FRED') API. Functions to retrieve economic time series and other data from 'FRED'.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/sboysel/fredr"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/fredr/fredr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=fredr"
+      }
+    ]
+  },
+  "r:ggplot2": {
+    "description": "Create Elegant Data Visualisations Using the Grammar of Graphics. A system for 'declaratively' creating graphics, based on \"The Grammar of Graphics\". You provide the data, tell 'ggplot2' how to map variables to aesthetics, what graphical primitives to use, and it takes care of the details.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://ggplot2.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/ggplot2/ggplot2.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=ggplot2"
+      }
+    ]
+  },
+  "r:ggrepel": {
+    "description": "Automatically Position Non-Overlapping Text Labels with 'ggplot2'. Provides text and label geoms for 'ggplot2' that help to avoid overlapping text labels. Labels repel away from each other and away from the data points.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://ggrepel.slowkow.com/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/ggrepel/ggrepel.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=ggrepel"
+      }
+    ]
+  },
+  "r:glmnet": {
+    "description": "Lasso and Elastic-Net Regularized Generalized Linear Models. Extremely efficient procedures for fitting the entire lasso or elastic-net regularization path for linear regression, logistic and multinomial regression models, Poisson regression, Cox model, multiple-response Gaussian, and the grouped multinomial regression; see and. There are two new and important additions.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://glmnet.stanford.edu"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/glmnet/glmnet.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=glmnet"
+      }
+    ]
+  },
+  "r:gmm": {
+    "description": "Generalized Method of Moments and Generalized Empirical Likelihood. It is a complete suite to estimate models based on moment conditions. It includes the two step Generalized method of moments (Hansen 1982; ), the iterated GMM and continuous updated estimator (Hansen, Eaton and Yaron 1996; ) and several methods that belong to the Generalized Empirical Likelihood family of estimators (Smith 1997;, Kitamura 1997;, Newey and Smith 2004;, and …",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/gmm/gmm.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=gmm"
+      }
+    ]
+  },
+  "r:grf": {
+    "description": "Generalized Random Forests. Forest-based statistical estimation and inference. GRF provides non-parametric methods for heterogeneous treatment effects estimation (optionally using right-censored outcomes, multiple treatment arms or outcomes, or instrumental variables), as well as least-squares regression, quantile regression, and survival regression, all with support for missing covariates.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/grf-labs/grf"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/grf/grf.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=grf"
+      }
+    ]
+  },
+  "r:gsynth": {
+    "description": "Generalized Synthetic Control Method. Conducts causal inference with interactive fixed-effect models. It imputes counterfactuals for each treated unit using control group information based on a linear interactive fixed effects model that incorporates unit-specific intercepts interacted with time-varying coefficients.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://yiqingxu.org/packages/gsynth/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/gsynth/gsynth.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=gsynth"
+      }
+    ]
+  },
+  "r:gt": {
+    "description": "Easily Create Presentation-Ready Display Tables. Build display tables from tabular data with an easy-to-use set of functions. With its progressive approach, we can construct display tables with a cohesive set of table parts. Table values can be formatted using any of the included formatting functions. Footnotes and cell styles can be precisely added through a location targeting system.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://gt.rstudio.com"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/gt/gt.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=gt"
+      }
+    ]
+  },
+  "r:haven": {
+    "description": "Import and Export 'SPSS', 'Stata' and 'SAS' Files. Import foreign statistical formats into R via the embedded 'ReadStat' C library,.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://haven.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/haven/haven.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=haven"
+      }
+    ]
+  },
+  "r:here": {
+    "description": "A Simpler Way to Find Your Files. Constructs paths to your project's files. Declare the relative path of a file within your project with 'i_am'. Use the 'here' function as a drop-in replacement for 'file.path', it will always locate the files relative to your project root.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://here.r-lib.org/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/here/here.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=here"
+      }
+    ]
+  },
+  "r:HonestDiD": {
+    "description": "Robust Inference in Difference-in-Differences and Event Study Designs. Provides functions to conduct robust inference in difference-in-differences and event study designs by implementing the methods developed in Rambachan & Roth (2023), \"A More Credible Approach to Parallel Trends\" [Previously titled \"An Honest Approach...\"]. Inference is conducted under a weaker version of the parallel trends assumption.",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/HonestDiD/HonestDiD.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=HonestDiD"
+      }
+    ]
+  },
+  "r:httr2": {
+    "description": "Perform HTTP Requests and Process the Responses. Tools for creating and modifying HTTP requests, then performing them and processing the results. 'httr2' is a modern re-imagining of 'httr' that uses a pipe-based interface and solves more of the problems that API wrapping packages face.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://httr2.r-lib.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/httr2/httr2.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=httr2"
+      }
+    ]
+  },
+  "r:ineq": {
+    "description": "Measuring Inequality, Concentration, and Poverty. Inequality, concentration, and poverty measures. Lorenz curves (empirical and theoretical).",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/ineq/ineq.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=ineq"
+      }
+    ]
+  },
+  "r:ivreg": {
+    "description": "Instrumental-Variables Regression by '2SLS', '2SM', or '2SMM', with Diagnostics. Instrumental variable estimation for linear models by two-stage least-squares (2SLS) regression or by robust-regression via M-estimation (2SM) or MM-estimation (2SMM). The main ivreg model-fitting function is designed to provide a workflow as similar as possible to standard lm regression.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://zeileis.github.io/ivreg/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/ivreg/ivreg.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=ivreg"
+      }
+    ]
+  },
+  "r:janitor": {
+    "description": "Simple Tools for Examining and Cleaning Dirty Data. The main janitor functions can: perfectly format data.frame column names; provide quick counts of variable combinations (i.e., frequency tables and crosstabs); and explore duplicate records. Other janitor functions nicely format the tabulation results. These tabulate-and-report functions approximate popular features of SPSS and Microsoft Excel.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://sfirke.github.io/janitor/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/janitor/janitor.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=janitor"
+      }
+    ]
+  },
+  "r:jsonlite": {
+    "description": "A Simple and Robust JSON Parser and Generator for R. A reasonably fast JSON parser and generator, optimized for statistical data and the web. Offers simple, flexible tools for working with JSON in R, and is particularly powerful for building pipelines and interacting with a web API. The implementation is based on the mapping described in the vignette (Ooms, 2014).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://jeroen.r-universe.dev/jsonlite"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/jsonlite/jsonlite.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=jsonlite"
+      }
+    ]
+  },
+  "r:kableExtra": {
+    "description": "Construct Complex Table with 'kable' and Pipe Syntax. Build complex HTML or 'LaTeX' tables using 'kable' from 'knitr' and the piping syntax from 'magrittr'. Function 'kable' is a light weight table generator coming from 'knitr'. This package simplifies the way to manipulate the HTML or 'LaTeX' codes generated by 'kable' and allows users to construct complex tables and customize styles using a readable syntax.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://haozhu233.github.io/kableExtra/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/kableExtra/kableExtra.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=kableExtra"
+      }
+    ]
+  },
+  "r:knitr": {
+    "description": "A General-Purpose Package for Dynamic Report Generation in R. Provides a general-purpose tool for dynamic report generation in R using Literate Programming techniques.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://yihui.org/knitr/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/knitr/knitr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=knitr"
+      }
+    ]
+  },
+  "r:lme4": {
+    "description": "Linear Mixed-Effects Models using 'Eigen' and S4. Fit linear and generalized linear mixed-effects models. The models and their components are represented using S4 classes and methods. The core computational algorithms are implemented using the 'Eigen' C++ library for numerical linear algebra and 'RcppEigen' \"glue\".",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/lme4/lme4/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/lme4/lme4.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=lme4"
+      }
+    ]
+  },
+  "r:lmtest": {
+    "description": "Testing Linear Regression Models. A collection of tests, data sets, and examples for diagnostic checking in linear regression models. Furthermore, some generic tools for inference in parametric models are provided.",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/lmtest/lmtest.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=lmtest"
+      }
+    ]
+  },
+  "r:lpirfs": {
+    "description": "Local Projections Impulse Response Functions. Provides functions to estimate and visualize linear as well as nonlinear impulse responses based on local projections by Jordà (2005). The methods and the package are explained in detail in Adämmer (2019).",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/lpirfs/lpirfs.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=lpirfs"
+      }
+    ]
+  },
+  "r:lubridate": {
+    "description": "Make Dealing with Dates a Little Easier. Functions to work with date-times and time-spans: fast and user friendly parsing of date-time data, extraction and updating of components of a date-time (years, months, days, hours, minutes, and seconds), algebraic manipulation on date-time and time-span objects. The 'lubridate' package has a consistent and memorable syntax that makes working with dates easy and fun.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://lubridate.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/lubridate/lubridate.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=lubridate"
+      }
+    ]
+  },
+  "r:marginaleffects": {
+    "description": "Predictions, Comparisons, Slopes, Marginal Means, and Hypothesis Tests. Compute and plot predictions, slopes, marginal means, and comparisons (contrasts, risk ratios, odds, etc.) for over 100 classes of statistical and machine learning models in R. Conduct linear and non-linear hypothesis tests, or equivalence tests. Calculate uncertainty estimates using the delta method, bootstrapping, or simulation-based inference.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://marginaleffects.com/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/marginaleffects/marginaleffects.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=marginaleffects"
+      }
+    ]
+  },
+  "r:MASS": {
+    "description": "Support Functions and Datasets for Venables and Ripley's MASS. Functions and datasets to support Venables and Ripley, \"Modern Applied Statistics with S\" (4th edition, 2002).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "http://www.stats.ox.ac.uk/pub/MASS4/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/MASS/MASS.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=MASS"
+      }
+    ]
+  },
+  "r:MatchIt": {
+    "description": "Nonparametric Preprocessing for Parametric Causal Inference. Selects matched samples of the original treated and control groups with similar covariate distributions -- can be used to match exactly on covariates, to match on propensity scores, or perform a variety of other matching procedures. The package also implements a series of recommendations offered in Ho, Imai, King, and Stuart (2007).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://kosukeimai.github.io/MatchIt/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/MatchIt/MatchIt.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=MatchIt"
+      }
+    ]
+  },
+  "r:mFilter": {
+    "description": "Miscellaneous Time Series Filters. The mFilter package implements several time series filters useful for smoothing and extracting trend and cyclical components of a time series. The routines are commonly used in economics and finance, however they should also be interest to other areas. Currently, Christiano-Fitzgerald, Baxter-King, Hodrick-Prescott, Butterworth, and trigonometric regression filters are included in the package.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "http://www.mbalcilar.net"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/mFilter/mFilter.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=mFilter"
+      }
+    ]
+  },
+  "r:mlogit": {
+    "description": "Multinomial Logit Models. Maximum likelihood estimation of random utility discrete choice models. The software is described in Croissant (2020) and the underlying methods in Train (2009).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://cran.r-project.org/package=mlogit"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/mlogit/mlogit.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=mlogit"
+      }
+    ]
+  },
+  "r:mlr3": {
+    "description": "Machine Learning in R - Next Generation. Efficient, object-oriented programming on the building blocks of machine learning. Provides 'R6' objects for tasks, learners, resamplings, and measures. The package is geared towards scalability and larger datasets by supporting parallelization and out-of-memory data-backends like databases. While 'mlr3' focuses on the core computational operations, add-on packages provide additional functionality.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://mlr3.mlr-org.com"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/mlr3/mlr3.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=mlr3"
+      }
+    ]
+  },
+  "r:modelsummary": {
+    "description": "Summary Tables and Plots for Statistical Models and Data: Beautiful, Customizable, and Publication-Ready. Create beautiful and customizable tables to summarize several statistical models side-by-side. Draw coefficient plots, multi-level cross-tabs, dataset summaries, balance tables (a.k.a. \"Table 1s\"), and correlation matrices.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://modelsummary.com"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/modelsummary/modelsummary.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=modelsummary"
+      }
+    ]
+  },
+  "r:nnet": {
+    "description": "Feed-Forward Neural Networks and Multinomial Log-Linear Models. Software for feed-forward neural networks with a single hidden layer, and for multinomial log-linear models.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "http://www.stats.ox.ac.uk/pub/MASS4/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/nnet/nnet.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=nnet"
+      }
+    ]
+  },
+  "r:OECD": {
+    "description": "Search and Extract Data from the OECD. Search and extract data from the Organization for Economic Cooperation and Development (OECD).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/expersso/OECD"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/OECD/OECD.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=OECD"
+      }
+    ]
+  },
+  "r:patchwork": {
+    "description": "The Composer of Plots. The 'ggplot2' package provides a strong API for sequentially building up a plot, but does not concern itself with composition of multiple plots. 'patchwork' is a package that expands the API to allow for arbitrarily complex composition of plots by, among others, providing mathematical operators for combining multiple plots.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://patchwork.data-imaginist.com"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/patchwork/patchwork.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=patchwork"
+      }
+    ]
+  },
+  "r:plm": {
+    "description": "Linear Models for Panel Data. A set of estimators for models and (robust) covariance matrices, and tests for panel data econometrics, including within/fixed effects, random effects, between, first-difference, nested random effects as well as instrumental-variable (IV) and Hausman-Taylor-style models, panel generalized method of moments (GMM) and general FGLS models, mean groups (MG), demeaned MG, and common correlated effects (CCEMG) and pooled …",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://cran.r-project.org/package=plm"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/plm/plm.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=plm"
+      }
+    ]
+  },
+  "r:pwr": {
+    "description": "Basic Functions for Power Analysis. Power analysis functions along the lines of Cohen (1988).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/heliosdrm/pwr"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/pwr/pwr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=pwr"
+      }
+    ]
+  },
+  "r:quanteda": {
+    "description": "Quantitative Analysis of Textual Data. A fast, flexible, and comprehensive framework for quantitative text analysis in R. Provides functionality for corpus management, creating and manipulating tokens and n-grams, exploring keywords in context, forming and manipulating sparse matrices of documents by features and feature co-occurrences, analyzing keywords, computing feature similarities and distances, applying content dictionaries, applying …",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://quanteda.io"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/quanteda/quanteda.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=quanteda"
+      }
+    ]
+  },
+  "r:quantreg": {
+    "description": "Quantile Regression. Estimation and inference methods for models for conditional quantile functions: Linear and nonlinear parametric and non-parametric (total variation penalized) models for conditional quantiles of a univariate response and several methods for handling censored survival data. Portfolio selection methods based on expected shortfall risk are also now included. See Koenker, R. (2005) Quantile Regression, Cambridge U.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://www.r-project.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/quantreg/quantreg.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=quantreg"
+      }
+    ]
+  },
+  "r:randomizr": {
+    "description": "Easy-to-Use Tools for Common Forms of Random Assignment and Sampling. Generates random assignments for common experimental designs and random samples for common sampling designs.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://declaredesign.org/r/randomizr/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/randomizr/randomizr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=randomizr"
+      }
+    ]
+  },
+  "r:ranger": {
+    "description": "A Fast Implementation of Random Forests. A fast implementation of Random Forests, particularly suited for high dimensional data. Ensembles of classification, regression, survival and probability prediction trees are supported. Data from genome-wide association studies can be analyzed efficiently. In addition to data frames, datasets of class 'gwaa.data' (R package 'GenABEL') and 'dgCMatrix' (R package 'Matrix') can be directly analyzed.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://imbs-hl.github.io/ranger/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/ranger/ranger.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=ranger"
+      }
+    ]
+  },
+  "r:rddensity": {
+    "description": "Manipulation Testing Based on Density Discontinuity. Density discontinuity testing (a.k.a. manipulation testing) is commonly employed in regression discontinuity designs and other program evaluation settings to detect perfect self-selection (manipulation) around a cutoff where treatment/policy assignment changes.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://rdpackages.github.io/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/rddensity/rddensity.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=rddensity"
+      }
+    ]
+  },
+  "r:rdrobust": {
+    "description": "Robust Data-Driven Statistical Inference in Regression-Discontinuity Designs. Regression-discontinuity (RD) designs are quasi-experimental research designs popular in social, behavioral and natural sciences. The RD design is usually employed to study the (local) causal effect of a treatment, intervention or policy.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/rdpackages/rdrobust"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/rdrobust/rdrobust.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=rdrobust"
+      }
+    ]
+  },
+  "r:readr": {
+    "description": "Read Rectangular Text Data. The goal of 'readr' is to provide a fast and friendly way to read rectangular data (like 'csv', 'tsv', and 'fwf'). It is designed to flexibly parse many types of data found in the wild, while still cleanly failing when data unexpectedly changes.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://readr.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/readr/readr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=readr"
+      }
+    ]
+  },
+  "r:readxl": {
+    "description": "Read Excel Files. Import excel files into R. Supports '.xls' via the embedded 'libxls' C library and '.xlsx' via the embedded 'RapidXML' C++ library. Works on Windows, Mac and Linux without external dependencies. Reading of password-encrypted '.xlsx' files is supported via the embedded 'tiny-AES-c' C library.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://readxl.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/readxl/readxl.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=readxl"
+      }
+    ]
+  },
+  "r:renv": {
+    "description": "Project Environments. A dependency management toolkit for R. Using 'renv', you can create and manage project-local R libraries, save the state of these libraries to a 'lockfile', and later restore your library as required. Together, these tools can help make your projects more isolated, portable, and reproducible.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://rstudio.github.io/renv/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/renv/renv.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=renv"
+      }
+    ]
+  },
+  "r:rmarkdown": {
+    "description": "Dynamic Documents for R. Convert R Markdown documents into a variety of formats.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://pkgs.rstudio.com/rmarkdown/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/rmarkdown/rmarkdown.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=rmarkdown"
+      }
+    ]
+  },
+  "r:rugarch": {
+    "description": "Univariate GARCH Models. ARFIMA, in-mean, external regressors and various GARCH flavors, with methods for fit, forecast, simulation, inference and plotting.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/alexiosg/rugarch"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/rugarch/rugarch.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=rugarch"
+      }
+    ]
+  },
+  "r:rvest": {
+    "description": "Easily Harvest (Scrape) Web Pages. Wrappers around the 'xml2' and 'httr' packages to make it easy to download, then manipulate, HTML and XML.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://rvest.tidyverse.org/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/rvest/rvest.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=rvest"
+      }
+    ]
+  },
+  "r:sampleSelection": {
+    "description": "Sample Selection Models. Two-step and maximum likelihood estimation of Heckman-type sample selection models: standard sample selection models (Tobit-2), endogenous switching regression models (Tobit-5), sample selection models with binary dependent outcome variable, interval regression with sample selection (only ML estimation), and endogenous treatment effects models.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://r-forge.r-project.org/projects/sampleselection/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/sampleSelection/sampleSelection.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=sampleSelection"
+      }
+    ]
+  },
+  "r:sandwich": {
+    "description": "Robust Covariance Matrix Estimators. Object-oriented software for model-robust covariance matrix estimators. Starting out from the basic robust Eicker-Huber-White sandwich covariance methods include: heteroscedasticity-consistent (HC) covariances for cross-section data; heteroscedasticity- and autocorrelation-consistent (HAC) covariances for time series data (such as Andrews' kernel HAC, Newey-West, and WEAVE estimators); clustered covariances …",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://zeileis.codeberg.page/sandwich/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/sandwich/sandwich.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=sandwich"
+      }
+    ]
+  },
+  "r:scales": {
+    "description": "Scale Functions for Visualization. Graphical scales map data to aesthetics, and provide methods for automatically determining breaks and labels for axes and legends.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://scales.r-lib.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/scales/scales.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=scales"
+      }
+    ]
+  },
+  "r:sensemakr": {
+    "description": "Sensitivity Analysis Tools for Regression Models. Implements a suite of sensitivity analysis tools that extends the traditional omitted variable bias framework and makes it easier to understand the impact of omitted variables in regression models, as discussed in Cinelli, C. and Hazlett, C. (2020), \"Making Sense of Sensitivity: Extending Omitted Variable Bias.\" Journal of the Royal Statistical Society, Series B (Statistical Methodology).",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/carloscinelli/sensemakr"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/sensemakr/sensemakr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=sensemakr"
+      }
+    ]
+  },
+  "r:sf": {
+    "description": "Simple Features for R. Support for simple feature access, a standardized way to encode and analyze spatial vector data. Binds to 'GDAL' for reading and writing data, to 'GEOS' for geometrical operations, and to 'PROJ' for projection conversions and datum transformations. Uses by default the 's2' package for geometry operations on geodetic (long/lat degree) coordinates.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://r-spatial.github.io/sf/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/sf/sf.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=sf"
+      }
+    ]
+  },
+  "r:skimr": {
+    "description": "Compact and Flexible Summaries of Data. A simple to use summary function that can be used with pipes and displays nicely in the console. The default summary statistics may be modified by the user as can the default formatting. Support for data frames and vectors is included, and users can implement their own skim methods for specific object types as described in a vignette. Default summaries include support for inline spark graphs.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://docs.ropensci.org/skimr/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/skimr/skimr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=skimr"
+      }
+    ]
+  },
+  "r:slider": {
+    "description": "Sliding Window Functions. Provides type-stable rolling window functions over any R data type. Cumulative and expanding windows are also supported. For more advanced usage, an index can be used as a secondary vector that defines how sliding windows are to be created.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://slider.r-lib.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/slider/slider.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=slider"
+      }
+    ]
+  },
+  "r:stargazer": {
+    "description": "Well-Formatted Regression and Summary Statistics Tables. Produces LaTeX code, HTML/CSS code and ASCII text for well-formatted tables that hold regression analysis results from several models side-by-side, as well as summary statistics.",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/stargazer/stargazer.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=stargazer"
+      }
+    ]
+  },
+  "r:stringr": {
+    "description": "Simple, Consistent Wrappers for Common String Operations. A consistent, simple and easy to use set of wrappers around the fantastic 'stringi' package. All function and argument names (and positions) are consistent, all functions deal with \"NA\"'s and zero length vectors in the same way, and the output from one function is easy to feed into the input of another.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://stringr.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/stringr/stringr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=stringr"
+      }
+    ]
+  },
+  "r:survey": {
+    "description": "Analysis of Complex Survey Samples. Summary statistics, two-sample tests, rank tests, generalised linear models, cumulative link models, Cox models, loglinear models, and general maximum pseudolikelihood estimation for multistage stratified, cluster-sampled, unequally weighted survey samples. Variances by Taylor series linearisation or replicate weights. Post-stratification, calibration, and raking. Two-phase and multiphase subsampling designs.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "http://r-survey.r-forge.r-project.org/survey/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/survey/survey.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=survey"
+      }
+    ]
+  },
+  "r:survival": {
+    "description": "Survival Analysis. Contains the core survival analysis routines, including definition of Surv objects, Kaplan-Meier and Aalen-Johansen (multi-state) curves, Cox models, and parametric accelerated failure time models.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/therneau/survival"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/survival/survival.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=survival"
+      }
+    ]
+  },
+  "r:Synth": {
+    "description": "Synthetic Control Group Method for Comparative Case Studies. Implements the synthetic control group method for comparative case studies as described in Abadie and Gardeazabal (2003) and Abadie, Diamond, and Hainmueller (2010, 2011, 2014). The synthetic control method allows for effect estimation in settings where a single unit (a state, country, firm, etc.) is exposed to an event or intervention.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://web.stanford.edu/~jhain/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/Synth/Synth.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=Synth"
+      }
+    ]
+  },
+  "r:targets": {
+    "description": "Dynamic Function-Oriented 'Make'-Like Declarative Pipelines. Pipeline tools coordinate the pieces of computationally demanding analysis projects. The 'targets' package is a 'Make'-like pipeline tool for statistics and data science in R. The package skips costly runtime for tasks that are already up to date, orchestrates the necessary computation with implicit parallel computing, and abstracts files as R objects.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://docs.ropensci.org/targets/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/targets/targets.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=targets"
+      }
+    ]
+  },
+  "r:tidycensus": {
+    "description": "Load US Census Boundary and Attribute Data as 'tidyverse' and 'sf'-Ready Data Frames. An integrated R interface to several United States Census Bureau APIs and the US Census Bureau's geographic boundary files. Allows R users to return Census and ACS data as tidyverse-ready data frames, and optionally returns a list-column with feature geometry for mapping and spatial analysis.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://walker-data.com/tidycensus/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tidycensus/tidycensus.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tidycensus"
+      }
+    ]
+  },
+  "r:tidymodels": {
+    "description": "Easily Install and Load the 'Tidymodels' Packages. The tidy modeling \"verse\" is a collection of packages for modeling and statistical analysis that share the underlying design philosophy, grammar, and data structures of the tidyverse.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://tidymodels.tidymodels.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tidymodels/tidymodels.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tidymodels"
+      }
+    ]
+  },
+  "r:tidyr": {
+    "description": "Tidy Messy Data. Tools to help to create tidy data, where each column is a variable, each row is an observation, and each cell contains a single value. 'tidyr' contains tools for changing the shape (pivoting) and hierarchy (nesting and 'unnesting') of a dataset, turning deeply nested lists into rectangular data frames ('rectangling'), and extracting values out of string columns.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://tidyr.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tidyr/tidyr.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tidyr"
+      }
+    ]
+  },
+  "r:tidysynth": {
+    "description": "A Tidy Implementation of the Synthetic Control Method. A synthetic control offers a way of evaluating the effect of an intervention in comparative case studies. The package makes a number of improvements when implementing the method in R. These improvements allow users to inspect, visualize, and tune the synthetic control more easily.",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tidysynth/tidysynth.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tidysynth"
+      }
+    ]
+  },
+  "r:tidytext": {
+    "description": "Text Mining using 'dplyr', 'ggplot2', and Other Tidy Tools. Using tidy data principles can make many text mining tasks easier, more effective, and consistent with tools already in wide use. Much of the infrastructure needed for text mining with tidy data frames already exists in packages like 'dplyr', 'broom', 'tidyr', and 'ggplot2'.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://juliasilge.github.io/tidytext/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tidytext/tidytext.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tidytext"
+      }
+    ]
+  },
+  "r:tidyverse": {
+    "description": "Easily Install and Load the 'Tidyverse'. The 'tidyverse' is a set of packages that work in harmony because they share common data representations and 'API' design. This package is designed to make it easy to install and load multiple 'tidyverse' packages in a single step. Learn more about the 'tidyverse' at.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://tidyverse.tidyverse.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tidyverse/tidyverse.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tidyverse"
+      }
+    ]
+  },
+  "r:tmap": {
+    "description": "Thematic Maps. Thematic maps are geographical maps in which spatial data distributions are visualized. This package offers a flexible, layer-based, and easy to use approach to create thematic maps, such as choropleths and bubble maps.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://r-tmap.github.io/tmap/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tmap/tmap.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tmap"
+      }
+    ]
+  },
+  "r:tseries": {
+    "description": "Time Series Analysis and Computational Finance. Time series analysis and computational finance.",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tseries/tseries.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tseries"
+      }
+    ]
+  },
+  "r:tsibble": {
+    "description": "Tidy Temporal Data Frames and Tools. Provides a 'tbl_ts' class (the 'tsibble') for temporal data in an data- and model-oriented format. The 'tsibble' provides tools to easily manipulate and analyse temporal data, such as filling in time gaps and aggregating over calendar periods.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://tsibble.tidyverts.org"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/tsibble/tsibble.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=tsibble"
+      }
+    ]
+  },
+  "r:urca": {
+    "description": "Unit Root and Cointegration Tests for Time Series Data. Unit root and cointegration tests encountered in applied econometric analysis are implemented.",
+    "links": [
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/urca/urca.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=urca"
+      }
+    ]
+  },
+  "r:vars": {
+    "description": "VAR Modelling. Estimation, lag selection, diagnostic testing, forecasting, causality analysis, forecast error variance decomposition and impulse response functions of VAR models and estimation of SVAR and SVEC models.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://www.pfaffikus.de"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/vars/vars.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=vars"
+      }
+    ]
+  },
+  "r:WDI": {
+    "description": "World Development Indicators and Other World Bank Data. Search and download data from over 40 databases hosted by the World Bank, including the World Development Indicators ('WDI'), International Debt Statistics, Doing Business, Human Capital Index, and Sub-national Poverty indicators.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://vincentarelbundock.github.io/WDI/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/WDI/WDI.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=WDI"
+      }
+    ]
+  },
+  "r:WeightIt": {
+    "description": "Weighting for Covariate Balance in Observational Studies. Generates balancing weights for causal effect estimation in observational studies with binary, multi-category, or continuous point or longitudinal treatments by easing and extending the functionality of several R packages and providing in-house estimation methods. Available methods include those that rely on parametric modeling, optimization, and machine learning.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://ngreifer.github.io/WeightIt/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/WeightIt/WeightIt.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=WeightIt"
+      }
+    ]
+  },
+  "r:writexl": {
+    "description": "Export Data Frames to Excel 'xlsx' Format. Zero-dependency data frame to xlsx exporter based on 'libxlsxwriter'. Fast and no Java or Excel required.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://ropensci.r-universe.dev/writexl"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/writexl/writexl.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=writexl"
+      }
+    ]
+  },
+  "r:xgboost": {
+    "description": "Extreme Gradient Boosting. Extreme Gradient Boosting, which is an efficient implementation of the gradient boosting framework from Chen & Guestrin (2016). This package is its R interface. The package includes efficient linear model solver and tree learning algorithms. The package can automatically do parallel computation on a single machine which could be more than 10 times faster than existing gradient boosting packages.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/dmlc/xgboost"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/xgboost/xgboost.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=xgboost"
+      }
+    ]
+  },
+  "r:zoo": {
+    "description": "S3 Infrastructure for Regular and Irregular Time Series (Z's Ordered Observations). An S3 class with methods for working with regular and irregular time series. The class stores data as numeric vectors/matrices (or factors) along with a time index of arbitrary class (including numeric, Date, POSIXct, chron, yearmon, yearqtr, etc.). Functions and methods are consistent with the ts class and base R and also extend standard generics.",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://zeileis.codeberg.page/zoo/"
+      },
+      {
+        "title": "Reference Manual",
+        "url": "https://cran.r-project.org/web/packages/zoo/zoo.pdf"
+      },
+      {
+        "title": "CRAN Page and Vignettes",
+        "url": "https://cran.r-project.org/package=zoo"
+      }
+    ]
+  },
+  "stata:asdoc": {
+    "description": "Module to create high-quality tables in MS Word from Stata output. asdoc sends Stata output to Word / RTF format. asdoc creates high-quality, publication-ready tables from various Stata commands such as summarize, correlate, pwcorr, tab1, tab2, tabulate1, tabulate2, tabstat, ttest, regress, table, amean, proportions, means, and many more. Using asdoc is pretty easy. We need to just add asdoc as a prefix to Stata commands. Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/a/asdoc.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=asdoc"
+      }
+    ]
+  },
+  "stata:avar": {
+    "description": "Module to perform asymptotic covariance estimation for iid and non-iid data robust to heteroskedasticity, autocorrelation, 1- and 2-way clustering, and common cross-panel autocorrelated disturbances. avar} is a routine for estimating S, the asymptotic variance of (1/N)*Z'e, where Z is an NxL matrix of L variables, e is an Nxp matrix of p variables, and N is the sample size. Requires: Stata version 11.2 (version 9.2 for avar9)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/a/avar.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=avar"
+      }
+    ]
+  },
+  "stata:bacondecomp": {
+    "description": "Module to perform a Bacon decomposition of difference-in-differences estimation. bacondecomp shows a Bacon decomposition of difference-in-differences estimation with variation in treatment timing. The two-way fixed effects DD model is a weighted average of all possible two-group/two period DD estimators. The command generates a scatterplot of 2x2 difference-in-difference estimates and their associated weights. Requires: Stata version 10.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/b/bacondecomp.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=bacondecomp"
+      }
+    ]
+  },
+  "stata:binscatter": {
+    "description": "Module to generate binned scatterplots. binscatter generates binned scatterplots, and is optimized for speed in large datasets. Binned scatterplots provide a non-parametric way of visualizing the relationship between two variables. With a large number of observations, a scatterplot that plots every data point would become too crowded to interpret visually. Requires: Stata version 12.1",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://michaelstepner.com/binscatter/"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/b/binscatter.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=binscatter"
+      }
+    ]
+  },
+  "stata:blindschemes": {
+    "description": "Module to provide graph schemes sensitive to color vision deficiency. While Stata's computational capabilities have intensively increased over the last decade, the quality of its default figure schemes is still a matter of debate amongst users. Requires: Stata version 12",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/b/blindschemes.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=blindschemes"
+      }
+    ]
+  },
+  "stata:boottest": {
+    "description": "Module to provide fast execution of the wild bootstrap with null imposed. boottest is a post-estimation command that offers fast execution of the wild bootstrap (Wu 1986) with null imposed, as recommended by Cameron, Gelbach, and Miller (2008) for estimates with clustered standard errors and few clusters. It also performs the “score bootstrap” (Kline and Santos 2012), which adapts the wild approach to Maximum Likelihood estimators. Requires: Stata version 13",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/droodman/boottest"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/b/boottest.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=boottest"
+      }
+    ]
+  },
+  "stata:carryforward": {
+    "description": "Module to carry forward previous observations. carryforward will carry values forward from one observation to the next, filling in missing values with the previous value. This is not intended for imputing missing values; it is regarded as a bad choice for missing-value imputation. The intent is, rather, to fill in \"holes\", where a value should naturally prevail from one observation to the next. Requires: Stata version 8.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/c/carryforward.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=carryforward"
+      }
+    ]
+  },
+  "stata:cem": {
+    "description": "Module to perform Coarsened Exact Matching. The cem package provides a Stata implementation of coarsened exact matching, a new method for improving the estimation of causal effects by reducing imbalance in covariates between treated and control groups. Requires: Stata version 10.1",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/c/cem.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=cem"
+      }
+    ]
+  },
+  "stata:coefplot": {
+    "description": "Module to plot regression coefficients and other results. coefplot plots results from estimation commands or Stata matrices. Results from multiple models or matrices can be combined in a single graph. The default behavior of coefplot is to draw markers for coefficients and horizontal spikes for confidence intervals. However, coefplot can also produce various other types of graphs. Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/benjann/coefplot"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/c/coefplot.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=coefplot"
+      }
+    ]
+  },
+  "stata:colrspace": {
+    "description": "Module providing a class-based color management system in Mata. The colrspace module provides a class-based color management system implemented in Mata. It supports a wide variety of color spaces and translations among them, provides color generators and a large collection of named palettes, and features functionality such as color interpolation, grayscale conversion, or color vision deficiency simulation. Requires: Stata version 14.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/c/colrspace.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=colrspace"
+      }
+    ]
+  },
+  "stata:csdid": {
+    "description": "Module for the estimation of Difference-in-Difference models with multiple time periods. CSDID implements Callaway and Sant'Anna (2020) estimator for DID models with multiple time periods. The main idea of CSDID is that consistent estimations for ATT's can be obtained by ignoring 2x2 DID design that compare late treated units with earlier treated units. Requires: Stata version 14 and drdid from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/c/csdid.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=csdid"
+      }
+    ]
+  },
+  "stata:ddml": {
+    "description": "Module for Double/Debiased Machine Learning. The package ddml implements Double/De-biased Machine Learning for Stata. Five different econometric models are supported, allowing for flexible estimation of causal effects of possibly endogenous variables in settings with unknown functional forms and/or many exogenous variables. ddml is compatible with many existing supervised machine learning programs in Stata. Requires: Stata version 14 and pystacked (v16) from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/d/ddml.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ddml"
+      }
+    ]
+  },
+  "stata:did_imputation": {
+    "description": "Module to perform treatment effect estimation and pre-trend testing in event studies. did_imputation estimates the effects of a binary treatment with staggered rollout allowing for arbitrary heterogeneity and dynamics of causal effects, using the imputation estimator of Borusyak, Jaravel, and Spiess (2021). Requires: Stata version 13",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/d/did_imputation.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=did_imputation"
+      }
+    ]
+  },
+  "stata:did_multiplegt_dyn": {
+    "description": "Module to estimate event-study Difference-in-Difference (DID) estimators in designs with multiple groups and periods, with a potentially non-binary treatment that may increase or decrease multiple times. an outcome, using group-(e.g. county- or state-) level panel data with multiple groups and periods. It computes the DID event-study estimators introduced in de Chaisemartin and D'Haultfoeuille (2020a). Requires: Stata version 12 and gtools from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/d/did_multiplegt_dyn.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=did_multiplegt_dyn"
+      }
+    ]
+  },
+  "stata:distinct": {
+    "description": "Module to display distinct values of variables. distinct displays the number of distinct values for each variable in a varlist. The varlist may include both numeric and string variables. Requires: Stata version 8.0",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/d/distinct.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=distinct"
+      }
+    ]
+  },
+  "stata:drdid": {
+    "description": "Module for the estimation of Doubly Robust Difference-in-Difference models. DRDID implements Sant'Anna and Zhao (2020) proposed estimators for the Average Treatment Effect on the Treated (ATT) in Difference-in-Differences (DID) setups where the parallel trends assumption holds after conditioning on a vector of pre-treatment covariates. For a generalization to multiple periods see CSDID. Requires: Stata version 14",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/d/drdid.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=drdid"
+      }
+    ]
+  },
+  "stata:ebalance": {
+    "description": "Module to perform entropy reweighting to create balanced samples. ebalance implements entropy balancing, a data preprocessing procedure that allows users to reweight a dataset such that the covariate distributions in the reweighted data satisfy a set of specified moment conditions. Requires: Stata version 13",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/e/ebalance.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ebalance"
+      }
+    ]
+  },
+  "stata:egenmore": {
+    "description": "Modules to extend the generate function. This package includes various -egen- functions. For full details, please read the help file (ssc type egenmore.sthlp). Some of these routines are updates of those published in STB-50. _gfilter, _ggroup2, _gegroup and _gcorr require Stata 7. _gminutes, _grepeat and _gseconds require Stata 8. Requires: Stata version 6.0 (7.0 for _gfilter7, _ggroup2, _gegroup, _gsieve, _gnoccur; 8.2 for _gcorr, _grepeat, _gminutes, _gseconds, _gfilter, _gaxis, _gdensity, _gxtile, _gtotal0, _gmixnorm, _gwpctile; 9.2 for _giso3166, _growmedian; 12 for _gtruncdig)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/e/egenmore.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=egenmore"
+      }
+    ]
+  },
+  "stata:estout": {
+    "description": "Module to make regression tables. estout produces a table of regression results from one or several models for use with spreadsheets, LaTeX, HTML, or a word-processor table. eststo stores a quick copy of the active estimation results for later tabulation. esttab is a wrapper for estout. It displays a pretty looking publication-style regression table without much typing. Requires: Stata version 8.2",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/benjann/estout"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/e/estout.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=estout"
+      }
+    ]
+  },
+  "stata:eventdd": {
+    "description": "Module to panel event study models and generate event study plots. eventdd estimates a panel event study corresponding to a difference-in-difference style model where a series of lag and lead coefficients and confidence intervals are estimated and plotted. These lag and lead coefficients are all relative to the passage of an event of interest, which can occur at different moments in different units of the panel. Requires: Stata version 13 and reghdfe, boottest and matsort from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/e/eventdd.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=eventdd"
+      }
+    ]
+  },
+  "stata:eventstudyinteract": {
+    "description": "Module to implement the interaction weighted estimator for an event study. To estimate the dynamic effects of an absorbing treatment, researchers often use two-way fixed effects (TWFE) regressions that include leads and lags of the treatment (event study specification). Units are categorized into different cohorts based on their initial treatment timing. Requires: Stata version 13 and avar, ftools and reghdfe from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/e/eventstudyinteract.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=eventstudyinteract"
+      }
+    ]
+  },
+  "stata:fre": {
+    "description": "Module to display one-way frequency table. fre displays, for each specified variable, a univariate frequency table containing counts, percent, and cumulative percent. Variables may be string or numeric. Labels, in full length, and values are printed. By default, fre only tabulates the smallest and largest 10 values (along with all missing values), but this can be changed. Requires: Stata version 9.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/f/fre.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=fre"
+      }
+    ]
+  },
+  "stata:freduse": {
+    "description": "Module to Import FRED (Federal Reserve Economic Database) data. The FRED repository at https://research.stlouisfed.org/fred2/ contains over 3,000 U.S. economic time series. Each time series is stored in a separate file that also contains a string-date variable and header with information about the series. freduse imports a list of series into a single Stata dataset. Requires: Stata version 9.1",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/f/freduse.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=freduse"
+      }
+    ]
+  },
+  "stata:ftools": {
+    "description": "Module to provide alternatives to common Stata commands optimized for large datasets. ftools consists of a Mata file and several Stata commands: The Mata file creates identifiers (factors) from variables by using hash functions instead of sorting the data, so it runs in time O(N) and not in O(N log N). Requires: Stata version 11.2 (Stata 12 or older also require boottest from SSC)",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/sergiocorreia/ftools"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/f/ftools.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ftools"
+      }
+    ]
+  },
+  "stata:grstyle": {
+    "description": "Module to customize the overall look of graphs. grstyle allows you to customize the overall look of graphs from within a do-file without having to fiddle around with external scheme files. The advantage of grstyle over manually editing a scheme file is that everything needed to reproduce your graphs can be included in a single do-file. Requires: Stata version 9.2 and palettes from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/g/grstyle.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=grstyle"
+      }
+    ]
+  },
+  "stata:gtools": {
+    "description": "Module to provide a fast implementation of common group commands. gtools is a Stata package that provides a fast implementation of common group commands like collapse, egen, isid, levelsof, contract, distinct, and so on using C plugins for a massive speed improvement. Requires: Stata version 13.1",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://gtools.readthedocs.io"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/g/gtools.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=gtools"
+      }
+    ]
+  },
+  "stata:heatplot": {
+    "description": "Module to create heat plots and hexagon plots. heatplot creates heat plots from variables or matrices. One example of a heat plot is a two-dimensional histogram in which the frequencies of combinations of binned Y and X are displayed as rectangular (or hexagonal) fields using a color gradient. Another example is a plot of a trivariate distribution where the color gradient is used to visualize the (average) value of Z within bins of Y and X. Requires: Stata version 13 and gtools, palettes, colrspace (>=14.2) from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/h/heatplot.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=heatplot"
+      }
+    ]
+  },
+  "stata:honestdid": {
+    "description": "Module implementing the HonestDiD R package. Stata version of the HonestDiD R package, which implements robust inference for difference-in-differences and event study design methods developed in Rambachan and Roth (2021). See the examples section below for an illustration of how users can use this package to conduct sensitivity analysis on the parallel trends assumption in difference-in-differences and event study designs. Requires: Stata version 14.1",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/h/honestdid.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=honestdid"
+      }
+    ]
+  },
+  "stata:iefieldkit": {
+    "description": "Module providing Stata commands for primary data collection and cleaning. iefieldkit provides a set of commands that enable a reproducible primary data collection and cleaning workflow. Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/i/iefieldkit.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=iefieldkit"
+      }
+    ]
+  },
+  "stata:ietoolkit": {
+    "description": "Module providing commands specially developed for Impact Evaluations. ietookit provides a set of commands that address different aspects of data management and data analysis in relation to Impact Evaluations. The list of commands will be extended continuously, and suggestions on new commands are highly appreciated. Requires: Stata version 12",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/i/ietoolkit.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ietoolkit"
+      }
+    ]
+  },
+  "stata:ineqdeco": {
+    "description": "Module to calculate inequality indices with decomposition by subgroup. indices commonly used by economists, plus optional decompositions of a subset of these indices by population subgroup. Indices estimated are: members of the single parameter Generalized Entropy class GE(a) for a = -1, 0, 1, 2; the Atkinson class A(e) for e = 0.5, 1, 2; the Gini coefficient, and the percentile ratios p90/p10 and p75/p25. Requires: Stata version 8.2 (5.0 for ineqdeco5)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/i/ineqdeco.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ineqdeco"
+      }
+    ]
+  },
+  "stata:ivreg2": {
+    "description": "Module for extended instrumental variables/2SLS and GMM estimation. ivreg2 provides extensions to Stata's official ivregress and newey. Its main capabilities: two-step feasible GMM estimation; continuously updated GMM estimation (CUE); LIML and k-class estimation; automatic output of the Hansen-Sargan or Anderson-Rubin statistic for overidentifying restrictions; C statistic test of exogeneity of subsets of instruments (orthog option); … Requires: Stata version 11.2 and ranktest from SSC",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/i/ivreg2.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ivreg2"
+      }
+    ]
+  },
+  "stata:ivreghdfe": {
+    "description": "Module for extended instrumental variable regressions with multiple levels of fixed effects. ivreghdfe is essentially ivreg2 with an additional absorb option from reghdfe. Requires: Stata version 13, reghdfe, ivreg2 and ranktest from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/sergiocorreia/ivreghdfe"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/i/ivreghdfe.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ivreghdfe"
+      }
+    ]
+  },
+  "stata:jwdid": {
+    "description": "Module to estimate Difference-in-Difference models using Mundlak approach. JWDID is a command that implements the estimation approach proposed by Wooldridge (2021), based on the Mundlak approach. The main idea of JWDID is that consistent estimations for ATT's can be obtained by allowing for full cohort and timing heterogeneity, by simply adding cohort/year interactions in them main model. Requires: Stata version 16 and hdfe, reghdfe, ftools from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/j/jwdid.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=jwdid"
+      }
+    ]
+  },
+  "stata:kmatch": {
+    "description": "Module module for multivariate-distance and propensity-score matching, including entropy balancing, inverse probability weighting, (coarsened) exact matching, and regression adjustment. kmatch matches treated and untreated observations with respect to covariates and, if outcome variables are provided, estimates treatment effects based on the matched observations, optionally including regression adjustment bias-correction. Requires: Stata version 11 and moremata from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/k/kmatch.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=kmatch"
+      }
+    ]
+  },
+  "stata:kountry": {
+    "description": "Module to standardize country names across various datasets. kountry standardizes names of countries from various datasets. For example, the codes 2 (COW code), 111 (IMF), 840 (UN Stats), and the names United States of America, U.S.A., USA, U.S., US, UNITED STATES, etc., lower or upper case, with or without the definite article \"the\", will all be converted to \"United States\". Requires: Stata version 8.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/k/kountry.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=kountry"
+      }
+    ]
+  },
+  "stata:labutil": {
+    "description": "Modules for managing value and variable labels. labcopy copies value labels, or swaps them around. labdel deletes them. lablog defines value labels for values which are base 10 logarithms containing the antilogged values. labcd defines value labels in which decimal points and commas are interchanged compared with the Stata default. labdtch detaches value labels. labmap maps numeric values to numeric labels. Requires: Stata version 7.0 (version 8 for labvalcombine).",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/l/labcd.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=labutil"
+      }
+    ]
+  },
+  "stata:lassopack": {
+    "description": "Module for lasso, square-root lasso, elastic net, ridge, adaptive lasso estimation and cross-validation. LASSOPACK is a suite of programs for penalized regression methods suitable for the high-dimensional setting where the number of predictors p may be large and possibly greater than the number of observations. LASSOPACK supports both lasso and logistic lasso regression. Requires: Stata version 13.1",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/l/lassopack.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=lassopack"
+      }
+    ]
+  },
+  "stata:lorenz": {
+    "description": "Module to estimate and display Lorenz curves and concentration curves. lorenz estimates Lorenz and concentration curves from individual-level data and, optionally, displays the results in a graph. Relative as well as generalized, absolute, unnormalized, or custom-normalized Lorenz or concentration curves are Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/l/lorenz.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=lorenz"
+      }
+    ]
+  },
+  "stata:lpdensity": {
+    "description": "Module to perform Local Polynomial Density Estimation and Inference. lpdensity implements the local polynomial regression based density (and derivatives) estimator proposed in Cattaneo, Jansson and Ma (2020). Robust bias-corrected inference, both pointwise (confidence intervals) and uniform (confidence bands) are also implemented following the results in Cattaneo, Jansson and Ma (2020) and Cattaneo, Jansson and Ma (2022a). Requires: Stata version 14",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/l/lpdensity.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=lpdensity"
+      }
+    ]
+  },
+  "stata:matchit": {
+    "description": "Module to match two datasets based on similar text patterns. matchit is a tool to join observations from two datasets based on string variables which do not necessarily need to be exactly the same. It performs many different string-based matching techniques, allowing for a fuzzy similarity between the two different text variables. Requires: Stata version 12 and freqindex from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/m/matchit.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=matchit"
+      }
+    ]
+  },
+  "stata:mdesc": {
+    "description": "Module to tabulate prevalence of missing values. Produces a table with the number of missing values, total number of cases, and percent missing for each variable in varlist. mdesc works with both numeric and character variables. Requires: Stata version 10",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/m/mdesc.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=mdesc"
+      }
+    ]
+  },
+  "stata:oaxaca": {
+    "description": "Module to compute the Blinder-Oaxaca decomposition. -oaxaca- computes the so-called Blinder-Oaxaca decomposition, which is often used to analyze wage gaps by sex or race. Older versions of this routine are available as -oaxaca9- and -oaxaca8-. Requires: Stata version 9.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/o/oaxaca.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=oaxaca"
+      }
+    ]
+  },
+  "stata:outreg2": {
+    "description": "Module to arrange regression outputs into an illustrative table. outreg2 provides a fast and easy way to produce an illustrative table of regression outputs. The regression outputs are produced piecemeal and are difficult to compare without some type of rearrangement. outreg2 automates this process by concatenating the successive regression outputs in a vertical format. Requires: Stata version 7",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/o/outreg2.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=outreg2"
+      }
+    ]
+  },
+  "stata:palettes": {
+    "description": "Module to provide color palettes, symbol palettes, and line pattern palettes. The palettes module contains three commands: colorpalette, symbolpalette, and linepalette. The commands provide color, symbol, and line pattern palettes for use in Stata graphs. Requires: Stata version 14.2 and colrspace from SSC (q.v.); (version 9.2 for colorpalette9)",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/benjann/palettes"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/p/palettes.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=palettes"
+      }
+    ]
+  },
+  "stata:pdslasso": {
+    "description": "Module for post-selection and post-regularization OLS or IV estimation and inference. pdslasso and ivlasso are routines for estimating structural parameters in linear models with many controls and/or instruments. The routines use methods for estimating sparse high-dimensional models, specifically the lasso (Least Absolute Shrinkage and Selection Operator, Tibshirani 1996) and the square-root-lasso (Belloni et al. 2011, 2014). Requires: Stata version 13.1 and lassopack, ranktest from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/p/pdslasso.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=pdslasso"
+      }
+    ]
+  },
+  "stata:povdeco": {
+    "description": "Module to calculate poverty indices with decomposition by subgroup. Greer and Thorbecke (1984) class, FGT(a), plus related statistics (such as mean income amongst the poor). FGT(0) is the headcount ratio (the proportion poor); FGT(1) is the average normalised poverty gap; FGT(2) is the average squared normalised poverty gap. The larger that a is, the greater the degree of 'poverty aversion' (sensitivity to large poverty gaps). Requires: Stata version 8.2 (5.0 for povdeco5)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/p/povdeco.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=povdeco"
+      }
+    ]
+  },
+  "stata:ppmlhdfe": {
+    "description": "Module for Poisson pseudo-likelihood regression with multiple levels of fixed effects. ppmlhdfe implements Poisson pseudo-maximum likelihood regressions (PPML) with multi-way fixed effects, as described by Correia, Guimarães, Zylkin (arXiv:1903.01690). The estimator employed is robust to statistical separation and convergence issues, due to the procedures developed in Correia, Guimarães, Zylkin (arXiv:1903.01633). Requires: Stata version 13.1, reghdfe, ftools from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://github.com/sergiocorreia/ppmlhdfe"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/p/ppmlhdfe.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ppmlhdfe"
+      }
+    ]
+  },
+  "stata:psacalc": {
+    "description": "Module to calculate treatment effects and relative degree of selection under proportional selection of observables and unobservables. psacalc is performed after linear models to evaluate the possible degree of omitted variable bias under the assumption that the selection on the observed controls is proportional to the selection on the unobserved controls. Details of the calculation and theory are in Oster (2016), JBES, Forthcoming. Requires: Stata version 12",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/p/psacalc.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=psacalc"
+      }
+    ]
+  },
+  "stata:psmatch2": {
+    "description": "Module to perform full Mahalanobis and propensity score matching, common support graphing, and covariate imbalance testing. psmatch2 implements full Mahalanobis and propensity score matching, common support graphing, and covariate imbalance testing. This routine supersedes the previous 'psmatch' routine of B. Sianesi. The April 2012 revision of pstest changes the syntax of that command. Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/p/psmatch2.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=psmatch2"
+      }
+    ]
+  },
+  "stata:qreg2": {
+    "description": "Module to perform quantile regression with robust and clustered standard errors. qreg2 is a wrapper for qreg which estimates quantile regression and reports standard errors and t-statistics that are asymptotically valid under heteroskedasticity or under heteroskedasticity and intra-cluster correlation. Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/q/qreg2.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=qreg2"
+      }
+    ]
+  },
+  "stata:randtreat": {
+    "description": "Module to randomly assign treatments uneven treatments and deal with misfits. The randtreat command performs random treatment assignment. It can handle an arbitrary number of treatments and uneven treatment fractions, which are common in real-world randomized control trials. Stratified randomization can be achieved by optionally specifying a variable list that defines multiple strata. Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/randtreat.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=randtreat"
+      }
+    ]
+  },
+  "stata:rangejoin": {
+    "description": "Module to form pairwise combinations if a key variable is within range. rangejoin forms pairwise combinations between observations in memory and observations in a using dataset when the value of a key variable in the using dataset is within the range specified by observations in the data in memory. Requires: Stata version 11 and rangestat from SSC",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/rangejoin.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=rangejoin"
+      }
+    ]
+  },
+  "stata:rangestat": {
+    "description": "Module to generate statistics using observations within range. rangestat calculates statistics for each observation using all observations where a numeric key variable is within the low and high bounds defined for the current observation. For panel data and time-series, rangestat can generate statistics over a rolling window of time. In addition to its built-in statistics, rangestat can apply user-supplied Mata functions. Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/rangestat.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=rangestat"
+      }
+    ]
+  },
+  "stata:ranktest": {
+    "description": "Module to test the rank of a matrix. ranktest implements various tests for the rank of a matrix. Tests of the rank of a matrix have many practical applications. For example, in econometrics the requirement for identification is the rank condition, which states that a particular matrix must be of full column rank. Requires: Stata version 12 (version 9.2 for ranktest9, version 11 for ranktest11)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/ranktest.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ranktest"
+      }
+    ]
+  },
+  "stata:rddensity": {
+    "description": "Module to perform Manipulation Testing Using Local Polynomial Density Estimation. rddensity implements manipulation testing procedures using the local polynomial density estimators proposed in Cattaneo, Jansson and Ma (2020), and implements graphical procedures with valid confidence bands using the results in Cattaneo, Jansson and Ma (2021). Requires: Stata version 14 and lpdensity from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://rdpackages.github.io/rddensity/"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/rddensity.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=rddensity"
+      }
+    ]
+  },
+  "stata:rdrobust": {
+    "description": "Module to provide robust data-driven inference in the regression-discontinuity design. rdrobust implements local polynomial Regression Discontinuity (RD) point estimators with robust bias-corrected confidence intervals and inference procedures developed in Calonico, Cattaneo and Titiunik (Econometrica, 2014), Calonico, Cattaneo and Farrell (Stata Journal, 2017), and Calonico, Cattaneo, Farrell and Titiunik (JASA, 2018). Requires: Stata version 16",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "https://rdpackages.github.io/rdrobust/"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/rdrobust.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=rdrobust"
+      }
+    ]
+  },
+  "stata:reclink": {
+    "description": "Module to probabilistically match records. Record linkage involves attempting match records from two different data files that do not share a unique and reliable key field. It can be a tedious and challenging task when working with multiple administrative databases where one wants to match subjects using names, addresses and other identifiers that may have spelling and formatting variations. Requires: Stata version 8.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/reclink.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=reclink"
+      }
+    ]
+  },
+  "stata:reghdfe": {
+    "description": "Module to perform linear or instrumental-variable regression absorbing any number of high-dimensional fixed effects. reghdfe fits a linear or instrumental-variable regression absorbing an arbitrary number of categorical factors and factorial interactions Optionally, it saves the estimated fixed effects. Requires: Stata version 11.2 and ftools from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Package Website",
+        "url": "http://scorreia.com/software/reghdfe/"
+      },
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/reghdfe.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=reghdfe"
+      }
+    ]
+  },
+  "stata:ritest": {
+    "description": "Module to perform randomization inference and permutation tests. ritest performs randomization inference and permutation tests, allowing for arbitrary randomization procedures and with (almost) any Stata command. Requires: Stata version 13",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/ritest.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=ritest"
+      }
+    ]
+  },
+  "stata:rwolf2": {
+    "description": "Module to calculate Romano-Wolf stepdown p-values for multiple hypothesis testing. rwolf2 calculates Romano and Wolf's (2005a,b) step-down adjusted p-values robust to multiple hypothesis testing. It provides a more general syntax than that provided in the rwolf command, although the underlying algorithm is the same. Requires: Stata version 11",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/r/rwolf2.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=rwolf2"
+      }
+    ]
+  },
+  "stata:schemepack": {
+    "description": "Module providing ready-to-use graph schemes. schemepack releases a suite of graph schemes as part of The Stata Guide (https://medium.com/the-stata-guide) series. See the help file (help schemepack) for details after installation. Requires: Stata version 15",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/s/schemepack.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=schemepack"
+      }
+    ]
+  },
+  "stata:sdid": {
+    "description": "Module to perform synthetic difference-in-differences estimation, inference, and visualization. The sdid command implements the synthetic difference-in-differences method of Arkhangelsky et al. (AER, 2021) for Stata. The program generates the ATT estimate derived in Arkhangelsky et al. (2021), and conducts inference following their bootstrap, placebo, or jackknife methods. Requires: Stata version 13",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/s/sdid.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=sdid"
+      }
+    ]
+  },
+  "stata:shp2dta": {
+    "description": "Module to converts shape boundary files to Stata datasets. shp2dta reads a shape (.shp) and dbase (.dbf) file from disk and converts them into Stata datasets. The shape and dbase files must have the same name and be saved in the same directory. The user-written command tmap can use the two datasets that shp2dta creates. shp2dta can convert only polygon shapefiles (type 5). Requires: Stata version 9.1",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/s/shp2dta.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=shp2dta"
+      }
+    ]
+  },
+  "stata:spmap": {
+    "description": "Module to visualize spatial data. spmap is aimed at visualizing several kinds of spatial data, and is particularly suited for drawing thematic maps and displaying the results of spatial data analyses. Requires: Stata version 9.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/s/spmap.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=spmap"
+      }
+    ]
+  },
+  "stata:synth": {
+    "description": "Module to implement Synthetic Control Methods for Comparative Case Studies. synth implements the synthetic control method for causal inference in comparative case studies as described in \"Synthetic Control Methods for Comparative Case Studies of Aggregate Interventions: Estimating the Effect of California's Tobacco Control Programm. Journal of the American Statistical Association. 105(490): 493-505. 2010. Requires: Stata version 13",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/s/synth.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=synth"
+      }
+    ]
+  },
+  "stata:texsave": {
+    "description": "Module to save a dataset in LaTeX format. texsave saves the dataset currently in memory to a file in LaTeX format. It includes macro code that can be read by Scientific Word (SW) so that SW-specific features are available for your table. Requires: Stata version 10",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/t/texsave.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=texsave"
+      }
+    ]
+  },
+  "stata:twowayfeweights": {
+    "description": "Module to estimate the weights and measure of robustness to treatment effect heterogeneity attached to two-way fixed effects regressions. twowayfeweights estimates the weights and the measure of robustness to treatment effect heterogeneity attached to the two-way fixed effects regressions studied in Chaisemartin & D'Haultfoeuille (2018), it can also compute inference measures for the weights. Requires: Stata version 12",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/t/twowayfeweights.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=twowayfeweights"
+      }
+    ]
+  },
+  "stata:unique": {
+    "description": "Module to report number of unique values in variable(s). The command unique without a by reports the number of unique values for the varlist. With a by it does the same, but also creates a new variable (_Unique by default but can be named in the gen option). This new variable contains the number of unique values of the varlist for each level of the by variable. Requires: Stata version 10.1",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/u/unique.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=unique"
+      }
+    ]
+  },
+  "stata:wbopendata": {
+    "description": "Module to access World Bank databases. wbopendata allows Stata users to download over 20,000 indicators from 71 World Bank databases, including: World Development Indicators; Global Financial Inclusion (Findex); Education Statistics; Enterprise Surveys; Gender Statistics; Health Nutrition and Population Statistics; Human Capital Index; Climate Change (CCDR); Sustainable Development Goals; and many more. Requires: Stata version 14",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/w/wbopendata.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=wbopendata"
+      }
+    ]
+  },
+  "stata:weakiv": {
+    "description": "Module to perform weak-instrument-robust tests and confidence intervals for instrumental-variable (IV) estimation of linear, probit and tobit models. weakiv calculates weak-instrument-robust tests of the coefficients on the endogenous regressors in instrumental variables (IV) estimation of models with any number of endogenous regressors. Requires: Stata version 11 and avar from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/w/weakiv.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=weakiv"
+      }
+    ]
+  },
+  "stata:weakivtest": {
+    "description": "Module to perform weak instrument test for a single endogenous regressor in TSLS and LIML. weakivtest implements the weak instrument test of Montiel Olea and Pflueger (J.Bus.Ec.Stat., 2013) that is robust to heteroskedasticity, serial correlation, and clustering. weakivtest tests the null hypothesis of weak instruments for both Two-Stage Least Squares (TSLS) and Limited Information Maximum Likelihood (LIML) with one single endogenous regressor. Requires: Stata version 10 and avar from SSC (q.v.)",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/w/weakivtest.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=weakivtest"
+      }
+    ]
+  },
+  "stata:winsor2": {
+    "description": "Module to winsorize data. winsor2 can winsorize a varlist, operate with the by prefix, and offers a replace option. Requires: Stata version 8",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/w/winsor2.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=winsor2"
+      }
+    ]
+  },
+  "stata:xtabond2": {
+    "description": "Module to extend xtabond dynamic panel data estimator. xtabond2 can fit two closely related dynamic panel data models. The first is the Arellano-Bond (1991) estimator, which is also available with xtabond without the two-step finite-sample correction described below. The second is an augmented version outlined in Arellano and Bover (1995) and fully developed in Blundell and Bond (1998). Requires: Stata version 7.0 (with 21jun2002 update); version 9.0 for Mata version",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/x/xtabond2.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=xtabond2"
+      }
+    ]
+  },
+  "stata:xtivreg2": {
+    "description": "Module to perform extended IV/2SLS, GMM and AC/HAC, LIML and k-class regression for panel data models. xtivreg2 implements IV/GMM estimation of the fixed-effects and first-differences panel data models with possibly endogenous regressors. It is essentially a wrapper for ivreg2, which must be installed for xtivreg2 to run: ssc install ivreg2, replace). Requires: Stata version 8.2 and ivreg2, ranktest from SSC",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/x/xtivreg2.hlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=xtivreg2"
+      }
+    ]
+  },
+  "stata:xtscc": {
+    "description": "Module to calculate robust standard errors for panels with cross-sectional dependence. xtscc produces Driscoll and Kraay (Rev. Ec. Stat. 1998) standard errors for coefficients estimated by pooled OLS/WLS or fixed-effects (within) regression. Requires: Stata version 9.2",
+    "links": [
+      {
+        "title": "Help File",
+        "url": "http://fmwww.bc.edu/repec/bocode/x/xtscc.sthlp"
+      },
+      {
+        "title": "Search IDEAS",
+        "url": "https://ideas.repec.org/cgi-bin/htsearch?q=xtscc"
+      }
+    ]
+  }
+}

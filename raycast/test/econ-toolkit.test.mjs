@@ -4,6 +4,7 @@ import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "no
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
+import { buildLibrary, docsUrl, parseCommands } from "../scripts/commands-lib.mjs";
 import { buildSnippets, parseLibrary } from "../scripts/library.mjs";
 import { buildCommands, copyText, splitRow } from "../scripts/site.mjs";
 import { layouts } from "../src/data/documents.ts";
@@ -12,6 +13,7 @@ import { snippets } from "../src/data/snippets.ts";
 import { wrap } from "../src/lib/format.ts";
 import { installCommand, isPackageName, loadCommand } from "../src/lib/install.ts";
 import { fence, readSaved, shareIssue, storagePrefix } from "../src/lib/mine.ts";
+import { isWebAddress, packagePrefix, readPackages } from "../src/lib/mine-packages.ts";
 import { renderSvg } from "../src/lib/render.ts";
 
 const jel = JSON.parse(readFileSync(new URL("../src/data/jel.json", import.meta.url), "utf8"));
@@ -77,6 +79,7 @@ const data = (file) => JSON.parse(readFileSync(new URL(`../src/data/${file}`, im
 test("shipped data matches the website and snippet library (run `npm run sync` if this fails)", () => {
   assert.deepEqual(data("commands.json"), JSON.parse(JSON.stringify(buildCommands())));
   assert.deepEqual(data("code.json"), JSON.parse(JSON.stringify(buildSnippets())));
+  assert.deepEqual(data("library.json"), JSON.parse(JSON.stringify(buildLibrary())));
 });
 
 test("table rows keep pipes that belong to code", () => {
@@ -188,4 +191,72 @@ test("cheat sheet rows and code snippets can be told apart, so a customized bloc
   assert.equal(new Set(rows).size, rows.length);
   const ids = buildSnippets().map((snippet) => snippet.id);
   assert.equal(new Set(ids).size, ids.length);
+});
+
+test("every command has a description, an example and a documentation link", () => {
+  const library = buildLibrary();
+  assert.equal(new Set(library.map((entry) => entry.id)).size, library.length);
+  for (const entry of library) {
+    assert.ok(entry.summary && entry.code && entry.category, entry.id);
+    assert.ok(isWebAddress(entry.url), `${entry.id}: ${entry.url}`);
+  }
+  for (const language of ["stata", "r", "python"]) {
+    assert.ok(library.filter((entry) => entry.language === language).length >= 100, language);
+  }
+});
+
+test("documentation references turn into the right addresses", () => {
+  assert.equal(docsUrl("stata", "graph bar"), "https://www.stata.com/help.cgi?graph+bar");
+  assert.equal(docsUrl("r", "stats::lm"), "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html");
+  assert.equal(docsUrl("r", "dplyr::mutate"), "https://dplyr.tidyverse.org/reference/mutate.html");
+  assert.equal(docsUrl("python", "pandas.merge"), "https://pandas.pydata.org/docs/reference/api/pandas.merge.html");
+  assert.equal(docsUrl("python", "functions#help"), "https://docs.python.org/3/library/functions.html#help");
+  assert.equal(docsUrl("python", "https://example.org/a"), "https://example.org/a");
+  assert.throws(() => docsUrl("r", "lm"));
+});
+
+test("a command entry without a description or a reference is refused", () => {
+  const code = "```r\nx\n```\n";
+  assert.throws(() => parseCommands(`## T\n### a\nref: base::sum\n${code}`, "r"), /no description/);
+  assert.throws(() => parseCommands(`## T\n### a\nDoes a thing.\n${code}`, "r"), /no "ref:"/);
+  const [entry] = parseCommands(`## T\n### a\nDoes a thing.\nref: base::sum\n${code}note: careful\n`, "r");
+  assert.equal(entry.note, "careful");
+  assert.equal(entry.run, true);
+});
+
+test("every listed package has documentation links", () => {
+  const docs = data("package-docs.json");
+  for (const { language, name } of packages) {
+    const entry = docs[`${language}:${name}`];
+    assert.ok(entry?.links.length, `${language}:${name} (run \`npm run update-package-docs\`)`);
+    for (const link of entry.links) assert.ok(isWebAddress(link.url), `${name}: ${link.url}`);
+    assert.ok(!/\S@\S/.test(entry.description), `${name} description holds an email address`);
+  }
+});
+
+test("added packages load in name order and damaged entries are skipped", () => {
+  const entry = { id: "1", name: "zeta", language: "r", purpose: "", install: "x", load: "", url: "" };
+  const saved = readPackages({
+    [`${packagePrefix}1`]: JSON.stringify(entry),
+    [`${packagePrefix}2`]: JSON.stringify({ ...entry, id: "2", name: "alpha" }),
+    [`${packagePrefix}3`]: "{",
+    [`${storagePrefix}9`]: JSON.stringify(entry),
+  });
+  assert.deepEqual(
+    saved.map((item) => item.name),
+    ["alpha", "zeta"],
+  );
+  assert.ok(isWebAddress("https://example.org"));
+  assert.ok(!isWebAddress("javascript:alert(1)"));
+});
+
+test("short forms are listed with their command", () => {
+  const find = (id) => buildLibrary().find((entry) => entry.id === id);
+  assert.deepEqual(find("stata:regress").aliases, ["reg"]);
+  assert.deepEqual(find("stata:generate").aliases, ["gen", "g"]);
+  assert.ok(find("stata:quietly").aliases.includes("qui"));
+  assert.ok(!find("stata:regress").summary.includes("reg,"));
+  // Stata rejects shortened forms of these.
+  for (const name of ["preserve", "predict", "poisson", "kdensity"])
+    assert.deepEqual(find(`stata:${name}`).aliases, []);
 });

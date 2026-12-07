@@ -65,14 +65,19 @@ If you are still stuck, [open an issue](https://github.com/ethanbrownecon/econ-t
 Press Enter to copy. Press ⌘ Enter to paste into the app you came from. Set your main language in the extension
 preferences.
 
-**Search Command Library.** Look up a task and copy the command in Stata, R or Python.
+**Search Command Library.** Nearly 500 common commands for Stata, R and Python. Choose a language at the top right,
+then search by command or task. Each has a plain description, a working example and a link to the full documentation
+(⌘O). Short forms are shown beside the name, so searching `qui` or `reg` finds `quietly` and `regress`.
+**Compare Languages** shows the same task side by side.
 
 **Search Code Snippets.** 147 general tasks, from importing data to event studies, regression discontinuity, time
 series and machine learning. Code uses placeholder names (`df`, `y`, `x1`, `d`, `z`, `id`, `year`, `g`) and no example
 datasets.
 
-**Search Packages.** Find a package by name or task and copy the install or load command. Type any other package name
-to get its install command in all three languages.
+**Search Packages.** Find a package by name or task. Each shows what it is for, how to install and load it, and links
+to its documentation (⌘O opens the first). Type any other package name to get its install command in all three
+languages. To keep a package that is not listed, press ⌘N (**Add to My Packages**): give its name, and optionally its
+commands and a documentation link. ⌘E edits it and Control X deletes it.
 
 **Search Econ LaTeX.** Paper and slide layouts to start a document, plus 120 complete expressions, not single symbols: Bellman and Euler equations, 2SLS, GMM,
 event studies, RDD, Nash equilibrium and more. Each has a rendered preview. Search by name or keyword and filter by
@@ -94,7 +99,7 @@ Press Enter to copy in your default format, set in the command preferences. Othe
 
 ## Make any block your own
 
-In **Search Econ LaTeX**, **Search Code Snippets** and **Search Command Library** you can change a built-in block to match
+In **Search Econ LaTeX**, **Search Code Snippets**, **Search Command Library** and **Search Packages** you can change a built-in block to match
 how you write.
 
 1. Highlight an entry and press ⌘E, or open the action panel (⌘K) and choose **Customize**, for example **Customize
@@ -158,9 +163,33 @@ Then run `npm test`. It renders every expression and, if `pdflatex` is installed
 
 Corrections and additions from any field are welcome.
 
+### Add a command to the reference
+
+The command reference lives in [`commands/`](commands), one Markdown file per language:
+
+````md
+## Topic
+### name of the command
+One or two plain sentences on what it does.
+alias: short forms, separated by commas
+ref: package::topic
+keywords: extra words to search by
+
+```r
+...
+```
+note: A pitfall worth knowing.
+````
+
+`ref:` says where the full documentation is: a web address, or a Stata help topic (optional when it is the name),
+`package::topic` for R, or a dotted name such as `pandas.merge` for Python. Then run `npm run sync`.
+`npm run verify-commands` runs the examples and `npm run verify-links` opens every documentation link.
+
+After adding a package to [`src/data/packages.ts`](src/data/packages.ts), run `npm run update-package-docs`.
+
 ### Command library and checks
 
-The command library comes from the website's cheat sheet,
+**Compare Languages** comes from the website's cheat sheet,
 [`../docs/reference/cheatsheet.md`](../docs/reference/cheatsheet.md). After editing it, run `npm run sync`. `npm test`
 fails if you forget to sync the command library or the snippets.
 
