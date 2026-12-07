@@ -98,7 +98,10 @@
     "update-jel": "node scripts/update-jel.mjs",
     "sync": "node scripts/sync-site.mjs",
     "verify-snippets": "node scripts/verify-snippets.mjs",
-    "verify-packages": "node scripts/verify-packages.mjs"
+    "verify-packages": "node scripts/verify-packages.mjs",
+    "verify-commands": "node scripts/verify-snippets.mjs --commands",
+    "verify-links": "node scripts/verify-links.mjs",
+    "update-package-docs": "node scripts/update-package-docs.mjs"
   },
   "preferences": [
     {

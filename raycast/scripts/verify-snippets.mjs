@@ -1,5 +1,6 @@
 // Runs every code snippet on made-up data, one fresh process per snippet and language.
 //   node scripts/verify-snippets.mjs [stata|r|python] [title filter]
+//   node scripts/verify-snippets.mjs --commands [stata|r|python] [name filter]   (the command reference)
 // Needs the packages the snippets use. Override the programs with RSCRIPT and PYTHON.
 // Stata runs through its own engine (pystata), so the Stata application never opens: set STATA_DIR and
 // STATA_EDITION (be, se or mp) if yours differ.
@@ -9,6 +10,7 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } fro
 import { availableParallelism, tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { buildLibrary } from "./commands-lib.mjs";
 import { buildSnippets } from "./library.mjs";
 
 const PROGRAMS = {
@@ -16,7 +18,9 @@ const PROGRAMS = {
   python: process.env.PYTHON ?? "python3",
 };
 const RUN_STATA = fileURLToPath(new URL("run-stata.py", import.meta.url));
-const [only, filter] = process.argv.slice(2);
+const args = process.argv.slice(2);
+const commands = args[0] === "--commands";
+const [only, filter] = args.slice(commands ? 1 : 0);
 
 // A small seeded generator, so every run uses the same data.
 let state = 12345;
@@ -96,7 +100,9 @@ writeFileSync(
 df = pd.read_csv("data.csv")
 df.to_stata("data.dta", write_index=False, version=118)
 df.to_excel("data.xlsx", index=False, sheet_name="Sheet1")
-pd.DataFrame({"g": range(1, 21), "size": range(101, 121)}).to_stata("groups.dta", write_index=False, version=118)
+groups = pd.DataFrame({"g": range(1, 21), "size": range(101, 121)})
+groups.to_stata("groups.dta", write_index=False, version=118)
+groups.to_csv("groups.csv", index=False)
 df.head(30).to_stata("more.dta", write_index=False, version=118)
 wide = pd.DataFrame({"id": range(1, 11), "inc2001": range(10), "inc2002": range(10), "inc2003": range(10)})
 wide.to_csv("wide.csv", index=False)
@@ -123,6 +129,12 @@ const run = (program, args, cwd, env = {}) =>
 const prepared = await run(PROGRAMS.python, ["prepare.py"], fixtures);
 if (prepared.code !== 0) throw new Error(prepared.output);
 
+// The command reference says what it assumes is loaded; load exactly that.
+const assumed = {
+  r: commands ? "suppressMessages(library(tidyverse))\n" : "",
+  python: commands ? "import numpy as np\nimport pandas as pd\n" : "",
+};
+
 const source = (snippet) => {
   if (snippet.category === "Time Series") return "ts";
   return snippet.title === "Reshape wide to long" ? "wide" : "data";
@@ -134,7 +146,10 @@ const runners = {
     const code = `${plus}set more off\nuse "${source(snippet)}.dta", clear\n${snippet.code.stata}\n`;
     writeFileSync(join(dir, "snippet.do"), code);
     // The wrapper writes done.txt only if every line ran, whatever the snippet does with Stata's logs.
-    writeFileSync(join(dir, "run.do"), `do snippet.do\nfile open done using done.txt, write replace\nfile close done\n`);
+    writeFileSync(
+      join(dir, "run.do"),
+      `do snippet.do\nfile open done using done.txt, write replace\nfile close done\n`,
+    );
     const stata = [process.env.STATA_DIR ?? "/Applications/Stata", process.env.STATA_EDITION ?? "be"];
     const result = await run(PROGRAMS.python, [RUN_STATA, ...stata, "run.do"], dir);
     return { ok: existsSync(join(dir, "done.txt")), output: result.output };
@@ -144,20 +159,30 @@ const runners = {
     // Keep date_str as text, as it is in the .dta copy of the same data.
     const types = source(snippet) === "data" ? `, col_types = readr::cols(date_str = "c")` : "";
     const read = `${name} <- readr::read_csv("${source(snippet)}.csv", show_col_types = FALSE${types})`;
-    writeFileSync(join(dir, "snippet.R"), `${read}\n${snippet.code.r}\n`);
+    writeFileSync(join(dir, "snippet.R"), `${assumed.r}${read}\n${snippet.code.r}\n`);
     const result = await run(PROGRAMS.r, ["snippet.R"], dir);
     return { ok: result.code === 0, output: result.output };
   },
   async python(snippet, dir) {
     const name = source(snippet) === "wide" ? "wide" : "df";
     const read = `import pandas as _pd\n${name} = _pd.read_csv("${source(snippet)}.csv")\n`;
-    writeFileSync(join(dir, "snippet.py"), `${read}\n${snippet.code.python}\n`);
+    writeFileSync(join(dir, "snippet.py"), `${assumed.python}${read}\n${snippet.code.python}\n`);
     const result = await run(PROGRAMS.python, ["snippet.py"], dir, { MPLBACKEND: "Agg" });
     return { ok: result.code === 0, output: result.output };
   },
 };
 
-const jobs = buildSnippets()
+const all = commands
+  ? buildLibrary()
+      .filter((entry) => entry.run)
+      .map((entry) => ({
+        id: entry.id,
+        title: entry.name,
+        category: entry.category,
+        code: { [entry.language]: entry.code },
+      }))
+  : buildSnippets();
+const jobs = all
   .filter((snippet) => !filter || snippet.title.toLowerCase().includes(filter.toLowerCase()))
   .flatMap((snippet) =>
     Object.keys(snippet.code)
