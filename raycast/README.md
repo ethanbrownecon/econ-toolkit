@@ -41,7 +41,8 @@ You do not need to know how to code, and you do not need Stata, R or Python to u
 In Raycast, open **Settings > Extensions > Econ Toolkit**:
 
 - **Main Language:** Stata, R or Python. It is shown first and copied when you press Enter.
-- **Default Format** (under Search Econ LaTeX): choose **equation environment** if you write `.tex` files.
+- **Default Format** (under Search Econ LaTeX): **equation environment**, for `.tex` files, unless you change it. Choose
+  **$$ block** for Markdown, Quarto or Jupyter.
 
 ### Update
 
