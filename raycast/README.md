@@ -65,7 +65,7 @@ If you are still stuck, [open an issue](https://github.com/ethanbrownecon/econ-t
 Press Enter to copy. Press ⌘ Enter to paste into the app you came from. Set your main language in the extension
 preferences.
 
-**Search Cheat Sheet.** Look up a task and copy the command in Stata, R or Python.
+**Search Command Library.** Look up a task and copy the command in Stata, R or Python.
 
 **Search Code Snippets.** 147 general tasks, from importing data to event studies, regression discontinuity, time
 series and machine learning. Code uses placeholder names (`df`, `y`, `x1`, `d`, `z`, `id`, `year`, `g`) and no example
@@ -90,9 +90,43 @@ Press Enter to copy in your default format, set in the command preferences. Othe
 
 **Search JEL Codes.** Search the JEL classification by topic (`labor supply`) or code (`J22`) and copy it.
 
-## Add or fix code
+**My Snippets.** Keep your own code and LaTeX. See [below](#add-your-own-code).
 
-Snippets live in [`snippets/`](snippets), one Markdown file per topic:
+## Make any block your own
+
+In **Search Econ LaTeX**, **Search Code Snippets** and **Search Command Library** you can change a built-in block to match
+how you write.
+
+1. Highlight an entry and press ⌘E, or open the action panel (⌘K) and choose **Customize**, for example **Customize
+   Layout** or **Customize R**.
+2. Edit the text and press ⌘ Enter to save.
+
+The entry is marked *(custom)* and your version is what gets copied. For a LaTeX formula you edit the formula only; the
+`equation` or `$` wrapper is still added when you copy. **Restore Default** (⌘⇧R, or ⌘K) brings back the original. Your
+versions stay on your computer and are kept when you update, even if the built-in text changes.
+
+## Add your own code
+
+You do not need to edit any files.
+
+1. Open Raycast and run **My Snippets**.
+2. Press Enter (or ⌘N once you have snippets). Give a title, choose Stata, R, Python or LaTeX, add keywords and paste
+   your code.
+3. Press ⌘ Enter to save.
+
+Press Enter on a snippet to copy it. ⌘E edits it and Control X deletes it. LaTeX is copied exactly as you saved it, so
+include `\begin{equation}` if you want it.
+
+Your snippets stay on your computer, in Raycast's storage for this extension. Updating the extension keeps them.
+Removing the extension from Raycast deletes them, so keep a copy of anything important.
+
+**Share with everyone.** Open the action panel (⌘K) and choose **Share on GitHub**. A pre-filled issue opens in your
+browser. It is public, and it is posted only when you submit it. You need a GitHub account. Shared snippets are reviewed
+before they are added to the extension.
+
+## Add or fix the built-in code
+
+This changes the library that ships with the extension. Snippets live in [`snippets/`](snippets), one Markdown file per topic:
 
 ````md
 ## Title
@@ -109,6 +143,9 @@ keywords: words to search by
 ```
 ````
 
+A new file must start with a `# Topic Name` line. After editing, run `npm run sync` and then `npm run dev`. **Without
+`npm run sync` your changes do not appear.**
+
 ### Add a LaTeX expression
 
 LaTeX expressions are separate. Add a line to [`src/data/snippets.ts`](src/data/snippets.ts):
@@ -121,10 +158,11 @@ Then run `npm test`. It renders every expression and, if `pdflatex` is installed
 
 Corrections and additions from any field are welcome.
 
-### Cheat sheet and checks
+### Command library and checks
 
-The cheat sheet comes from [`../docs/reference/cheatsheet.md`](../docs/reference/cheatsheet.md). After editing either,
-run `npm run sync`. `npm test` fails if you forget.
+The command library comes from the website's cheat sheet,
+[`../docs/reference/cheatsheet.md`](../docs/reference/cheatsheet.md). After editing it, run `npm run sync`. `npm test`
+fails if you forget to sync the command library or the snippets.
 
 `npm run verify-snippets` runs every snippet on made-up data (needs Stata, R, Python and the packages used).
 `npm run verify-packages` checks that every listed package still exists.

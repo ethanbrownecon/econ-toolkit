@@ -75,8 +75,8 @@ The site is organized like a book, in eight parts plus appendices.
 
 ## Raycast extension
 
-Search the toolkit from anywhere on your Mac with [Raycast](https://raycast.com): Stata, R and Python code, a cheat
-sheet, package install commands, economics LaTeX and JEL codes.
+Search the toolkit from anywhere on your Mac with [Raycast](https://raycast.com): Stata, R and Python code, a command
+library, package install commands, economics LaTeX and JEL codes. You can also save and share your own snippets.
 
 You install it from this repository, not the Raycast Store. With Raycast and [Node.js](https://nodejs.org) 22.14 or
 later installed:

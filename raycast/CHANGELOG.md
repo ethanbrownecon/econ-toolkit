@@ -2,7 +2,7 @@
 
 ## [Initial Version] - {PR_MERGE_DATE}
 
-- Search Cheat Sheet
+- Search Command Library
 - Search Code Snippets
 - Search Packages
 - Search Econ LaTeX
