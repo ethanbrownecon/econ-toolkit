@@ -1,7 +1,9 @@
 import { Action, ActionPanel, List } from "@raycast/api";
 import { useState } from "react";
 import data from "./data/code.json";
+import { Block, CustomActions, useCustom } from "./lib/custom";
 import { Language, languageNames, ordered } from "./lib/languages";
+import { fence } from "./lib/mine";
 
 type Snippet = {
   id: string;
@@ -18,13 +20,14 @@ const names =
   "Replace the placeholder names with yours: data `df`, outcome `y`, regressors `x1 x2`, treatment `d`, " +
   "instrument `z`, unit `id`, time `year`, group `g`.";
 
-function preview(snippet: Snippet, languages: Language[]): string {
-  const blocks = languages.map((name) => `**${languageNames[name]}**\n\n\`\`\`${name}\n${snippet.code[name]}\n\`\`\``);
-  return [`### ${snippet.title}`, ...blocks, "---", names].join("\n\n");
+function preview(title: string, code: { language: Language; text: string }[]): string {
+  const blocks = code.map(({ language, text }) => `**${languageNames[language]}**\n\n${fence(text, language)}`);
+  return [`### ${title}`, ...blocks, "---", names].join("\n\n");
 }
 
 export default function Command() {
   const [category, setCategory] = useState("all");
+  const store = useCustom();
   const visible = categories.filter((name) => category === "all" || category === name);
 
   return (
@@ -45,34 +48,36 @@ export default function Command() {
           {snippets
             .filter((snippet) => snippet.category === name)
             .map((snippet) => {
-              const languages = ordered(snippet.code);
+              const blocks = ordered(snippet.code).map((language) => ({
+                language,
+                id: `code:${snippet.id}:${language}`,
+                name: languageNames[language],
+                original: snippet.code[language]!,
+              }));
+              const code = blocks.map((block) => ({ ...block, text: store.text(block) }));
+              const isCustom = blocks.some((block: Block) => store.isCustom(block));
               return (
                 <List.Item
                   key={snippet.id}
-                  title={snippet.title}
+                  title={isCustom ? `${snippet.title} (custom)` : snippet.title}
                   keywords={[...snippet.keywords, ...`${name} ${snippet.title}`.split(/[^\p{L}\p{N}]+/u)].filter(
                     Boolean,
                   )}
-                  detail={<List.Item.Detail markdown={preview(snippet, languages)} />}
+                  detail={<List.Item.Detail markdown={preview(snippet.title, code)} />}
                   actions={
-                    <ActionPanel>
-                      {languages.map((language) => (
-                        <Action.CopyToClipboard
-                          key={language}
-                          title={`Copy ${languageNames[language]}`}
-                          content={snippet.code[language]!}
-                        />
-                      ))}
-                      <ActionPanel.Section>
-                        {languages.map((language) => (
-                          <Action.Paste
-                            key={language}
-                            title={`Paste ${languageNames[language]}`}
-                            content={snippet.code[language]!}
-                          />
+                    store.ready && (
+                      <ActionPanel>
+                        {code.map(({ id, name: language, text }) => (
+                          <Action.CopyToClipboard key={id} title={`Copy ${language}`} content={text} />
                         ))}
-                      </ActionPanel.Section>
-                    </ActionPanel>
+                        <ActionPanel.Section>
+                          {code.map(({ id, name: language, text }) => (
+                            <Action.Paste key={id} title={`Paste ${language}`} content={text} />
+                          ))}
+                        </ActionPanel.Section>
+                        <CustomActions blocks={blocks} store={store} />
+                      </ActionPanel>
+                    )
                   }
                 />
               );

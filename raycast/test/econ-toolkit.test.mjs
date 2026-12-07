@@ -11,6 +11,7 @@ import { packages } from "../src/data/packages.ts";
 import { snippets } from "../src/data/snippets.ts";
 import { wrap } from "../src/lib/format.ts";
 import { installCommand, isPackageName, loadCommand } from "../src/lib/install.ts";
+import { fence, readSaved, shareIssue, storagePrefix } from "../src/lib/mine.ts";
 import { renderSvg } from "../src/lib/render.ts";
 
 const jel = JSON.parse(readFileSync(new URL("../src/data/jel.json", import.meta.url), "utf8"));
@@ -139,4 +140,52 @@ test("document layouts compile on their own", { skip: !pdflatex && "pdflatex not
       rmSync(dir, { recursive: true, force: true });
     }
   }
+});
+
+const mine = {
+  id: "1",
+  title: "Fixed effects & more",
+  kind: "stata",
+  keywords: "fe",
+  code: "reghdfe y x+z, a(id) // 50%",
+};
+
+test("saved snippets load in title order and damaged entries are skipped", () => {
+  const other = { ...mine, id: "2", title: "Another" };
+  const saved = readSaved({
+    [`${storagePrefix}1`]: JSON.stringify(mine),
+    [`${storagePrefix}2`]: JSON.stringify(other),
+    [`${storagePrefix}3`]: "not json",
+    [`${storagePrefix}4`]: JSON.stringify({ ...mine, id: "4", kind: "cobol" }),
+    unrelated: JSON.stringify(mine),
+  });
+  assert.deepEqual(saved, [other, mine]);
+});
+
+test("code containing backticks stays inside its block", () => {
+  assert.equal(fence("x", "r"), "```r\nx\n```");
+  assert.equal(fence("```\nx\n```", "r"), "````r\n```\nx\n```\n````");
+});
+
+test("sharing fills in a GitHub issue without altering the code", () => {
+  const issue = shareIssue(mine);
+  const query = new URL(issue.url).searchParams;
+  assert.ok(issue.fits);
+  assert.ok(issue.url.startsWith("https://github.com/ethanbrownecon/econ-toolkit/issues/new?"));
+  assert.equal(query.get("title"), "Snippet: Fixed effects & more");
+  assert.ok(query.get("body").includes("reghdfe y x+z, a(id) // 50%"));
+});
+
+test("a snippet too long for the address is pasted by hand instead", () => {
+  const issue = shareIssue({ ...mine, code: "display 1\n".repeat(2000) });
+  assert.equal(issue.fits, false);
+  assert.ok(issue.url.length < 500);
+  assert.ok(issue.body.includes("display 1"));
+});
+
+test("cheat sheet rows and code snippets can be told apart, so a customized block stays with its entry", () => {
+  const rows = buildCommands().map((row) => `${row.section}:${row.task}`);
+  assert.equal(new Set(rows).size, rows.length);
+  const ids = buildSnippets().map((snippet) => snippet.id);
+  assert.equal(new Set(ids).size, ids.length);
 });
