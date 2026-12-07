@@ -73,7 +73,7 @@ datasets.
 **Search Packages.** Find a package by name or task and copy the install or load command. Type any other package name
 to get its install command in all three languages.
 
-**Search Econ LaTeX.** 120 complete expressions, not single symbols: Bellman and Euler equations, 2SLS, GMM,
+**Search Econ LaTeX.** Paper and slide layouts to start a document, plus 120 complete expressions, not single symbols: Bellman and Euler equations, 2SLS, GMM,
 event studies, RDD, Nash equilibrium and more. Each has a rendered preview. Search by name or keyword and filter by
 field. Paste as:
 

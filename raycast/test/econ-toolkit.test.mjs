@@ -6,6 +6,7 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { buildSnippets, parseLibrary } from "../scripts/library.mjs";
 import { buildCommands, copyText, splitRow } from "../scripts/site.mjs";
+import { layouts } from "../src/data/documents.ts";
 import { packages } from "../src/data/packages.ts";
 import { snippets } from "../src/data/snippets.ts";
 import { wrap } from "../src/lib/format.ts";
@@ -124,4 +125,18 @@ test("install and load commands", () => {
 test("typed text only becomes a command when it looks like a package name", () => {
   assert.ok(isPackageName("data.table"));
   for (const text of ["", "fixed effects", 'x"); system("ls', "-r", "a;b"]) assert.ok(!isPackageName(text), text);
+});
+
+test("document layouts compile on their own", { skip: !pdflatex && "pdflatex not installed" }, () => {
+  for (const layout of layouts) {
+    const dir = mkdtempSync(join(tmpdir(), "econ-toolkit-"));
+    try {
+      writeFileSync(join(dir, "doc.tex"), layout.tex);
+      execFileSync(pdflatex, ["-halt-on-error", "-interaction=nonstopmode", "doc.tex"], { cwd: dir, stdio: "pipe" });
+    } catch (error) {
+      assert.fail(`${layout.id}\n` + (error.stdout?.toString().split("\n").slice(-30).join("\n") ?? error.message));
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }
 });

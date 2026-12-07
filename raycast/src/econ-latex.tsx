@@ -1,5 +1,6 @@
 import { Action, ActionPanel, environment, getPreferenceValues, List } from "@raycast/api";
 import { useState } from "react";
+import { layoutCategory, layouts } from "./data/documents";
 import { categories, Snippet, snippets } from "./data/snippets";
 import { Format, formatTitles, wrap } from "./lib/format";
 import { renderSvg } from "./lib/render";
@@ -31,12 +32,32 @@ export default function Command() {
       searchBarAccessory={
         <List.Dropdown tooltip="Field" onChange={setCategory}>
           <List.Dropdown.Item title="All Fields" value="all" />
+          <List.Dropdown.Item title={layoutCategory} value={layoutCategory} />
           {categories.map((name) => (
             <List.Dropdown.Item key={name} title={name} value={name} />
           ))}
         </List.Dropdown>
       }
     >
+      {(category === "all" || category === layoutCategory) && (
+        <List.Section title={layoutCategory}>
+          {layouts.map((layout) => (
+            <List.Item
+              key={layout.id}
+              id={layout.id}
+              title={layout.title}
+              keywords={[...layout.title.split(" "), ...layout.keywords]}
+              detail={<List.Item.Detail markdown={"```latex\n" + layout.tex + "```"} />}
+              actions={
+                <ActionPanel>
+                  <Action.CopyToClipboard title="Copy Layout" content={layout.tex} />
+                  <Action.Paste title="Paste Layout" content={layout.tex} />
+                </ActionPanel>
+              }
+            />
+          ))}
+        </List.Section>
+      )}
       {categories
         .filter((name) => category === "all" || category === name)
         .map((name) => (
